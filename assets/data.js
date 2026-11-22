@@ -35,22 +35,6 @@
 
 const PACEFLY_EVENTOS = [
   {
-    "id": "corrida-do-tatico",
-    "nome": "Corrida do Tático",
-    "dia": "20",
-    "mes": "11",
-    "mesTxt": "NOV",
-    "ano": 2026,
-    "dataExtenso": "20 de novembro de 2026",
-    "cidade": "Joinville, SC",
-    "largada": "1º BPR, Rua São Paulo",
-    "organizador": "Number Esportes",
-    "edicao": "Edição 2026",
-    "distancias": ["7 km"],
-    "descricao": "Prova de rua em Joinville com largada no 1º BPR e percurso de 7 km.",
-    "oficialUrl": "https://number.esp.br"
-  },
-  {
     "id": "corrida-speed-life-run-barra-velha",
     "nome": "2ª Corrida Speed Life Run",
     "dia": "29",
@@ -225,6 +209,22 @@ const PACEFLY_EVENTOS = [
     "oficialUrl": "https://eventos.km.esp.br/kmsports/evento/32-meia-maratona-de-joinville"
   },
   {
+    "id": "meia-maratona-de-schroeder",
+    "nome": "1ª Meia Maratona de Schroeder",
+    "dia": "20",
+    "mes": "03",
+    "mesTxt": "MAR",
+    "ano": 2027,
+    "dataExtenso": "20 e 21 de março de 2027",
+    "cidade": "Schroeder, SC",
+    "largada": "Sábado (20/03): corrida rústica de 5 km e 10 km, no asfalto; domingo (21/03): prova de 21 km, no asfalto; local exato de largada a divulgar pela organização",
+    "organizador": "Conecta Eventos",
+    "edicao": "1ª edição",
+    "distancias": ["21 km", "10 km", "5 km"],
+    "descricao": "Primeira edição da Meia Maratona de Schroeder, disputada em dois dias: no sábado, corrida rústica de 5 km e 10 km, mais Corrida Kids; no domingo, a meia maratona de 21 km, com 150 m de ganho acumulado, percurso que passa por pontos da história da cidade.",
+    "oficialUrl": "https://app.sprinta.com.br/event/3946956abfeb728b55d"
+  },
+  {
     "id": "meia-internacional-balneario-camboriu",
     "nome": "Meia Internacional de Balneário Camboriú",
     "dia": "17",
@@ -358,8 +358,25 @@ const PACEFLY_EVENTOS = [
     "distancias": ["42 km", "21 km", "5 km"],
     "descricao": "Edição 2027 da Maratona Internacional de Floripa, com percursos de 42 km, 21 km e 5 km. Organização e inscrições ainda não foram divulgadas.",
     "infoIndisponivel": "Inscrições ainda não abertas"
+  },
+  {
+    "id": "maratona-internacional-de-pomerode",
+    "nome": "Maratona Internacional de Pomerode",
+    "dia": "23",
+    "mes": "10",
+    "mesTxt": "OUT",
+    "ano": 2027,
+    "dataExtenso": "23 e 24 de outubro de 2027",
+    "cidade": "Pomerode, SC",
+    "largada": "Pórtico Turístico Sul, Acesso Jorge Lacerda, 821, Centro; chegada no Pavilhão de Eventos Municipal, Avenida 21 de Janeiro, 2.700, Centro. Sábado (23/10): 6 km; domingo (24/10): 21 km e 42 km",
+    "organizador": "Corre Brasil Marketing Esportivo",
+    "edicao": "Edição 2027",
+    "distancias": ["42 km", "21 km", "6 km"],
+    "descricao": "Maratona Internacional de Pomerode 2027, disputada em dois dias na cidade de tradição alemã do Vale do Itajaí: sábado com os 6 km, domingo com as provas de 21 km e 42 km, além de corrida kids. Retirada de kit na sexta-feira (22/10), no Pavilhão de Eventos Municipal.",
+    "oficialUrl": "https://www.vemcorrer.com/evento/397-maratona-internacional-de-pomerode-2027"
   }
 ];
+
 
 
 const PACEFLY_NOTICIAS = [
