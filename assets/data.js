@@ -35,6 +35,27 @@
 
 const PACEFLY_EVENTOS = [
   {
+    "id": "neon-music-night-run-brusque-2026",
+    "nome": "Neon Music Night Run",
+    "dia": "28",
+    "mes": "11",
+    "mesTxt": "NOV",
+    "ano": 2026,
+    "dataExtenso": "28 de novembro de 2026",
+    "cidade": "Brusque, SC",
+    "largada": "Instalações da UNIFEBE – Centro Universitário de Brusque, às 19h30",
+    "organizador": "DTO Sports",
+    "edicao": "edição 2026",
+    "distancias": [
+      "10 km",
+      "5 km",
+      "Caminhada 3 km",
+      "Kids"
+    ],
+    "descricao": "Corrida noturna com música e iluminação neon pelas ruas de Brusque. Largada às 19h30 nas instalações da UNIFEBE, com corridas de 10 km e 5 km, caminhada de 3 km e corrida kids por faixa etária.",
+    "oficialUrl": "https://app.sprinta.com.br/e/neon-music-night-run-brusque-2026_212a"
+  },
+  {
     "id": "corrida-speed-life-run-barra-velha",
     "nome": "2ª Corrida Speed Life Run",
     "dia": "29",
@@ -49,6 +70,25 @@ const PACEFLY_EVENTOS = [
     "distancias": ["10 km", "5 km", "Caminhada 3 km", "Kids"],
     "descricao": "Segunda edição da Speed Life Run, com percurso à beira-mar e perto da lagoa de Barra Velha. Largada dos 10 km às 7h e dos 5 km e caminhada de 3 km às 7h05, na Praça Lauro Loyola, com corrida kids às 8h30 e premiação às 9h15. A prova também tem versão virtual, para corredores de fora da cidade.",
     "oficialUrl": "https://www.ticketsports.com.br/e/2-corrida-speed-life-run-85505"
+  },
+  {
+    "id": "corridas-unimed-circuito-sc-porto-uniao-2026",
+    "nome": "Corridas Unimed Circuito SC – etapa Porto União",
+    "dia": "29",
+    "mes": "11",
+    "mesTxt": "NOV",
+    "ano": 2026,
+    "dataExtenso": "29 de novembro de 2026",
+    "cidade": "Porto União, SC",
+    "largada": "Às 7h",
+    "organizador": "Circuito de Corridas Unimed SC",
+    "edicao": "etapa Porto União 2026",
+    "distancias": [
+      "21 km",
+      "5 km"
+    ],
+    "descricao": "Etapa de Porto União do Circuito de Corridas Unimed SC, com largada às 7h e provas de 21 km e 5 km, parte do calendário de etapas do circuito pelo estado.",
+    "oficialUrl": "https://ticketsports.com.br/e/corridas-unimed-circuito-sc---2026---etapa-porto-unio-86561"
   },
   {
     "id": "ho-ho-run-joinville",
@@ -97,6 +137,26 @@ const PACEFLY_EVENTOS = [
     "distancias": ["10 km", "5 km", "Caminhada 5 km", "Kids"],
     "descricao": "Quinta edição da Corrida Proma, organizada pelo Sesi Jaraguá do Sul, com largada principal às 6h e largada kids às 7h30. Os percursos são de 10 km, 5 km e caminhada de 5 km, com kit de camiseta, número de peito, chip e medalha. A retirada de kits acontece em 5 de dezembro, das 8h às 15h, na sede do Sesi Jaraguá do Sul, na Rua Walter Marquardt, 835, bairro Barra do Rio Molha. O local exato da largada ainda não foi divulgado pela organização.",
     "oficialUrl": "https://www.movnow.com.br/eventos/235-corrida-proma-2026"
+  },
+  {
+    "id": "corrida-ailos-civia-sao-bento-do-sul-2026",
+    "nome": "3ª Corrida Ailos Civia pela Cooperação",
+    "dia": "13",
+    "mes": "12",
+    "mesTxt": "DEZ",
+    "ano": 2026,
+    "dataExtenso": "13 de dezembro de 2026",
+    "cidade": "São Bento do Sul, SC",
+    "largada": "Igreja Matriz São José, Rua Otto Eduardo Lepper, 336",
+    "organizador": "Ailos",
+    "edicao": "3ª edição",
+    "distancias": [
+      "5 km",
+      "Caminhada 3 km",
+      "Kids"
+    ],
+    "descricao": "Terceira edição da Corrida Ailos Civia pela Cooperação, com largada na Igreja Matriz São José, em São Bento do Sul. Corrida de 5 km, caminhada de 3 km e corrida kids.",
+    "oficialUrl": "https://www.ticketsports.com.br/e/corrida-ailos-civia-pela-cooperacao-edicao-sao-bento-do-sul-87819"
   },
   {
     "id": "corrida-da-virada-acorde-blumenau",
@@ -381,6 +441,24 @@ const PACEFLY_EVENTOS = [
 
 const PACEFLY_NOTICIAS = [
 {
+    id: "corrida-do-tatico-resultados-2026",
+    categoria: "Corrida do Tático",
+    titulo: "Corrida do Tático decide pódio por 1 segundo, e Vitor Estivalet de Souza vence pela terceira vez em 13 dias",
+    resumo: "A Corrida do Tático, no feriado de 20 de novembro, reuniu 741 concluintes em Joinville. Vitor Estivalet de Souza venceu o masculino por apenas 1 segundo e completou a terceira vitória em 13 dias em provas da região, cada uma numa distância diferente.",
+    dataTxt: "20 de novembro de 2026",
+    local: "Joinville, SC",
+    imagem: "https://images.pexels.com/photos/2404056/pexels-photo-2404056.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    fonteNome: "Number Esportes (organização da prova)",
+    fonteUrl: "https://number.esp.br",
+    corpo: [
+      "A Corrida do Tático, prova de 7 km organizada pela Number Esportes com largada no 1º Batalhão de Polícia Rodoviária, em Joinville, reuniu 741 concluintes no feriado de 20 de novembro, segundo o resultado oficial publicado pela organização da prova. As mulheres foram 322 do total, 43,5% do pelotão.",
+      "No masculino, Vitor Estivalet de Souza venceu com 22min55s, apenas 1 segundo à frente de Leonardo de Carvalho dos Santos, que fechou em 22min56s. No feminino, Rafaela Pereira liderou com 26min57s, com quase 2 minutos de vantagem sobre a segunda colocada, Amanda Silva, que cruzou a linha em 28min49s.",
+      "A disputa pelo masculino teve um detalhe que só aparece no tempo líquido: no relógio bruto da prova, Vitor e Leonardo cravaram exatamente o mesmo 22min57s, e foi o tempo líquido, contado a partir da passagem de cada atleta pelo tapete de largada, que definiu o 1º lugar por apenas 1 segundo.",
+      "A prova também teve categorias específicas para forças de segurança e Polícia Militar, com 131 participantes, 17,7% do total de concluintes.",
+      "Foi a terceira vitória de Vitor Estivalet de Souza em 13 dias em provas da região: antes do Tático, ele já tinha vencido os 10 km da 10ª Meia Maratona de Piracity, em 8 de novembro, e os 5 km da 6ª Corrida Bombeiros Voluntários, em 15 de novembro, cada uma numa distância diferente. Mais informações sobre a Corrida do Tático estão disponíveis na página oficial da Number Esportes."
+    ]
+  },
+{
     id: "6a-corrida-bombeiros-voluntarios-joinville-resultados-2026",
     categoria: "6ª Corrida Bombeiros Voluntários",
     titulo: "6ª Corrida Bombeiros Voluntários decide pódios dos 5 km e 9 km em Joinville",
@@ -400,168 +478,144 @@ const PACEFLY_NOTICIAS = [
     ]
   },
 {
-    id: "10a-meia-maratona-piracity-resultados-2026",
-    categoria: "10ª Meia Maratona de Piracity",
-    titulo: "10ª Meia Maratona de Piracity reúne 750 corredores em Pirabeiraba, com quase a metade do pelotão formada por mulheres",
-    resumo: "A 10ª edição da Meia Maratona de Piracity levou 750 corredores aos 21 km, 10 km e 5 km do distrito joinvilense de Pirabeiraba no domingo, 8 de novembro. As mulheres somaram 48% do pelotão. Veja os pódios das três distâncias e os tempos médios por gênero.",
-    dataTxt: "8 de novembro de 2026",
-    local: "Pirabeiraba, Joinville, SC",
-    imagem: "https://images.pexels.com/photos/18408962/pexels-photo-18408962.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "L'quelibre e KM Eventos Esportivos (organização da prova)",
-    fonteUrl: "https://www.ticketsports.com.br/e/10o-meia-maratona-de-piracity-87885",
+    id: "maratona-monumental-de-brasilia-2026-resultados",
+    categoria: "Brasil \u00b7 Maratona de Bras\u00edlia",
+    titulo: "Maratona de Bras\u00edlia conquista Permit Ouro in\u00e9dito e tem brasileiras da mesma faixa et\u00e1ria dividindo o p\u00f3dio feminino",
+    resumo: "A 7\u00aa edi\u00e7\u00e3o da Maratona Monumental de Bras\u00edlia conquistou o Permit Ouro da Confedera\u00e7\u00e3o Brasileira de Atletismo, a categoria mais alta para provas de rua na dist\u00e2ncia, e reuniu corredores de mais de 40 pa\u00edses neste domingo, 22 de novembro. No p\u00f3dio feminino, as duas primeiras colocadas vieram da mesma faixa et\u00e1ria (45-49 anos); no masculino, Jonailton Franca da Cruz venceu com 5 minutos de vantagem, uma diferen\u00e7a rara numa maratona.",
+    dataTxt: "22 de novembro de 2026",
+    local: "Bras\u00edlia, DF",
+    imagem: "https://images.pexels.com/photos/2461982/pexels-photo-2461982.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    fonteNome: "Ruta Running",
+    fonteUrl: "https://rutarunning.com/noticias/resultados-maraton-brasilia-2026/",
     corpo: [
-      "A décima edição da Meia Maratona de Piracity, com largada e chegada nos fundos do Colégio Estadual Olavo Bilac, no distrito de Pirabeiraba, reuniu 750 corredores no domingo, 8 de novembro, somando as distâncias de 21 km, 10 km e 5 km. O resultado oficial, publicado pela organização, mostra um pelotão bastante equilibrado: 360 mulheres completaram alguma das três distâncias, 48% do total.",
-      "Nos 21 km, a distância mais longa do dia, Vitor Hugo Wielewski, de 25 anos, foi o primeiro a cruzar a linha de chegada, com 1h17min22s, seguido por Diego Maneira, em 1h21min17s, e João Victor Galdino, em 1h22min56s. No feminino, Rachel Gomes, de 40 anos, liderou com 1h37min43s, com Roseli dos Santos em segundo lugar, a apenas 7 segundos, e Josiany Moreira em terceiro.",
-      "Nos 10 km, o pódio masculino ficou com Vitor Estivalet de Souza (35min17s), Jean Amaral Lourenço (35min50s) e Joel Rodrigues, de 54 anos, que fechou o top 3 com 36min07s. No feminino, Rafaela B. Galdino venceu com 44min17s, menos de 10 segundos na frente de Rafaela Rosa Neitzel, com Juliana Aparecida Soares Dalpra em terceiro.",
-      "Já nos 5 km, Gabriel Lima, de 26 anos, foi o mais rápido do dia entre todas as distâncias, com 17min18s, seguido por João Paulo de Lara Novakoski, de apenas 16 anos, e Roger Patrick Terres. No feminino, Ana Letícia Ferreira Vilela venceu com 21min33s, com Bianca Vieira Miranda em segundo lugar e Vanessa Rodrigues Pereira dos Santos em terceiro.",
-      "Olhando para os tempos médios, o pelotão masculino cruzou a chegada em 28min34s nos 5 km, 51min36s nos 10 km e 1h50min11s nos 21 km, enquanto o pelotão feminino fechou em 34min40s, 1h02min24s e 2h01min49s nas mesmas distâncias, respectivamente. A prova, que também distribuiu premiação a partir das 8h30 e incluiu a doação de 1 kg de alimento não perecível na inscrição, reforça o calendário de corridas de Joinville às vésperas do verão."
+      "A 7\u00aa edi\u00e7\u00e3o da Maratona Monumental de Bras\u00edlia reuniu corredores de todos os estados brasileiros e de mais de 40 pa\u00edses neste domingo, 22 de novembro, com largada dos 42,195 km \u00e0s 5h e da meia maratona \u00e0s 6h, na Esplanada dos Minist\u00e9rios. A prova deste ano conquistou o Permit Ouro da Confedera\u00e7\u00e3o Brasileira de Atletismo, a categoria mais alta concedida pela entidade para provas de rua na dist\u00e2ncia da maratona, al\u00e9m do selo da World Athletics e medi\u00e7\u00e3o certificada pela AIMS.",
+      "No masculino, o brasileiro Jonailton Franca da Cruz, da categoria 35-39 anos, venceu com 2h26min00s, cruzando a linha de chegada com 5 minutos de vantagem sobre o segundo colocado, uma diferen\u00e7a ampla para uma maratona. Andre Luiz Silva Antonio ficou em segundo, com 2h31min00s, e Alex Ivo de Aguiar em terceiro, com 2h31min35s, apenas 35 segundos atr\u00e1s.",
+      "No feminino, a vit\u00f3ria ficou com Marily dos Santos, da categoria 45-49 anos, que fechou os 42 km em 3h11min23s. Rosimeri da Costa Mota, tamb\u00e9m da categoria 45-49 anos, foi a segunda colocada, com 3h15min49s: as duas primeiras do p\u00f3dio geral feminino vieram da mesma faixa et\u00e1ria, um resultado pouco comum numa maratona.",
+      "O evento, que tamb\u00e9m teve provas de 5 km e 10 km no s\u00e1bado (21/11), \u00e9 o \u00fanico representante brasileiro no Mega Finisher, circuito que re\u00fane cinco maratonas de capitais sul-americanas, e contou com uma feira esportiva de tr\u00eas dias no P\u00e1tio Brasil Shopping. Mais informa\u00e7\u00f5es e a classifica\u00e7\u00e3o completa est\u00e3o dispon\u00edveis no site da Ruta Running e no site oficial da Maratona Monumental de Bras\u00edlia."
     ]
   },
 {
-    id: "chuva-impacta-treinos-e-provas-na-regiao",
-    categoria: "Clima e corrida",
-    titulo: "Com El Niño elevando a chuva de novembro em SC, veja os cuidados para treinar e competir na região",
-    resumo: "Santa Catarina vive um novembro mais chuvoso que o normal por causa do El Niño, com temporais, granizo e vento forte no fim de semana de 7 e 8/11. Veja os cuidados práticos para treinar e competir na chuva na região de Joinville e o que a Epagri/Ciram e o INMET esperam do tempo nos próximos dias.",
-    dataTxt: "3 a 15 de novembro de 2026",
-    local: "Joinville e região, SC",
-    imagem: "https://images.pexels.com/photos/2402777/pexels-photo-2402777.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "Instituto Nacional de Meteorologia (INMET)",
-    fonteUrl: "https://portal.inmet.gov.br/noticias/inmet-divulga-previsão-para-semana-de-03-a-10-de-novembro-de-2026",
+    id: "maratona-internacional-de-maringa-2026-resultados",
+    categoria: "Brasil · Maratona Internacional de Maringá",
+    titulo: "Quenianos vencem a elite dos 21 km, mas brasileiros fecham o pódio quase colados na estreia da Maratona de Maringá",
+    resumo: "A estreia da Maratona Internacional de Maringá reuniu cerca de 12 mil inscritos neste fim de semana (21 e 22 de novembro), com premiaão de R$ 33 mil para a elite dos 21 km, valor comparável ao de provas consolidadas no calendário nacional. Os quenianos Vestus Cheboi Chemjor e Naum Jepchirchir venceram a elite masculina e feminina, mas os brasileiros Joel Ferreira Júnior e Tatiane Raquel da Silva cruzaram a linha poucos segundos atrás, completando o pódio.",
+    dataTxt: "21 e 22 de novembro de 2026",
+    local: "Maringá, PR",
+    imagem: "https://images.pexels.com/photos/2524739/pexels-photo-2524739.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    fonteNome: "AL1 Notícias",
+    fonteUrl: "https://al1.com.br/noticias/esporte/212484-quenianos-vencem-a-elite-dos-21-km-e-brasileiros-completam-o-podio-da-maratona-internacional-de-maringa-conheca-os-vencedores",
     corpo: [
-      "Novembro começou instável em Santa Catarina. O sábado, 7 de novembro, concentrou o trecho mais tenso da semana: uma frente fria trouxe chuva forte desde a madrugada, com risco de granizo e rajadas de vento entre 70 e 90 km/h em diversos pontos do estado. É um sintoma do pano de fundo da estação, o El Niño, que deixa novembro mais chuvoso e mais sujeito a temporais isolados do que a média histórica na região Norte de Santa Catarina.",
-      "Antes de sair para o treino em dias de instabilidade, o primeiro cuidado é conferir o boletim da Defesa Civil do município e os apps de radar meteorológico, não só a previsão do dia, mas os alertas em tempo real, que costumam antecipar temporais isolados em poucas horas. Vale também evitar, nesses dias, ruas e trechos historicamente sujeitos a alagamento na rota de treino, e ter sempre um plano B pronto: treino indoor, esteira, ou mudança de horário para fugir da janela de chuva mais forte prevista.",
-      "Durante a corrida, o risco mais sério em dia de temporal é o raio: ao ouvir trovão ou ver relâmpago, a orientação é interromper o treino e buscar abrigo fechado imediatamente, evitando áreas abertas, postes, árvores isoladas e qualquer estrutura metálica alta. Em piso encharcado, reduzir o ritmo nos trechos de poça, grelha e faixa de pedestre pintada ajuda a evitar escorregões, já que essas superfícies perdem aderência rapidamente na chuva. Para quem treina com o céu fechado ou no fim de tarde chuvoso, roupas claras ou com elementos refletivos aumentam a segurança em cruzamentos.",
-      "A chuva não elimina o risco de desidratação: mesmo em dias mais frescos, repor líquidos e eletrólitos continua necessário, principalmente em treinos longos. Depois do treino, trocar a roupa molhada e se secar rapidamente evita que o corpo perca temperatura além do normal, risco que aumenta quando a chuva vem acompanhada de vento forte. Meias e tênis encharcados por tempo prolongado também aumentam o risco de bolha e assadura, por isso vale levar um par seco de reserva nos treinos mais longos em dia de previsão de chuva.",
-      "Para quem vai competir, provas da região costumam monitorar de perto os alertas da Defesa Civil na semana da largada, e podem ajustar horário, percurso ou pontos de hidratação em cima da hora em caso de temporal. Vale acompanhar os canais oficiais da organização no dia anterior e na manhã da prova, não só a previsão divulgada dias antes.",
-      "Como complemento, a previsão de 5 dias da Epagri/Ciram, divulgada em 7 de novembro, indica tempo estável nos dois primeiros dias desta semana, segunda (9/11) e terça (10/11), com sol, poucas nuvens e mínimas entre 2°C e 13°C, incluindo risco de geada nas áreas altas do Planalto Norte e do Planalto Sul, e uma quarta-feira (11/11) ainda majoritariamente estável, mas com mais nuvens entre o Planalto e o Litoral e chance de chuva isolada. A segunda metade da semana (12 a 15/11) ainda não tinha sido detalhada pela Ciram até o momento desta apuração, nem havia volume de chuva específico divulgado para a região de Joinville. No panorama do mês, o INMET projeta para novembro de 2026 chuva acima da média em toda a Região Sul, com anomalia positiva de pelo menos 75 mm e temperatura entre 0,6°C e 1,5°C acima da média, reforçando o risco de temporais isolados com vendaval, granizo e chuva intensa em curtos períodos.",
-      "Vale reforçar: a previsão de curto prazo pode mudar de um dia para o outro nesta época do ano, então o canal mais confiável para quem vai treinar ou competir na região continua sendo o boletim oficial da Defesa Civil do próprio município, atualizado conforme a situação evolui."
+      "A primeira edição da Maratona Internacional de Maringá (MIM) reuniu cerca de 12 mil inscritos no fim de semana de 21 e 22 de novembro, com provas de 5 km e 21 km no sábado e 10 km e 42 km no domingo, além de uma ‘maratoninha’ infantil. A organização, a Voa Esportes, apostou numa premiaão de R$ 33 mil para os campeões da elite dos 21 km — valor que os organizadores compararam ao de provas já consolidadas no calendário nacional — na tentativa de firmar Maringá como destino de turismo esportivo. Uma tempestade atingiu a cidade na noite de sábado, e a organização precisou resolver problemas de última hora antes da largada.",
+      "Na elite masculina dos 21 km, o queniano Vestus Cheboi Chemjor venceu com 1h05min51s. O brasileiro Joel Ferreira Júnior foi o segundo colocado, com 1h08min33s, e Jose Roberto Pereira de Jesus completou o pódio em terceiro, com 1h09min07s. Na elite feminina, a queniana Naum Jepchirchir venceu com 1h16min29s, e a brasileira Tatiane Raquel da Silva ficou a apenas 19 segundos, em segundo lugar, com 1h16min48s.",
+      "A prova de 42 km, disputada no domingo, teve entre os inscritos da elite o maratonista olímpico Franck Caldeira, que correu ao lado de atletas amadores, e dois quenianos e etiopíanos em estreia em competições no Brasil, segundo a organização. José Márcio Leão, campeão da Maratona de Guaratuba seis meses antes, também disputou a prova em busca de uma segunda vitória no ano.",
+      "Entre as histórias da prova, a maringaense Juliana Mewes completou os 5 km no nono mês de gravidez, acompanhada do pai do bebê, e disse já ter corrido uma meia maratona no início da gestação. Mais informações e a classificação completa estão disponíveis no site da AL1 Notícias."
     ]
   },
 {
-    id: "boston-half-2026-samuel-e-belayneh",
-    categoria: "Boston Half",
-    titulo: "Habtom Samuel corre a primeira meia maratona abaixo de 1 hora já registrada em Massachusetts na Boston Half 2026",
-    resumo: "O eritreu Habtom Samuel venceu a Boston Half 2026 com 59min49s, recorde do percurso e a primeira meia maratona abaixo de 1 hora já cronometrada no estado de Massachusetts. A etíope Fentaye Belayneh conquistou o tricampeonato feminino, e Daniel Romanchuk bateu o recorde da prova entre os cadeirantes.",
-    dataTxt: "8 de novembro de 2026",
-    local: "Boston, Massachusetts, Estados Unidos",
-    imagem: "https://images.pexels.com/photos/2404056/pexels-photo-2404056.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "The Boston Globe",
-    fonteUrl: "https://www.bostonglobe.com/2026/11/08/sports/boston-half-marathon-photos-times-records/",
-    corpo: [
-      "A edição de 2026 da Boston Half, disputada no domingo, 8 de novembro, com largada e chegada no Franklin Park, teve um resultado histórico no masculino: o eritreu Habtom Samuel venceu com 59min49s, 45 segundos abaixo do recorde anterior do percurso. Segundo a organização, foi a primeira vez que uma meia maratona cronometrada no estado de Massachusetts terminou abaixo de 1 hora.",
-      "No feminino, a etíope Fentaye Belayneh confirmou o favoritismo e venceu com 1h09min14s, conquistando o tricampeonato consecutivo da prova.",
-      "Entre os cadeirantes, o americano Daniel Romanchuk também bateu o recorde do evento, com 45min53s, na sua terceira vitória na Boston Half. No feminino da categoria, Yen Hoang cruzou a linha em 1h02min54s, em um fotofinish com Jenna Ayers, que marcou exatamente o mesmo tempo.",
-      "A prova reuniu mais de 7.300 atletas que completaram o percurso, vindos de 104 países e 46 estados americanos, reafirmando o alcance internacional de uma das principais provas de meia distância dos Estados Unidos.",
-      "A Boston Half é apresentada pelo Dana-Farber Cancer Institute e pelo Jimmy Fund, parceria que já levou corredores do Team Dana-Farber a arrecadar mais de US$ 12 milhões para pesquisa e tratamento do câncer desde que o acordo com a Boston Athletic Association começou, em 2003."
-    ]
-  },
-{
-    id: "maratona-de-atenas-2026-recordes-e-mundial-2030",
-    categoria: "Maratona de Atenas",
-    titulo: "Etíopes dominam o pódio da Maratona de Atenas 2026, que bate recordes e reforça a candidatura da cidade ao Mundial de 2030",
-    resumo: "A 43ª Maratona Autêntica de Atenas reuniu mais de 85 mil corredores entre todas as distâncias do fim de semana e teve recordes do percurso quebrados no masculino e no feminino, com dobradinha etíope. O governador da região de Ática também usou a edição de 2026 para reforçar a candidatura da cidade a sediar o primeiro Mundial de Maratona independente, em 2030.",
-    dataTxt: "8 de novembro de 2026",
-    local: "Atenas, Grécia",
+    id: "rock-n-roll-quito-2026-resultados",
+    categoria: "Mundo \u00b7 Rock 'n' Roll Quito",
+    titulo: "Rock 'n' Roll Running Series estreia no Equador com meia maratona disputada a quase 3.000 m de altitude",
+    resumo: "A Rock 'n' Roll Running Series, circuito conhecido por combinar quil\u00f4metros com m\u00fasica ao vivo, estreou em Quito neste domingo, com a meia maratona chegando na Plaza San Francisco a 2.850 metros de altitude, uma exig\u00eancia extra que n\u00e3o existe em provas ao n\u00edvel do mar. O local Gerson Tulcanazo venceu o masculino por apenas 6 segundos, e Susana Quinteros Esp\u00edn foi a campe\u00e3 feminina.",
+    dataTxt: "22 de novembro de 2026",
+    local: "Quito, Equador",
     imagem: "https://images.pexels.com/photos/5319384/pexels-photo-5319384.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "Greek City Times",
-    fonteUrl: "https://greekcitytimes.com/2026/11/08/athens-authentic-marathon-2026-course-records",
+    fonteNome: "Ruta Running",
+    fonteUrl: "https://rutarunning.com/noticias/resultados-rock-n-roll-quito-2026/",
     corpo: [
-      "A 43ª edição da Maratona Autêntica de Atenas, disputada no domingo, 8 de novembro, reuniu mais de 85 mil corredores somando todas as distâncias do fim de semana, a maratona de 42 km e as provas de 5 km e 10 km, um novo recorde de participação para o evento.",
-      "No masculino, o etíope Manazut Siyoum Taferi venceu com 2h10min03s, batendo o recorde do percurso que resistia desde 2023. O pódio foi completado por outro etíope, Asefa Tefera Mengisha, em 2h10min18s, e pelo queniano Patrick Keter Kiplagat, em 2h11min22s.",
-      "No feminino, a dobradinha etíope se repetiu: Yatane Kormose Dusa venceu com 2h30min04s, também superando o recorde anterior do percurso, seguida por Tsiyon Abebe Temesgen, em 2h30min29s. A americana Jane Chemkemboy Bareikis completou o pódio, em 2h32min59s.",
-      "Além do resultado esportivo, a Maratona de Atenas é tratada pela organização como vitrine internacional de turismo esportivo para a Grécia, atraindo corredores de fora do país para a cidade na mesma semana da prova.",
-      "A edição de 2026 também teve um recado político: Nikos Hardalias, governador da região de Ática, afirmou que a organização deste ano ajuda a confirmar que Atenas vai sediar o primeiro Campeonato Mundial de Maratona independente da World Athletics, marcado para 2030. A entidade internacional anunciou em abril de 2026 que abriu negociações formais com a cidade para a sede, mas o acordo ainda não foi formalmente fechado."
+      "A Rock 'n' Roll Running Series, circuito conhecido por combinar quil\u00f4metros com m\u00fasica ao vivo ao longo do percurso, estreou em Quito neste domingo, 22 de novembro, com provas de 10 km e 21 km (meia maratona). A largada da meia maratona foi \u00e0s 6h30, no norte da capital equatoriana, com chegada na Plaza San Francisco, no Centro Hist\u00f3rico, a 2.850 metros de altitude.",
+      "No masculino, venceu Gerson Tulcanazo, corredor local de 35 anos, com 1h15min02s, tamb\u00e9m campe\u00e3o da categoria 35-39 anos. A disputa pelo p\u00f3dio foi decidida nos detalhes: Seamus Fraser ficou em segundo, a apenas 6 segundos, e Joaqu\u00edn L\u00f3pez em terceiro, a 29 segundos do vencedor, os tr\u00eas primeiros em suas respectivas faixas et\u00e1rias.",
+      "No feminino, a vit\u00f3ria ficou com Susana Quinteros Esp\u00edn, tamb\u00e9m de Quito, que fechou a prova em 1h24min02s, vencendo ainda a categoria 30-34 anos.",
+      "A altitude de Quito, quase 3.000 metros acima do n\u00edvel do mar, torna cada quil\u00f4metro mais exigente do que em provas ao n\u00edvel do mar, segundo a organiza\u00e7\u00e3o. Mais informa\u00e7\u00f5es e a classifica\u00e7\u00e3o completa est\u00e3o dispon\u00edveis no site da Ruta Running."
     ]
   },
-
 ];
 
-/* DICAS_ULTIMA_ROTACAO: 2026-11-08
+/* DICAS_ULTIMA_ROTACAO: 2026-11-22
    As 6 dicas são trocadas por completo a cada 2 semanas.
    Ao rodar a rotação, atualize a data acima. */
 const PACEFLY_DICAS = [
   {
-    id: "reposicao-de-eletrolitos-em-dias-quentes",
-    categoria: "Saúde",
-    titulo: "Reposição de eletrólitos em dias quentes: o que realmente faz diferença na corrida",
-    resumo: "Com as temperaturas subindo em Joinville e região, o suor leva junto mais do que água, e repor só líquido pode não bastar para evitar mal-estar em treinos e provas mais longas. Entender o papel do sódio na hidratação ajuda a treinar com mais segurança nos meses mais quentes.",
-    imagem: "https://images.pexels.com/photos/2461982/pexels-photo-2461982.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    corpo: [
-      "O suor não é só água: ele carrega minerais, principalmente sódio, que o corpo perde em quantidade maior conforme o calor aumenta e o treino fica mais longo ou mais intenso. Em dias quentes, essa perda acontece mais rápido do que em dias frescos, mesmo num treino que parece igual ao de sempre.",
-      "Beber bastante água sem repor nada além disso funciona bem para treinos curtos, mas em esforços mais longos sob calor pode deixar o corpo com pouco sódio no sangue, o que causa sensação de fraqueza, confusão leve e mal-estar, sintomas que às vezes são confundidos com simples desidratação.",
-      "Na prática, para treinos de até cerca de 60 minutos a água costuma bastar. Acima disso, principalmente em dias de calor forte, vale incluir uma bebida isotônica ou um sachê de eletrólito na garrafa, sobretudo para quem vai encarar provas mais longas, como os 9 km da Corrida Bombeiros Voluntários ou os percursos de 10 km que ainda restam no calendário da região.",
-      "Um jeito simples de perceber se você perde bastante sódio no treino é observar as marcas brancas que o suor seco deixa na roupa escura ou no boné depois de um treino mais longo. Quem nota isso com frequência costuma se beneficiar ainda mais da reposição de eletrólitos, não só de água.",
-      "A reposição de eletrólitos não precisa esperar a cãimbra ou a tontura aparecerem. Planejar a hidratação pensando na duração do treino e na temperatura do dia, em vez de confiar só na sede, é o que realmente evita que o calor decida o resultado do treino ou da prova."
-    ]
-  },
-  {
-    id: "treinar-na-chuva-cuidados-com-pes-e-equipamento",
-    categoria: "Técnica",
-    titulo: "Treinar na chuva: cuidados com os pés e o equipamento que fazem diferença",
-    resumo: "Nesta época do ano, a chance de chuva nos treinos e nas provas da região aumenta bastante, como mostrou a própria previsão para a Meia Maratona de Piracity deste fim de semana. Alguns cuidados simples com o calçado e a roupa evitam que a chuva vire desconforto ou lesão.",
-    imagem: "https://images.pexels.com/photos/2402777/pexels-photo-2402777.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    corpo: [
-      "A combinação de calor e umidade típica do fim de ano em Santa Catarina traz mais chuva de verão, geralmente rápida e forte, tanto nos treinos quanto nas provas de rua da região. Em vez de simplesmente evitar a chuva o tempo todo, vale se preparar para treinar bem mesmo quando ela chega.",
-      "O pé que fica molhado por muito tempo amolece a pele e fica mais sujeito a bolhas, então meias sintéticas ou de lã, que secam mais rápido e deslizam menos do que o algodão, ajudam bastante em treinos sob chuva ou em pisos encharcados.",
-      "Piso molhado também exige atenção redobrada em superfícies lisas, como blocos de calçada, faixas de pintura no asfalto e tampas metálicas de bueiro, que ficam bem mais escorregadias do que o asfalto comum quando molhadas. Reduzir o ritmo nesses trechos específicos evita a maioria dos escorregões.",
-      "Roupas claras ou com faixa refletiva ajudam na visibilidade em dias nublados e chuvosos, quando a luz natural já é mais fraca mesmo de manhã. Um boné com aba curta protege os olhos da chuva sem comprometer a visão do caminho.",
-      "Depois do treino, tirar o tênis e a meia molhados o quanto antes e secar o calçado com jornal amassado por dentro, em vez de usar secador ou deixar no sol forte, preserva o material por mais tempo. Quem treina na chuva com frequência ganha ao ter um segundo par de tênis para alternar, dando tempo de cada um secar por completo."
-    ]
-  },
-  {
-    id: "assaduras-e-bolhas-como-prevenir-no-treino-longo",
-    categoria: "Saúde",
-    titulo: "Assaduras e bolhas no calor: como prevenir no treino longo",
-    resumo: "Suor, umidade e atrito aumentam no verão, e é nessa combinação que assaduras e bolhas mais aparecem, até em quem nunca teve esse problema no inverno. A prevenção é simples e evita que um machucado interrompa um treino longo ou uma prova importante.",
-    imagem: "https://images.pexels.com/photos/2404056/pexels-photo-2404056.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    corpo: [
-      "Assadura é resultado de atrito repetido num ponto da pele, agravado pela umidade do suor, e por isso aparece mais no calor mesmo em quem usa a mesma roupa de sempre. As áreas mais comuns são a parte interna das coxas, as axilas e a cintura, onde a roupa pressiona ou roça a cada passada.",
-      "A bolha nos pés segue a mesma lógica, só que dentro do tênis: fricção mais umidade. Em dias mais úmidos, o pé sua mais dentro do calçado, e isso aumenta o risco de bolha mesmo com o mesmo tênis e a mesma meia que nunca causaram problema antes.",
-      "Passar um creme ou vaselina nos pontos de atrito antes de um treino longo, usar roupas técnicas sem costura áspera e escolher meias que não dobram nem formam rugas dentro do tênis reduzem bastante o risco, tanto de assadura quanto de bolha.",
-      "O tamanho e o amarrar do tênis também importam: um calçado meio apertado ou meio solto demais aumenta o atrito a cada passo. Vale testar qualquer tênis ou meia nova em treinos mais curtos antes de usar numa prova ou num treino longo importante, o mesmo cuidado que já vale para não estrear equipamento no dia da prova.",
-      "Se a assadura ou a bolha aparecer no meio do treino ou da prova, limpar a área e cobrir com um curativo, quando disponível, ajuda a terminar com menos desconforto. Depois, descansar a região até ela cicatrizar evita que o mesmo ponto volte a incomodar no treino seguinte."
-    ]
-  },
-  {
-    id: "treino-noturno-seguranca-e-visibilidade",
-    categoria: "Segurança",
-    titulo: "Treino noturno: como correr com segurança quando o calor empurra o treino para a noite",
-    resumo: "Com o sol do meio do dia cada vez mais forte, muita gente antecipa ou atrasa o treino para fugir do calor, e o número de corredores nas ruas à noite cresce nesta época do ano. Visibilidade e atenção ao ambiente ficam ainda mais importantes nesse horário.",
-    imagem: "https://images.pexels.com/photos/28766046/pexels-photo-28766046.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    corpo: [
-      "Conforme o calor do meio do dia fica mais difícil de encarar, é comum migrar parte do treino para o início da manhã ou para a noite, horários mais frescos. Treinar de noite, porém, traz cuidados de segurança e visibilidade que o treino de dia não exige.",
-      "Roupas claras ou com detalhes refletivos, e se possível uma luzinha de clipe ou uma lanterna de cabeça em trechos mais escuros, ajudam em dois sentidos: quem corre vê melhor o piso irregular, e quem dirige ou pedala por perto enxerga o corredor com antecedência suficiente para reagir.",
-      "Na escolha do trajeto, ruas mais movimentadas e bem iluminadas valem mais do que um atalho deserto, mesmo que esse atalho pareça mais rápido ou mais tranquilo. Treinar em dupla ou em grupo também ajuda, tanto pela companhia quanto pela segurança.",
-      "Manter atenção ao redor importa tanto quanto a roupa certa: correr com um fone no volume baixo, ou com só um lado no ouvido, deixa escutar o trânsito e qualquer coisa ao redor. Avisar alguém o trajeto e o horário previsto de volta é um cuidado simples que não custa nada.",
-      "Treinar de noite nos meses mais quentes é um ajuste razoável e muitas vezes necessário, não um problema em si. Mas merece o mesmo cuidado com segurança que qualquer outra mudança na rotina de treino, não menos."
-    ]
-  },
-  {
-    id: "protecao-solar-para-quem-corre-na-rua",
-    categoria: "Saúde",
-    titulo: "Protetor solar para quem corre: o que considerar além do fator de proteção",
-    resumo: "Treinar ao ar livre em dias mais claros e mais longos significa mais exposição ao sol acumulada ao longo das semanas, e o protetor solar, se usado do jeito errado, protege bem menos do que o rótulo promete. Alguns detalhes práticos fazem diferença para quem corre na rua.",
-    imagem: "https://images.pexels.com/photos/18408962/pexels-photo-18408962.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    corpo: [
-      "Quem treina na rua se expõe ao sol de um jeito diferente de quem passa o dia em ambiente fechado, e isso vale mesmo em dias nublados, quando a radiação ultravioleta continua presente. Escolher um protetor solar resistente à água e ao suor é o primeiro ajuste, porque o suor de um treino mais longo tira boa parte do produto comum rapidamente.",
-      "A quantidade e o momento de aplicar também importam: a maioria das pessoas usa menos protetor do que o recomendado, e passá-lo uns 20 a 30 minutos antes de sair de casa dá tempo da pele absorver melhor o produto antes do primeiro raio de sol.",
-      "Algumas áreas costumam ficar de fora na pressa do dia a dia: orelhas, nuca, a risca do cabelo no couro cabeludo e os lábios, que também se beneficiam de um protetor labial com proteção solar. Vale revisar essas áreas de tempos em tempos, não só o rosto e os braços.",
-      "Protetor solar não precisa fazer esse trabalho sozinho: boné ou viseira, óculos de sol com proteção UV e roupas técnicas com proteção solar embutida somam, principalmente em treinos mais longos sob sol direto. Os óculos escuros também evitam o esforço de ficar apertando os olhos por causa da claridade, o que ajuda a não cansar tanto o rosto durante o treino.",
-      "O efeito do sol no corredor é acumulado: mesmo sem nenhuma queimadura visível, anos de exposição repetida pesam na saúde da pele no longo prazo. Tratar o protetor solar como parte fixa da rotina de treino, do mesmo jeito que a hidratação, protege mais do que só o conforto do dia."
-    ]
-  },
-  {
-    id: "manter-o-ritmo-de-treino-nas-festas-de-fim-de-ano",
-    categoria: "Treino",
-    titulo: "Como manter o ritmo de treino nas festas de fim de ano sem perder o que já conquistou",
-    resumo: "Dezembro traz confraternizações, viagens e uma rotina fora do normal, e é comum o treino ser o primeiro compromisso a sair da agenda. Com a Ho Ho Run e a Corrida da Virada ACORDE fechando o calendário da região, um pouco de planejamento evita perder o condicionamento construído ao longo do ano.",
+    id: "planejar-temporada-de-corridas-2027",
+    categoria: "Planejamento",
+    titulo: "Como planejar sua temporada de corridas para 2027",
+    resumo: "Com boa parte do calendário de 2027 do Norte de Santa Catarina já confirmado no site da PaceFly, dezembro é um bom momento para escolher a prova objetivo do ano que vem e montar o treino com antecedência, em vez de se inscrever de última hora.",
     imagem: "https://images.pexels.com/photos/5319384/pexels-photo-5319384.jpeg?auto=compress&cs=tinysrgb&w=1200",
     corpo: [
-      "Dezembro desorganiza a rotina de quase todo mundo: festas de família, viagens, calor mais forte e uma agenda social bem mais cheia do que o normal. É esperado que o treino sinta esse impacto, e o objetivo realista nesse período é manter o condicionamento, não buscar grandes ganhos.",
-      "Trocar o treino completo por uma versão mais curta, como 20 a 30 minutos num ritmo leve, preserva muito mais a base aeróbica construída no ano do que pular o treino inteiro naquela semana mais cheia. Pouco treino ainda é melhor do que nenhum.",
-      "Para quem vai viajar nas festas, vale olhar um trajeto seguro perto de onde vai ficar antes mesmo de viajar, usando um aplicativo de mapas, ou simplesmente aceitar que aquela semana vai ter volume mais baixo mesmo, em vez de tentar encaixar o plano de treino inteiro num lugar e numa rotina diferentes.",
-      "Quem está de olho numa das provas que fecham o calendário da região, como a Ho Ho Run, em 6 de dezembro, ou a Corrida da Virada ACORDE, no réveillon de Blumenau, em 31 de dezembro, ganha ao manter alguns treinos em ritmo de prova dentro dessas semanas mais leves, para as pernas não estranharem o ritmo na hora da largada.",
-      "O ano novo sempre traz a sensação de reiniciar os planos do zero, mas o jeito mais fácil de chegar a janeiro já treinando bem é simplesmente não parar de vez em dezembro, mesmo que o volume fique bem mais baixo do que o normal."
+      "Com boa parte das provas de 2027 da região já confirmadas no calendário, dezembro é um bom momento para planejar a temporada do ano que vem com calma, em vez de se inscrever de última hora quando a prova já está com o lote de inscrição mais caro ou até esgotado.",
+      "O primeiro passo é escolher uma prova de referência, aquela que vai organizar o treino dos meses anteriores, e não necessariamente a mais próxima no calendário. Provas como a 32ª Meia Maratona de Joinville, em março, ou a Meia Maratona de Schroeder, no mesmo mês, já têm data e inscrição abertas e dão tempo suficiente de preparo para quem está nos 5 km ou nos 10 km hoje.",
+      "Depois da prova de referência, vale escolher uma ou duas provas de calendário, usadas como treino em ritmo de prova ao longo da preparação, sem a pressão de bater um tempo. Isso ajuda a testar estratégia de hidratação, calçado e ritmo antes do dia que realmente importa.",
+      "Montar o cronograma de treino de trás para frente, a partir da data da prova de referência, evita semanas apertadas demais perto do evento. Quem pretende migrar de distância, como sair dos 10 km para os 21 km, se beneficia especialmente de começar esse planejamento com alguns meses de antecedência.",
+      "Por fim, vale revisar a lista de provas periodicamente: novas datas e links de inscrição continuam sendo confirmados ao longo do verão, então o calendário de 2027 no site da PaceFly tende a crescer nos próximos meses."
+    ]
+  },
+  {
+    id: "recuperacao-pos-prova-nos-dias-seguintes",
+    categoria: "Saúde",
+    titulo: "Recuperação pós-prova: o que fazer nos dias seguintes à linha de chegada",
+    resumo: "Com a Corrida Bombeiros Voluntários recém disputada e a Speed Life Run, a Proma e a Ho Ho Run ainda por vir, vale lembrar que os dias depois da linha de chegada fazem parte do treino tanto quanto a prova em si.",
+    imagem: "https://images.pexels.com/photos/28766046/pexels-photo-28766046.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    corpo: [
+      "A linha de chegada marca o fim do esforço da prova, mas não o fim do trabalho do corpo: nas primeiras 24 a 48 horas depois, os músculos ainda estão se recuperando do impacto repetido da corrida, mesmo que a sensação de cansaço pareça ter passado rápido.",
+      "Nesse período, uma caminhada leve ou um treino bem curto e tranquilo ajuda a manter a circulação sem forçar os músculos ainda sensíveis, o que costuma funcionar melhor do que ficar completamente parado ou, no outro extremo, voltar direto ao treino forte do dia a dia.",
+      "Dormir bem nas noites seguintes à prova pesa mais do que qualquer recurso extra de recuperação, porque é durante o sono profundo que o corpo repara boa parte do tecido muscular que trabalhou na corrida.",
+      "Vale também prestar atenção a qualquer dor que não vem diminuindo com os dias, principalmente em articulações como joelho e tornozelo. Dor muscular comum tende a melhorar de forma constante; dor que persiste ou piora depois de alguns dias merece avaliação, em vez de ser tratada como cansaço normal.",
+      "Para quem já tem outra prova marcada em poucas semanas, como a Proma ou a Ho Ho Run em dezembro, a recuperação completa da prova anterior é o que garante treino de qualidade até a próxima largada, em vez de acumular cansaço de uma corrida para a outra."
+    ]
+  },
+  {
+    id: "ajustar-o-ritmo-no-calor-intenso",
+    categoria: "Técnica",
+    titulo: "Ajustar o ritmo no calor intenso sem perder a forma",
+    resumo: "Treinar no mesmo ritmo do inverno em pleno calor de dezembro é um dos jeitos mais comuns de forçar demais o corpo sem perceber. Pequenos ajustes no ritmo e no horário protegem o desempenho nos próximos meses.",
+    imagem: "https://images.pexels.com/photos/2461982/pexels-photo-2461982.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    corpo: [
+      "O calor por si só já exige mais do corpo: o coração trabalha mais para ajudar a dissipar o calor pela pele, então o mesmo ritmo que parecia confortável no inverno pode ficar bem mais pesado num dia de verão, mesmo sem nenhuma mudança no condicionamento.",
+      "Em vez de insistir no tempo por quilômetro de outros meses, vale guiar o treino pela sensação de esforço: se o ritmo de sempre está exigindo muito mais do que o normal num dia de calor, reduzir o passo é ajuste, não desistência.",
+      "Treinar mais cedo de manhã ou mais tarde à noite, fugindo do sol mais forte entre 11h e 16h, ajuda a manter um ritmo mais próximo do habitual com menos risco. Quando esse horário não é possível, encurtar o treino em troca de manter a intensidade costuma valer mais do que manter a distância toda sob o sol mais forte.",
+      "Os primeiros dias de uma onda de calor costumam ser os mais arriscados, porque o corpo ainda não se adaptou à temperatura mais alta. Depois de uma ou duas semanas treinando no calor, essa adaptação melhora naturalmente, e o mesmo esforço passa a parecer mais leve.",
+      "Sinais como tontura, calafrio mesmo no calor ou parada repentina de suar pedem parar o treino na hora e buscar sombra e água, não esperar o fim do percurso planejado. Ajustar o ritmo ao calor é o que permite treinar com consistência até a próxima prova do calendário."
+    ]
+  },
+  {
+    id: "alimentacao-antes-do-treino-no-calor",
+    categoria: "Nutrição",
+    titulo: "O que comer antes do treino em dias de calor",
+    resumo: "Treinar em jejum ou com o estômago muito pesado pesa mais no calor do que em dias frescos. Pequenos ajustes na refeição antes do treino ajudam a render melhor nos dias mais quentes do fim de ano.",
+    imagem: "https://images.pexels.com/photos/18408962/pexels-photo-18408962.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    corpo: [
+      "Em dias de calor, o corpo já está ocupado regulando a temperatura, e isso deixa menos energia disponível para digerir uma refeição pesada ao mesmo tempo em que corre. Por isso, uma refeição mais leve antes do treino costuma funcionar melhor no verão do que no inverno.",
+      "Carboidratos de fácil digestão, como banana, pão branco ou um punhado de frutas secas, fornecem energia rápida sem pesar no estômago, e podem ser consumidos de 30 a 60 minutos antes de um treino mais curto.",
+      "Para treinos mais longos, vale antecipar a refeição principal para uma ou duas horas antes de sair, dando tempo da digestão avançar antes do esforço. Alimentos muito gordurosos ou com excesso de fibra demoram mais para digerir e tendem a causar desconforto justamente nos dias mais quentes.",
+      "A hidratação começa antes do treino, não só durante: beber água com calma ao longo da manhã ou da tarde que antecede o treino deixa o corpo em melhores condições de suar e se refrigerar desde o primeiro quilômetro.",
+      "Treinar completamente em jejum no calor forte aumenta o risco de tontura e queda de energia no meio do percurso. Testar diferentes combinações de horário e alimento nos treinos, nunca no dia da prova, é o jeito mais seguro de descobrir o que funciona melhor para cada corredor."
+    ]
+  },
+  {
+    id: "escolher-o-tenis-certo-para-o-verao",
+    categoria: "Equipamento",
+    titulo: "Escolher o tênis certo para treinar no verão",
+    resumo: "Calor, suor e, às vezes, chuva de verão mudam as exigências do calçado de treino. Alguns pontos simples ajudam a escolher ou adaptar o tênis para os meses mais quentes do ano.",
+    imagem: "https://images.pexels.com/photos/2404056/pexels-photo-2404056.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    corpo: [
+      "O pé incha um pouco mais em dias de calor, então o mesmo tênis que serve perfeitamente no inverno pode ficar mais apertado no verão. Vale testar o calçado num horário mais quente do dia antes de decidir pelo número, em vez de provar só pela manhã, quando o pé costuma estar menos inchado.",
+      "Cabedais com mais tela e ventilação ajudam o pé a respirar e secar mais rápido depois de um treino de calor ou de uma chuva de verão repentina, reduzindo o risco de bolha por excesso de umidade dentro do calçado.",
+      "Meias sintéticas ou técnicas, que secam mais rápido que o algodão, continuam valendo tanto para dias de calor quanto para dias de chuva, já que ajudam a manter o pé mais seco por mais tempo durante o treino.",
+      "Ter dois pares de tênis para alternar entre os treinos, mesmo que pareça desnecessário, dá tempo de cada par secar e descomprimir o amortecimento entre um uso e outro, o que ajuda tanto no conforto quanto na vida útil do calçado nos meses de treino mais frequente.",
+      "Qualquer troca de tênis, mesmo dentro da mesma marca, merece alguns treinos curtos de adaptação antes de ser usada numa prova. O verão, com mais provas no calendário da região, não é o melhor momento para estrear calçado sem teste prévio."
+    ]
+  },
+  {
+    id: "sono-e-descanso-recuperacao-fora-do-treino",
+    categoria: "Saúde",
+    titulo: "Sono e descanso: a recuperação que acontece fora do treino",
+    resumo: "Treino, prova e alimentação ganham bastante atenção, mas o sono é onde boa parte da recuperação realmente acontece. Com a rotina mais cheia de dezembro se aproximando, vale proteger esse descanso de propósito.",
+    imagem: "https://images.pexels.com/photos/2402777/pexels-photo-2402777.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    corpo: [
+      "É durante o sono mais profundo que o corpo libera boa parte dos hormônios responsáveis por reparar o músculo trabalhado no treino, o que faz da noite de sono uma peça do treino tão importante quanto o treino em si.",
+      "Dormir menos do que o corpo precisa, mesmo que pareça compensado por um café antes do treino, costuma aparecer depois em forma de ritmo mais lento, sensação de esforço maior do que o normal e recuperação mais lenta entre um treino e outro.",
+      "Manter um horário de dormir parecido todos os dias, inclusive nos fins de semana, ajuda o corpo a entrar em sono profundo mais rápido do que uma rotina que varia bastante de um dia para o outro, o que tende a ficar mais difícil justamente em dezembro, com festas e compromissos fora do comum.",
+      "Treinos muito tarde da noite ou estimulantes como café perto da hora de dormir podem atrapalhar quem já tem dificuldade para pegar no sono, então vale observar se algum desses hábitos está competindo com o próprio descanso que o treino depende.",
+      "Nas semanas de mais provas no calendário, como agora com Proma, Ho Ho Run e Corrida da Virada ACORDE se aproximando, dormir bem nas noites antes da prova rende mais do que qualquer ajuste de última hora no treino ou na alimentação."
     ]
   }
 ];

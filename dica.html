@@ -3,6 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- LGPD: desliga o Google Analytics ate o aceite do visitante (cookies). Roda
+     ANTES da tag do GA injetada pelo Netlify. Nao adicionar a tag do GA aqui. -->
+<script>/* PaceFly LGPD */(function(){try{if(localStorage.getItem('pf_cookie_consent')!=='accepted'){window['ga-disable-G-V8G0SJSVRF']=true;}}catch(e){window['ga-disable-G-V8G0SJSVRF']=true;}})();</script>
+<script src="assets/consent.js" defer></script>
 <title>Dica | PaceFly</title>
 <meta name="description" content="Dicas práticas de treino, alimentação, vestuário e recuperação para corredores.">
 <link rel="canonical" href="https://pacefly.com.br/dica.html">
@@ -87,7 +91,7 @@
   </div>
 </footer>
 
-<script src="assets/data.js?v=20261122"></script>
+<script src="assets/data.js?v=20261122-2"></script>
 <script>
   const burger=document.getElementById('burger'), menu=document.getElementById('menu');
   burger.addEventListener('click',()=>menu.classList.toggle('open'));

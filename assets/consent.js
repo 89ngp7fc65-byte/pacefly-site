@@ -1,0 +1,121 @@
+/* PaceFly · Consentimento de cookies (LGPD)
+   ------------------------------------------------------------------
+   O desligamento ANTECIPADO do Google Analytics
+   (window['ga-disable-G-V8G0SJSVRF'] = true) acontece num script inline
+   no <head> de cada pagina, ANTES da tag do GA que o Netlify injeta.
+   Este arquivo cuida apenas do banner, da escolha do visitante e do
+   link de privacidade no rodape.
+
+   GA: G-V8G0SJSVRF. Cookies gravados pelo GA: _ga, _ga_V8G0SJSVRF.
+   Escolha guardada em localStorage['pf_cookie_consent'] = 'accepted' | 'rejected'.
+   Enquanto nao houver escolha, o GA fica desligado (ver script do <head>).
+*/
+(function () {
+  var GA_ID = 'G-V8G0SJSVRF';
+  var CHAVE = 'pf_cookie_consent';
+  var LINK_POLITICA = 'privacidade.html';
+
+  function ler() { try { return localStorage.getItem(CHAVE); } catch (e) { return null; } }
+  function gravar(v) { try { localStorage.setItem(CHAVE, v); } catch (e) {} }
+
+  function apagarCookiesGA() {
+    var nomes = ['_ga', '_ga_' + GA_ID.replace('G-', ''), '_gid', '_gat'];
+    var host = location.hostname;
+    var dominios = ['', host, '.' + host];
+    var partes = host.split('.');
+    if (partes.length > 2) { dominios.push('.' + partes.slice(-2).join('.')); }
+    nomes.forEach(function (n) {
+      dominios.forEach(function (d) {
+        document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (d ? '; domain=' + d : '');
+      });
+    });
+  }
+
+  var el = null;
+  function esconder() { if (el) { el.style.display = 'none'; } }
+
+  function aceitar() {
+    gravar('accepted');
+    window['ga-disable-' + GA_ID] = false;
+    esconder();
+    /* Recarrega para a tag do GA (injetada pelo Netlify) inicializar com o
+       rastreio ligado. So acontece uma vez, no clique em Aceitar. */
+    location.reload();
+  }
+
+  function recusar() {
+    gravar('rejected');
+    window['ga-disable-' + GA_ID] = true;
+    apagarCookiesGA();
+    esconder();
+  }
+
+  function montarBanner() {
+    if (document.getElementById('pf-cookie-banner')) { if (el) el.style.display = ''; return; }
+    var estilo = document.createElement('style');
+    estilo.textContent =
+      '#pf-cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:99999;' +
+      'background:#0c1e38;color:#eef3fa;font-family:Montserrat,Arial,sans-serif;' +
+      'box-shadow:0 -4px 24px rgba(0,0,0,.35);padding:16px 18px}' +
+      '#pf-cookie-banner .pf-ck-in{max-width:1040px;margin:0 auto;display:flex;' +
+      'align-items:center;gap:16px;flex-wrap:wrap;justify-content:center}' +
+      '#pf-cookie-banner p{margin:0;font-size:14px;line-height:1.5;flex:1;min-width:240px}' +
+      '#pf-cookie-banner a{color:#FFC400;font-weight:700;text-decoration:underline}' +
+      '#pf-cookie-banner .pf-ck-bts{display:flex;gap:10px;flex:0 0 auto}' +
+      '#pf-cookie-banner button{font-family:inherit;font-weight:800;font-size:14px;' +
+      'border-radius:999px;padding:11px 22px;cursor:pointer;border:2px solid transparent}' +
+      '#pf-ck-sim{background:#FFC400;color:#0c1e38}' +
+      '#pf-ck-nao{background:transparent;color:#eef3fa;border-color:rgba(255,255,255,.35)}' +
+      '@media(max-width:560px){#pf-cookie-banner .pf-ck-in{flex-direction:column;align-items:stretch}' +
+      '#pf-cookie-banner .pf-ck-bts{justify-content:center}}';
+    document.head.appendChild(estilo);
+
+    el = document.createElement('div');
+    el.id = 'pf-cookie-banner';
+    el.setAttribute('role', 'dialog');
+    el.setAttribute('aria-label', 'Aviso de cookies');
+    el.innerHTML =
+      '<div class="pf-ck-in">' +
+      '<p>Usamos cookies do Google Analytics para medir a audiência e melhorar o site. ' +
+      'Você escolhe: o Analytics só é ativado se você aceitar. ' +
+      'Saiba mais na <a href="' + LINK_POLITICA + '">Política de Privacidade</a>.</p>' +
+      '<div class="pf-ck-bts">' +
+      '<button id="pf-ck-nao" type="button">Recusar</button>' +
+      '<button id="pf-ck-sim" type="button">Aceitar</button>' +
+      '</div></div>';
+    document.body.appendChild(el);
+    document.getElementById('pf-ck-sim').addEventListener('click', aceitar);
+    document.getElementById('pf-ck-nao').addEventListener('click', recusar);
+  }
+
+  function linkRodape() {
+    try {
+      var footer = document.querySelector('footer');
+      if (!footer) { return; }
+      var jaTem = Array.prototype.some.call(footer.querySelectorAll('a'), function (a) {
+        return (a.getAttribute('href') || '').indexOf('privacidade') !== -1;
+      });
+      if (jaTem) { return; }
+      var p = document.createElement('p');
+      p.style.cssText = 'text-align:center;margin:10px 0 0;font-size:13px;opacity:.85';
+      p.innerHTML =
+        '<a href="' + LINK_POLITICA + '" style="color:inherit;text-decoration:underline">Política de Privacidade</a>' +
+        ' · <a href="#" id="pf-ck-pref" style="color:inherit;text-decoration:underline">Preferências de cookies</a>';
+      footer.appendChild(p);
+      var pref = document.getElementById('pf-ck-pref');
+      if (pref) { pref.addEventListener('click', function (ev) { ev.preventDefault(); window.pfCookies.reabrir(); }); }
+    } catch (e) {}
+  }
+
+  window.pfCookies = { reabrir: montarBanner, aceitar: aceitar, recusar: recusar };
+
+  function iniciar() {
+    linkRodape();
+    if (ler() === null) { montarBanner(); }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', iniciar);
+  } else {
+    iniciar();
+  }
+})();
