@@ -130,6 +130,7 @@
     const evImagem=heroImgs[ev.id]||heroDefault;
     const evUrl='https://pacefly.com.br/evento.html?id='+ev.id;
     const encerrada=window.pfInscricoesEncerradas?window.pfInscricoesEncerradas(ev):false;
+    const prazoBreve=window.pfInscricaoEncerrandoEmBreve?window.pfInscricaoEncerrandoEmBreve(ev):false;
     window.pfSEO({
       title: ev.nome+' | PaceFly',
       description: ev.descricao || ('Prova de rua em '+ev.cidade+', '+ev.dataExtenso+'. Distâncias: '+ev.distancias.join(', ')+'.'),
@@ -235,7 +236,7 @@
 
           <aside class="ev-side">
             <div class="side-card">
-              <div class="status-line ${encerrada?'status-encerrada-txt':'status-aberta-txt'}">${encerrada?'Inscrições encerradas':'Próxima prova'}</div>
+              <div class="status-line ${encerrada?'status-encerrada-txt':(prazoBreve?'status-breve-txt':'status-aberta-txt')}">${encerrada?'Inscrições encerradas':(prazoBreve?'Inscrições encerrando':'Próxima prova')}</div>
               <div class="valor" style="font-size:1.15rem">${ev.dataExtenso||''}</div>
               <div class="side-mini">
                 <div class="row">${I.calmini}<div><b>${ev.dia}/${ev.mes}/${ev.ano}</b><span>Data da prova</span></div></div>

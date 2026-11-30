@@ -24,6 +24,14 @@
      troca o CTA por "Inscrições encerradas" e mantém o link para
      a página oficial. Prova com data já passada é tratada como
      encerrada automaticamente, sem precisar do campo.
+   - "prazoInscricaoDia"/"prazoInscricaoMes"/"prazoInscricaoAno":
+     data limite de inscrição (quando o organizador divulga uma).
+     A partir dela o site calcula sozinho, todo dia, sem precisar
+     de deploy: prazo já vencido = "Inscrições encerradas" (mesma
+     regra acima, automática); prazo a até 7 dias de vencer, ainda
+     sem ter passado = selo "Inscrições encerrando" (aviso de
+     último prazo, diferente do selo "Em breve", que é sobre a
+     prova estar próxima, não sobre a inscrição).
    - Imagens: troque as URLs por fotos próprias/licenciadas antes
      de divulgar amplamente.
    ============================================================ */
@@ -34,62 +42,6 @@
 // ============================================================
 
 const PACEFLY_EVENTOS = [
-  {
-    "id": "neon-music-night-run-brusque-2026",
-    "nome": "Neon Music Night Run",
-    "dia": "28",
-    "mes": "11",
-    "mesTxt": "NOV",
-    "ano": 2026,
-    "dataExtenso": "28 de novembro de 2026",
-    "cidade": "Brusque, SC",
-    "largada": "Instalações da UNIFEBE – Centro Universitário de Brusque, às 19h30",
-    "organizador": "DTO Sports",
-    "edicao": "edição 2026",
-    "distancias": [
-      "10 km",
-      "5 km",
-      "Caminhada 3 km",
-      "Kids"
-    ],
-    "descricao": "Corrida noturna com música e iluminação neon pelas ruas de Brusque. Largada às 19h30 nas instalações da UNIFEBE, com corridas de 10 km e 5 km, caminhada de 3 km e corrida kids por faixa etária.",
-    "oficialUrl": "https://app.sprinta.com.br/e/neon-music-night-run-brusque-2026_212a"
-  },
-  {
-    "id": "corrida-speed-life-run-barra-velha",
-    "nome": "2ª Corrida Speed Life Run",
-    "dia": "29",
-    "mes": "11",
-    "mesTxt": "NOV",
-    "ano": 2026,
-    "dataExtenso": "29 de novembro de 2026",
-    "cidade": "Barra Velha, SC",
-    "largada": "Praça Lauro Loyola, Avenida Paraná, 96, Centro, às 7h (10 km) e 7h05 (5 km e caminhada de 3 km)",
-    "organizador": "Speed Life Run",
-    "edicao": "2ª edição",
-    "distancias": ["10 km", "5 km", "Caminhada 3 km", "Kids"],
-    "descricao": "Segunda edição da Speed Life Run, com percurso à beira-mar e perto da lagoa de Barra Velha. Largada dos 10 km às 7h e dos 5 km e caminhada de 3 km às 7h05, na Praça Lauro Loyola, com corrida kids às 8h30 e premiação às 9h15. A prova também tem versão virtual, para corredores de fora da cidade.",
-    "oficialUrl": "https://www.ticketsports.com.br/e/2-corrida-speed-life-run-85505"
-  },
-  {
-    "id": "corridas-unimed-circuito-sc-porto-uniao-2026",
-    "nome": "Corridas Unimed Circuito SC – etapa Porto União",
-    "dia": "29",
-    "mes": "11",
-    "mesTxt": "NOV",
-    "ano": 2026,
-    "dataExtenso": "29 de novembro de 2026",
-    "cidade": "Porto União, SC",
-    "largada": "Às 7h",
-    "organizador": "Circuito de Corridas Unimed SC",
-    "edicao": "etapa Porto União 2026",
-    "distancias": [
-      "21 km",
-      "5 km"
-    ],
-    "descricao": "Etapa de Porto União do Circuito de Corridas Unimed SC, com largada às 7h e provas de 21 km e 5 km, parte do calendário de etapas do circuito pelo estado.",
-    "oficialUrl": "https://ticketsports.com.br/e/corridas-unimed-circuito-sc---2026---etapa-porto-unio-86561"
-  },
   {
     "id": "ho-ho-run-joinville",
     "nome": "Ho Ho Run",
@@ -103,8 +55,9 @@ const PACEFLY_EVENTOS = [
     "organizador": "Number Esportes",
     "edicao": "Edição 2026",
     "distancias": ["5 km", "Kids", "Kangoo"],
-    "descricao": "Corrida noturna de Natal que integra a programação oficial de Natal da Prefeitura de Joinville, com percurso de 5 km pelo Centro, além de Corrida Kids e categoria Kangoo. Todos os participantes que concluírem a prova recebem medalha.",
-    "oficialUrl": "https://gruposnumber.ultranocode.com.br/i/ho-ho-run-joinville-2026-2026?g=2549c330456b45b6a6383955621ac2cc"
+    "descricao": "Corrida noturna de Natal que integra a programação oficial de Natal da Prefeitura de Joinville, com percurso de 5 km pelo Centro, além de Corrida Kids e categoria Kangoo. Todos os participantes que concluírem a prova recebem medalha. Página de inscrição da organização sem inscrição ativa no momento (conferido em 29/11/2026).",
+    "oficialUrl": "https://gruposnumber.ultranocode.com.br/i/ho-ho-run-joinville-2026-2026?g=2549c330456b45b6a6383955621ac2cc",
+    "inscricoesEncerradas": true
   },
   {
     "id": "corrida-rustica-trentina-rio-dos-cedros",
@@ -120,7 +73,10 @@ const PACEFLY_EVENTOS = [
     "edicao": "2ª edição",
     "distancias": ["5 km"],
     "descricao": "Segunda edição da Corrida Rústica Trentina, no Centro de Eventos de Rio dos Cedros, com largada no Pavilhão da Festa Trentina, na Rua Trento, e percurso de 5 km. A prova, que seria em outubro, teve a data alterada pela organização para 6 de dezembro.",
-    "oficialUrl": "https://www.kweventosesportivos.com.br/evento/corrida-rustica-trentina-2026"
+    "oficialUrl": "https://www.kweventosesportivos.com.br/evento/corrida-rustica-trentina-2026",
+    "prazoInscricaoDia": "26",
+    "prazoInscricaoMes": "11",
+    "prazoInscricaoAno": 2026
   },
   {
     "id": "corrida-proma-jaragua-do-sul",
@@ -136,7 +92,131 @@ const PACEFLY_EVENTOS = [
     "edicao": "5ª edição",
     "distancias": ["10 km", "5 km", "Caminhada 5 km", "Kids"],
     "descricao": "Quinta edição da Corrida Proma, organizada pelo Sesi Jaraguá do Sul, com largada principal às 6h e largada kids às 7h30. Os percursos são de 10 km, 5 km e caminhada de 5 km, com kit de camiseta, número de peito, chip e medalha. A retirada de kits acontece em 5 de dezembro, das 8h às 15h, na sede do Sesi Jaraguá do Sul, na Rua Walter Marquardt, 835, bairro Barra do Rio Molha. O local exato da largada ainda não foi divulgado pela organização.",
-    "oficialUrl": "https://www.movnow.com.br/eventos/235-corrida-proma-2026"
+    "oficialUrl": "https://www.movnow.com.br/eventos/235-corrida-proma-2026",
+    "prazoInscricaoDia": "29",
+    "prazoInscricaoMes": "11",
+    "prazoInscricaoAno": 2026
+  },
+  {
+    "id": "12a-corrida-de-natal-blumenau",
+    "nome": "12ª Corrida de Natal",
+    "dia": "06",
+    "mes": "12",
+    "mesTxt": "DEZ",
+    "ano": 2026,
+    "dataExtenso": "6 de dezembro de 2026",
+    "cidade": "Blumenau, SC",
+    "largada": "Shopping Park Europeu, às 18h (Corrida Kids às 17h)",
+    "organizador": "DTO Sports",
+    "edicao": "12ª edição",
+    "distancias": ["10 km", "5 km", "Kids"],
+    "descricao": "Décima segunda edição da Corrida de Natal de Blumenau, organizada pela DTO Sports, com largada às 18h no Shopping Park Europeu e Corrida Kids às 17h. Percursos de 10 km e 5 km.",
+    "oficialUrl": "https://app.sprinta.com.br/event/733996ada0628e858e"
+  },
+  {
+    "id": "3a-corrida-do-pelznickel-guabiruba",
+    "nome": "3ª Corrida do Pelznickel",
+    "dia": "06",
+    "mes": "12",
+    "mesTxt": "DEZ",
+    "ano": 2026,
+    "dataExtenso": "6 de dezembro de 2026",
+    "cidade": "Guabiruba, SC",
+    "largada": "Prefeitura Municipal de Guabiruba, às 6h30",
+    "organizador": "DTO Sports",
+    "edicao": "3ª edição",
+    "distancias": ["10 km", "5 km", "Caminhada 3 km", "Kids"],
+    "descricao": "Terceira edição da Corrida do Pelznickel, organizada pela DTO Sports, com largada às 6h30 em frente à Prefeitura Municipal de Guabiruba. Percursos de 10 km e 5 km, além de caminhada de 3 km e Corrida Kids.",
+    "oficialUrl": "https://app.sprinta.com.br/event/733996ab3c4e33def6"
+  },
+  {
+    "id": "1a-ampe-run-picarras",
+    "nome": "1ª Ampe Run",
+    "dia": "06",
+    "mes": "12",
+    "mesTxt": "DEZ",
+    "ano": 2026,
+    "dataExtenso": "6 de dezembro de 2026",
+    "cidade": "Balneário Piçarras, SC",
+    "largada": "Parque Linear do Itacolomi, na divisa com Barra Velha, às 6h",
+    "edicao": "1ª edição",
+    "distancias": ["10 km", "5 km", "Kids"],
+    "descricao": "Primeira edição da Ampe Run, com largada às 6h no Parque Linear do Itacolomi, na divisa entre Balneário Piçarras e Barra Velha. Percursos de 10 km e 5 km, além de Corrida Kids.",
+    "oficialUrl": "https://www.ticketsports.com.br/e/1%C2%AA+AMPE+RUN+PI%C3%87ARRAS+-+SC-88874",
+    "prazoInscricaoDia": "29",
+    "prazoInscricaoMes": "11",
+    "prazoInscricaoAno": 2026
+  },
+  {
+    "id": "eco-run-navegantes",
+    "nome": "Eco Run Navegantes",
+    "dia": "06",
+    "mes": "12",
+    "mesTxt": "DEZ",
+    "ano": 2026,
+    "dataExtenso": "6 de dezembro de 2026",
+    "cidade": "Navegantes, SC",
+    "largada": "Rua José Gaya, às 7h",
+    "edicao": "Edição 2026",
+    "distancias": ["10 km", "5 km"],
+    "descricao": "Corrida com largada às 7h na Rua José Gaya, em Navegantes, com percursos de 10 km e 5 km.",
+    "oficialUrl": "https://www.runningland.com.br/eco-run-navegantes-2026"
+  },
+  {
+    "id": "2a-night-run-natal-jaragua",
+    "nome": "2ª Night Run Natal Jaraguá",
+    "dia": "12",
+    "mes": "12",
+    "mesTxt": "DEZ",
+    "ano": 2026,
+    "dataExtenso": "12 de dezembro de 2026",
+    "cidade": "Jaraguá do Sul, SC",
+    "largada": "Via Verde, às 18h30",
+    "organizador": "Km Eventos e ACORJS",
+    "edicao": "2ª edição",
+    "distancias": ["5 km", "2,5 km"],
+    "descricao": "Segunda edição da Night Run Natal, organizada pela Km Eventos e pela ACORJS, com largada às 18h30 na Via Verde, em Jaraguá do Sul. Percursos de 5 km e 2,5 km.",
+    "oficialUrl": "https://eventos.km.esp.br/kmsports/evento/2-night-run-natal-jaragua",
+    "prazoInscricaoDia": "04",
+    "prazoInscricaoMes": "12",
+    "prazoInscricaoAno": 2026
+  },
+  {
+    "id": "2a-corrida-de-natal-de-brusque",
+    "nome": "2ª Corrida de Natal de Brusque",
+    "dia": "12",
+    "mes": "12",
+    "mesTxt": "DEZ",
+    "ano": 2026,
+    "dataExtenso": "12 de dezembro de 2026",
+    "cidade": "Brusque, SC",
+    "largada": "RiverMall, às 17h30",
+    "edicao": "2ª edição",
+    "distancias": ["10 km", "5 km", "3 km", "Caminhada 3 km"],
+    "descricao": "Segunda edição da Corrida de Natal de Brusque, com largada às 17h30 no RiverMall. Percursos de 10 km, 5 km e 3 km, além de caminhada de 3 km.",
+    "oficialUrl": "https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+DE+NATAL+DE+BRUSQUE-88428",
+    "prazoInscricaoDia": "03",
+    "prazoInscricaoMes": "12",
+    "prazoInscricaoAno": 2026
+  },
+  {
+    "id": "3a-alles-park-night-run-pomerode",
+    "nome": "3ª Alles Park Night Run",
+    "dia": "12",
+    "mes": "12",
+    "mesTxt": "DEZ",
+    "ano": 2026,
+    "dataExtenso": "12 de dezembro de 2026",
+    "cidade": "Pomerode, SC",
+    "largada": "Alles Park; horário a confirmar pela organização (18h30 ou 19h30, conforme a página oficial)",
+    "organizador": "FTA Sports",
+    "edicao": "3ª edição",
+    "distancias": ["10 km", "5 km", "Kids"],
+    "descricao": "Terceira edição da Alles Park Night Run, organizada pela FTA Sports, em Pomerode. Percursos de 10 km e 5 km, além de Corrida Kids.",
+    "oficialUrl": "https://www.ticketsports.com.br/e/3%C2%AA+ALLES+PARK+NIGHT+RUN-88234",
+    "prazoInscricaoDia": "06",
+    "prazoInscricaoMes": "12",
+    "prazoInscricaoAno": 2026
   },
   {
     "id": "corrida-ailos-civia-sao-bento-do-sul-2026",
@@ -147,7 +227,7 @@ const PACEFLY_EVENTOS = [
     "ano": 2026,
     "dataExtenso": "13 de dezembro de 2026",
     "cidade": "São Bento do Sul, SC",
-    "largada": "Igreja Matriz São José, Rua Otto Eduardo Lepper, 336",
+    "largada": "Igreja Matriz São José, Rua Otto Eduardo Lepper, 336, às 6h30",
     "organizador": "Ailos",
     "edicao": "3ª edição",
     "distancias": [
@@ -155,8 +235,29 @@ const PACEFLY_EVENTOS = [
       "Caminhada 3 km",
       "Kids"
     ],
-    "descricao": "Terceira edição da Corrida Ailos Civia pela Cooperação, com largada na Igreja Matriz São José, em São Bento do Sul. Corrida de 5 km, caminhada de 3 km e corrida kids.",
-    "oficialUrl": "https://www.ticketsports.com.br/e/corrida-ailos-civia-pela-cooperacao-edicao-sao-bento-do-sul-87819"
+    "descricao": "Terceira edição da Corrida Ailos Civia pela Cooperação, com largada às 6h30 na Igreja Matriz São José, em São Bento do Sul. Corrida de 5 km, caminhada de 3 km e corrida kids, com limite de 500 inscritos.",
+    "oficialUrl": "https://www.ticketsports.com.br/e/corrida-ailos-civia-pela-cooperacao-edicao-sao-bento-do-sul-87819",
+    "prazoInscricaoDia": "08",
+    "prazoInscricaoMes": "12",
+    "prazoInscricaoAno": 2026
+  },
+  {
+    "id": "4a-corrida-de-natal-de-apiuna",
+    "nome": "4ª Corrida de Natal",
+    "dia": "20",
+    "mes": "12",
+    "mesTxt": "DEZ",
+    "ano": 2026,
+    "dataExtenso": "20 de dezembro de 2026",
+    "cidade": "Apiúna, SC",
+    "largada": "Às 6h30",
+    "edicao": "4ª edição",
+    "distancias": ["10 km", "5 km", "Caminhada 3 km"],
+    "descricao": "Quarta edição da Corrida de Natal de Apiúna, com largada às 6h30. Percursos de 10 km e 5 km, além de caminhada de 3 km.",
+    "oficialUrl": "https://www.ticketsports.com.br/e/4%C2%AA+CORRIDA+DE+NATAL+DE+API%C3%9ANA-88216",
+    "prazoInscricaoDia": "06",
+    "prazoInscricaoMes": "12",
+    "prazoInscricaoAno": 2026
   },
   {
     "id": "corrida-da-virada-acorde-blumenau",
@@ -167,11 +268,11 @@ const PACEFLY_EVENTOS = [
     "ano": 2026,
     "dataExtenso": "31 de dezembro de 2026",
     "cidade": "Blumenau, SC",
-    "largada": "Prefeitura Municipal de Blumenau, Praça Vitor Konder, 2, Centro, às 6h",
+    "largada": "Prefeitura Municipal de Blumenau, Praça Vitor Konder, 2, Centro, às 6h30",
     "organizador": "KW Eventos Esportivos",
     "edicao": "6ª edição",
     "distancias": ["8 km", "Caminhada 3 km", "Kids"],
-    "descricao": "Sexta edição da Corrida da Virada ACORDE, tradicional prova de Réveillon de Blumenau, com largada às 6h na Praça Vitor Konder, em frente à Prefeitura Municipal. Percursos de 8 km e caminhada de 3 km, com inscrição gratuita para crianças de 2 a 13 anos na Corrida Kids.",
+    "descricao": "Sexta edição da Corrida da Virada ACORDE, tradicional prova de Réveillon de Blumenau, com largada às 6h30 na Praça Vitor Konder, em frente à Prefeitura Municipal. Percursos de 8 km e caminhada de 3 km, com inscrição gratuita para crianças de 2 a 13 anos na Corrida Kids.",
     "oficialUrl": "https://www.kweventosesportivos.com.br/evento/vi-corrida-da-virada-acorde-2026"
   },
   {
@@ -203,7 +304,10 @@ const PACEFLY_EVENTOS = [
     "edicao": "1ª edição",
     "distancias": ["8 km", "4 km"],
     "descricao": "Primeira edição da Corrida do Fritz, com largada às 7h na Câmara de Vereadores de Joinville e percursos de 8 km e 4 km. A organização da prova ainda não foi divulgada; a página de inscrição já está disponível.",
-    "oficialUrl": "https://www.ticketsports.com.br/e/1a-corrida-do-fritz-87974"
+    "oficialUrl": "https://www.ticketsports.com.br/e/1a-corrida-do-fritz-87974",
+    "prazoInscricaoDia": "10",
+    "prazoInscricaoMes": "12",
+    "prazoInscricaoAno": 2026
   },
   {
     "id": "corrida-do-jec",
@@ -219,7 +323,29 @@ const PACEFLY_EVENTOS = [
     "edicao": "Edição 2027",
     "distancias": ["7 km", "3,5 km", "Kids"],
     "descricao": "Corrida organizada pela KM Eventos com largada na Arena Joinville, no bairro Bucarein, e percursos de 7 km e 3,5 km, além de Corrida Kids. Horário de largada ainda a ser divulgado pela organização.",
-    "oficialUrl": "https://eventos.km.esp.br/kmsports/evento/corrida-do-jec-2027"
+    "oficialUrl": "https://eventos.km.esp.br/kmsports/evento/corrida-do-jec-2027",
+    "prazoInscricaoDia": "10",
+    "prazoInscricaoMes": "12",
+    "prazoInscricaoAno": 2026
+  },
+  {
+    "id": "2a-meia-maratona-de-canoinhas",
+    "nome": "2ª Meia Maratona de Canoinhas",
+    "dia": "24",
+    "mes": "01",
+    "mesTxt": "JAN",
+    "ano": 2027,
+    "dataExtenso": "24 de janeiro de 2027",
+    "cidade": "Canoinhas, SC",
+    "largada": "Estação Ferroviária de Marcílio Dias, às 6h",
+    "organizador": "Nikki Sports",
+    "edicao": "2ª edição",
+    "distancias": ["21 km", "5 km"],
+    "descricao": "Segunda edição da Meia Maratona de Canoinhas, organizada pela Nikki Sports, com largada às 6h na Estação Ferroviária de Marcílio Dias. Percursos de 21 km e 5 km, com limite de 450 vagas.",
+    "oficialUrl": "https://www.ticketsports.com.br/e/2%C2%AA+MEIA+MARATONA+DE+CANOINHAS+-88027",
+    "prazoInscricaoDia": "17",
+    "prazoInscricaoMes": "01",
+    "prazoInscricaoAno": 2027
   },
   {
     "id": "corrida-de-sao-jose",
@@ -250,7 +376,10 @@ const PACEFLY_EVENTOS = [
     "edicao": "1ª edição",
     "distancias": ["10 km", "5 km", "Kids"],
     "descricao": "Primeira edição da Corre, 89, organizada pela 42K Assessoria Esportiva, com largada no Mercado Municipal de Joinville às 6h para os percursos de 10 km e 5 km, e Corrida Kids a partir das 7h30.",
-    "oficialUrl": "https://site.ticketsports.com.br/Inscricao/categoria.aspx?__idEvento=88854&origem=novo-site&lang=en-US"
+    "oficialUrl": "https://site.ticketsports.com.br/Inscricao/categoria.aspx?__idEvento=88854&origem=novo-site&lang=en-US",
+    "prazoInscricaoDia": "15",
+    "prazoInscricaoMes": "02",
+    "prazoInscricaoAno": 2027
   },
   {
     "id": "meia-maratona-joinville-32",
@@ -265,8 +394,11 @@ const PACEFLY_EVENTOS = [
     "organizador": "KM Eventos",
     "edicao": "32ª edição",
     "distancias": ["21 km", "5 km"],
-    "descricao": "32ª edição da tradicional Meia Maratona de Joinville, organizada pela KM Eventos, com largada no Expocentro Edmundo Doubrawa e percursos de 21 km e 5 km. Inscrições abertas no Lote 01 (até 23/11, conforme a página oficial); horários de largada e retirada de kits serão divulgados na semana do evento.",
-    "oficialUrl": "https://eventos.km.esp.br/kmsports/evento/32-meia-maratona-de-joinville"
+    "descricao": "32ª edição da tradicional Meia Maratona de Joinville, organizada pela KM Eventos, com largada no Expocentro Edmundo Doubrawa e percursos de 21 km e 5 km. Inscrições no 2º lote (até 15/12, conforme a página oficial, com valor reajustado em relação ao 1º lote, encerrado em 23/11); horários de largada e retirada de kits serão divulgados na semana do evento.",
+    "oficialUrl": "https://eventos.km.esp.br/kmsports/evento/32-meia-maratona-de-joinville",
+    "prazoInscricaoDia": "15",
+    "prazoInscricaoMes": "12",
+    "prazoInscricaoAno": 2026
   },
   {
     "id": "meia-maratona-de-schroeder",
@@ -441,40 +573,40 @@ const PACEFLY_EVENTOS = [
 
 const PACEFLY_NOTICIAS = [
 {
-    id: "corrida-do-tatico-resultados-2026",
-    categoria: "Corrida do Tático",
-    titulo: "Corrida do Tático decide pódio por 1 segundo, e Vitor Estivalet de Souza vence pela terceira vez em 13 dias",
-    resumo: "A Corrida do Tático, no feriado de 20 de novembro, reuniu 741 concluintes em Joinville. Vitor Estivalet de Souza venceu o masculino por apenas 1 segundo e completou a terceira vitória em 13 dias em provas da região, cada uma numa distância diferente.",
-    dataTxt: "20 de novembro de 2026",
+    id: "ho-ho-run-joinville-historico-5a-edicao-2026",
+    categoria: "5ª Ho Ho Run Joinville",
+    titulo: "Ho Ho Run chega à 5ª edição e já é a corrida que fecha o ano das provas de rua em Joinville",
+    resumo: "A Ho Ho Run, corrida noturna de Natal que integra a programação oficial do Natal de Joinville, chega à 5ª edição em 6 de dezembro. Criada em 2022, a prova de 5 km cresceu a cada ano: de 1.049 concluintes em 2024 para 1.079 em 2025, com maioria feminina crescente (58% e depois 61% do pelotão). No calendário de provas da cidade, costuma ser a última corrida de rua do ano em Joinville.",
+    dataTxt: "6 de dezembro de 2026",
     local: "Joinville, SC",
-    imagem: "https://images.pexels.com/photos/2404056/pexels-photo-2404056.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    imagem: "https://images.pexels.com/photos/17789396/pexels-photo-17789396.jpeg?auto=compress&cs=tinysrgb&w=1200",
     fonteNome: "Number Esportes (organização da prova)",
-    fonteUrl: "https://number.esp.br",
+    fonteUrl: "https://www.nataldejoinville.com.br/atracoes/corrida-ho-ho-run/",
     corpo: [
-      "A Corrida do Tático, prova de 7 km organizada pela Number Esportes com largada no 1º Batalhão de Polícia Rodoviária, em Joinville, reuniu 741 concluintes no feriado de 20 de novembro, segundo o resultado oficial publicado pela organização da prova. As mulheres foram 322 do total, 43,5% do pelotão.",
-      "No masculino, Vitor Estivalet de Souza venceu com 22min55s, apenas 1 segundo à frente de Leonardo de Carvalho dos Santos, que fechou em 22min56s. No feminino, Rafaela Pereira liderou com 26min57s, com quase 2 minutos de vantagem sobre a segunda colocada, Amanda Silva, que cruzou a linha em 28min49s.",
-      "A disputa pelo masculino teve um detalhe que só aparece no tempo líquido: no relógio bruto da prova, Vitor e Leonardo cravaram exatamente o mesmo 22min57s, e foi o tempo líquido, contado a partir da passagem de cada atleta pelo tapete de largada, que definiu o 1º lugar por apenas 1 segundo.",
-      "A prova também teve categorias específicas para forças de segurança e Polícia Militar, com 131 participantes, 17,7% do total de concluintes.",
-      "Foi a terceira vitória de Vitor Estivalet de Souza em 13 dias em provas da região: antes do Tático, ele já tinha vencido os 10 km da 10ª Meia Maratona de Piracity, em 8 de novembro, e os 5 km da 6ª Corrida Bombeiros Voluntários, em 15 de novembro, cada uma numa distância diferente. Mais informações sobre a Corrida do Tático estão disponíveis na página oficial da Number Esportes."
+      "A Ho Ho Run chega à 5ª edição neste ano, com largada marcada para domingo, 6 de dezembro, na Arena de Prova, na Rua Rio Branco, no Centro de Joinville. A prova integra a programação oficial do Natal de Joinville e tem percurso principal de 5 km, além da Corrida Kids e da categoria Kangoo. Todos os participantes que concluírem a prova principal recebem medalha.",
+      "Criada em 2022, a corrida é organizada pela Number Esportes e cresceu a cada edição. Em 2023, na 2ª edição, a Prefeitura de Joinville estimava reunir cerca de mil corredores na noite de 3 de dezembro daquele ano. Em 2024, na 3ª edição, a prova confirmou 1.049 concluintes somando as três modalidades: 1.010 na corrida principal de 5 km (587 mulheres e 423 homens), 20 na categoria Kangoo e 19 na 5 km adaptada, segundo o resultado oficial divulgado pela organização da prova. Os melhores tempos da 5 km principal naquele ano foram 16min12s no masculino e 19min36s no feminino. Em 2025, na 4ª edição, a prova cresceu de novo: 1.079 concluintes na 5 km, com 658 mulheres e 421 homens. Os melhores tempos de 2025 foram 16min25s no masculino e 20min17s no feminino.",
+      "Chama atenção a maioria feminina na 5 km principal, que não só se mantém como cresce: 58% do pelotão em 2024 e 61% em 2025, numa prova que mistura esporte com o clima natalino da cidade: trajeto pelo Centro decorado para o Natal, fantasias temáticas no pelotão e largada à noite, bem diferente da maioria das corridas de rua da região, normalmente disputadas de manhã cedo.",
+      "Para quem mora em Joinville, a Ho Ho Run também carrega um significado simbólico: no calendário de provas de rua da própria cidade, costuma ser a última antes da virada do ano, com a corrida seguinte dentro de Joinville só em janeiro, na 1ª Corrida do Fritz, dia 17. Virou, para boa parte do pelotão joinvilense, a corrida que fecha o ano antes do Réveillon.",
+      "A página de inscrição da 5ª edição, na plataforma da própria Number Esportes, não estava com inscrições ativas na checagem mais recente, em 29 de novembro. Mais informações sobre valores, lotes e retirada de kit devem ser divulgadas pela organização na página oficial do evento."
     ]
   },
 {
-    id: "6a-corrida-bombeiros-voluntarios-joinville-resultados-2026",
-    categoria: "6ª Corrida Bombeiros Voluntários",
-    titulo: "6ª Corrida Bombeiros Voluntários decide pódios dos 5 km e 9 km em Joinville",
-    resumo: "A 6ª Corrida Bombeiros Voluntários teve largada às 6h deste domingo, 15 de novembro, na Unidade Central dos Bombeiros Voluntários de Joinville, somando os percursos de 5 km e 9 km. Veja os pódios masculino e feminino de cada distância, no resultado oficial publicado pela organização da prova.",
-    dataTxt: "15 de novembro de 2026",
-    local: "Joinville, SC",
+    id: "corrida-speed-life-run-barra-velha-resultados-2026",
+    categoria: "2ª Corrida Speed Life Run",
+    titulo: "2ª Corrida Speed Life Run reúne 960 corredores em Barra Velha, e Luciano Manfio vence pela segunda vez em 15 dias",
+    resumo: "A 2ª Corrida Speed Life Run levou 960 corredores às ruas de Barra Velha neste domingo, 29 de novembro, nos percursos de 10 km e 5 km à beira-mar, com mulheres somando 55% dos concluintes. No masculino dos 10 km, Luciano Manfio venceu pela segunda vez em 15 dias: ele também tinha vencido os 9 km da Corrida dos Bombeiros Voluntários, em Joinville, no dia 15 de novembro.",
+    dataTxt: "29 de novembro de 2026",
+    local: "Barra Velha, SC",
     imagem: "https://images.pexels.com/photos/28766046/pexels-photo-28766046.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "Number Esportes (organização da prova)",
-    fonteUrl: "https://www.ticketsports.com.br/e/6%C2%AA+CORRIDA+BOMBEIROS+VOLUNT%C3%81RIOS+JOINVILLE-87309",
+    fonteNome: "Speed Life Run (organização da prova)",
+    fonteUrl: "https://www.ticketsports.com.br/e/2-corrida-speed-life-run-85505",
     corpo: [
-      "A 6ª Corrida Bombeiros Voluntários, organizada pela Number Esportes em apoio aos Bombeiros Voluntários de Joinville, teve largada às 6h deste domingo, 15 de novembro, na Unidade Central da corporação, na Rua Jaguaruna. O pelotão somou os percursos de 9 km e 5 km, conforme o resultado oficial publicado pela organização da prova.",
-      "Nos 9 km, distância mais longa do dia, Luciano Manfio foi o primeiro a cruzar a linha de chegada, com 30min19s, seguido por Joel Rodrigues, em 31min34s, e Leonardo Henrique Gasperi, que completou o pódio masculino em 32min22s.",
-      "No feminino dos 9 km, Josiany Pricila Batista Moreira liderou com 40min16s, com Rachel Gomes em segundo lugar, a 9 segundos, em 40min25s, e Gisleine Regina Stuckel completando o pódio em terceiro, com 40min50s.",
-      "Nos 5 km, Vitor Estivalet de Souza venceu com 16min54s. O pódio masculino foi completado por Vitor Jr. Marques, em segundo lugar, com 16min57s, e William Ferrera da Silva, em terceiro, com 16min56s, conforme a ordem de chegada divulgada pela organização.",
-      "No feminino dos 5 km, Mariana Coelho Strutzel levou a melhor com 20min50s, seguida por Júlia Cristina Broilo Xavier, em 20min57s, e Karina de Sá Rodrigues, em terceiro lugar, com 21min02s.",
-      "As inscrições para a 6ª edição se encerraram em 3 de novembro. Mais informações sobre a prova estão disponíveis na página oficial do evento, no Ticket Sports."
+      "A 2ª Corrida Speed Life Run teve largada na Praça Lauro Loyola, em Barra Velha, neste domingo, 29 de novembro, com os 10 km às 7h e os 5 km e a caminhada de 3 km às 7h05, segundo a programação divulgada pela organização. Ao todo, 960 corredores completaram as duas distâncias, num percurso à beira-mar e perto da lagoa da cidade.",
+      "As mulheres somaram 527 das 960 pessoas que cruzaram a linha de chegada, 54,9% do total. A maioria feminina apareceu sobretudo nos 5 km, onde elas foram 416 das 712 concluintes (58,4%); nos 10 km, os homens foram maioria, 137 das 248 pessoas (55,2%).",
+      "Nos 10 km, Luciano Manfio venceu com 35min39s, seguido por Oscar Alejandro Cordoba (36min44s) e Jorge Nestor Pereira (36min59s). No feminino da mesma distância, Tatiana Gomes liderou com 39min30s, à frente de Pamela Policarpo (44min57s) e Erica Koaski (46min00s).",
+      "É a segunda vitória de Luciano Manfio em 15 dias: ele também tinha vencido os 9 km da 6ª Corrida Bombeiros Voluntários, em Joinville, no dia 15 de novembro, com 30min19s, segundo o resultado oficial publicado pela organização daquela prova.",
+      "Nos 5 km, Guilherme Machado Lopes fechou em primeiro com 18min18s, à frente de Luiz Fernando Chaves de Oliveira (18min35s) e Edilson Ferreira de Araujo Neto (18min36s). No feminino, Bruna Macedo Teixeira venceu com 22min35s, seguida por Maria da Glória Marinho Melo Ferreira (22min50s) e Patrícia de Oliveira (23min51s).",
+      "A prova, organizada pela Speed Life Run, também teve corrida kids, premiação e uma versão virtual para corredores de fora da cidade. Mais informações sobre a 2ª Corrida Speed Life Run estão disponíveis na página oficial do evento, no Ticket Sports."
     ]
   },
 {
@@ -718,18 +850,43 @@ function pfAplicar(item, ov) {
   if (ov.parceiro) m.parceiro = ov.parceiro; // 'sim' marca o evento como parceiro
   if (ov.cupom) m.cupom = ov.cupom;          // código do cupom (para badge no calendário)
   if (ov['inscricoes-encerradas']) m.inscricoesEncerradas = /^(sim|true|1)$/i.test(ov['inscricoes-encerradas']);
+  if (ov['prazo-inscricao']) {
+    var pPrazo = ov['prazo-inscricao'].match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+    if (pPrazo) {
+      m.prazoInscricaoDia = pPrazo[1];
+      m.prazoInscricaoMes = pPrazo[2];
+      m.prazoInscricaoAno = parseInt(pPrazo[3], 10);
+    }
+  }
   return m;
 }
 
+/* Dias até o prazo de inscrição (campo "prazoInscricaoDia/Mes/Ano"), quando a
+   prova tiver esse prazo divulgado. Positivo = faltam N dias; zero = vence hoje;
+   negativo = já venceu. null quando a prova não tem prazo de inscrição cadastrado
+   (nesse caso só a data da prova decide o status, como sempre foi). */
+function pfDiasAtePrazoInscricao(ev) {
+  if (!ev) return null;
+  var dia = parseInt(ev.prazoInscricaoDia, 10), mes = parseInt(ev.prazoInscricaoMes, 10), ano = parseInt(ev.prazoInscricaoAno, 10);
+  if (!dia || !mes || !ano) return null;
+  var prazo = new Date(ano, mes - 1, dia);
+  var hoje = new Date();
+  hoje.setHours(0, 0, 0, 0);
+  return Math.round((prazo - hoje) / 86400000);
+}
+
 /* Inscrição encerrada? Fonte única usada pelo calendário e pela página do evento.
-   Duas situações contam: o campo "inscricoesEncerradas": true no objeto da prova,
-   para quando a inscrição fecha antes do dia da corrida, e a data da prova já ter
-   passado, que encerra sozinha sem precisar editar nada. O dia da prova ainda
-   conta como aberto, porque costuma haver inscrição de última hora na retirada
-   de kit. */
+   Três situações contam: o campo "inscricoesEncerradas": true no objeto da prova
+   (uso manual, para quando não há uma data de prazo exata divulgada); o prazo de
+   inscrição ("prazoInscricaoDia/Mes/Ano") já ter passado, o que encerra sozinho,
+   todo dia, sem precisar editar nada nem esperar o próximo deploy; e a data da
+   prova já ter passado, que também encerra sozinha. O dia da prova ainda conta
+   como aberto, porque costuma haver inscrição de última hora na retirada de kit. */
 function pfInscricoesEncerradas(ev) {
   if (!ev) return false;
   if (ev.inscricoesEncerradas === true) return true;
+  var diasPrazo = pfDiasAtePrazoInscricao(ev);
+  if (diasPrazo !== null && diasPrazo < 0) return true;
   var dia = parseInt(ev.dia, 10), mes = parseInt(ev.mes, 10), ano = parseInt(ev.ano, 10);
   if (!dia || !mes || !ano) return false;
   var dataProva = new Date(ano, mes - 1, dia);
@@ -738,6 +895,17 @@ function pfInscricoesEncerradas(ev) {
   return dataProva < hoje;
 }
 window.pfInscricoesEncerradas = pfInscricoesEncerradas;
+
+/* Inscrição encerrando em breve: o prazo de inscrição está cadastrado, ainda não
+   venceu, mas vence em até 7 dias. Aviso diferente do selo "Em breve" do
+   calendário (que é sobre a PROVA acontecer em breve, não sobre a inscrição). */
+function pfInscricaoEncerrandoEmBreve(ev) {
+  if (!ev) return false;
+  if (pfInscricoesEncerradas(ev)) return false;
+  var diasPrazo = pfDiasAtePrazoInscricao(ev);
+  return diasPrazo !== null && diasPrazo >= 0 && diasPrazo <= 7;
+}
+window.pfInscricaoEncerrandoEmBreve = pfInscricaoEncerrandoEmBreve;
 
 function pfLista(tipo, lista) {
   return Promise.all(lista.map(function (it) {

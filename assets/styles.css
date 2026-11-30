@@ -108,6 +108,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdro
 .tag.soon{background:rgba(0,200,83,.14);color:#0a8a3d}
 .tag.parceiro{background:#0057B8;color:#fff;font-weight:700}
 .tag.encerrada{background:rgba(58,68,74,.12);color:#4a565e}
+.tag.breve-insc{background:rgba(138,107,0,.14);color:#8a6b00}
 .evt-cta{margin-top:auto;border-top:1px solid var(--linha);padding:13px 20px;font-weight:700;font-size:.85rem;color:var(--cinza);display:inline-flex;align-items:center;gap:6px;transition:.15s}
 .evt-cta svg{width:16px;height:16px;transition:.2s}
 .cal-nota,.cal-vazio{font-size:.82rem;color:var(--cinza-cl);margin-top:22px}

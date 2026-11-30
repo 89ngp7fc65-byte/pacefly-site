@@ -202,8 +202,7 @@
 
     <div class="cal-filtros" id="calFiltros">
       <button class="chip" data-mes="todos" data-ano="todos">Todas</button>
-      <button class="chip on" data-mes="11" data-ano="2026">Novembro</button>
-      <button class="chip" data-mes="12" data-ano="2026">Dezembro</button>
+      <button class="chip on" data-mes="12" data-ano="2026">Dezembro</button>
       <button class="chip" data-mes="01" data-ano="2027">Janeiro</button>
       <button class="chip" data-mes="02" data-ano="2027">Fevereiro</button>
       <button class="chip" data-mes="03" data-ano="2027">Março</button>
@@ -512,6 +511,7 @@
       const dataEv=new Date(e.ano,parseInt(e.mes)-1,parseInt(e.dia));
       const dias=Math.round((dataEv-hoje)/86400000);
       const encerrada=window.pfInscricoesEncerradas?window.pfInscricoesEncerradas(e):false;
+      const prazoBreve=window.pfInscricaoEncerrandoEmBreve?window.pfInscricaoEncerrandoEmBreve(e):false;
       const soon=!encerrada&&dias>=0&&dias<=14;
       const dist=e.distancias.slice(0,3).map(d=>`<span class="tag km">${d}</span>`).join('');
       const a=document.createElement('a');
@@ -529,6 +529,7 @@
           ${dist}
           ${soon?'<span class="tag soon">Em breve</span>':''}
           ${encerrada?'<span class="tag encerrada">Inscrições encerradas</span>':''}
+          ${prazoBreve?'<span class="tag breve-insc">Inscrições encerrando</span>':''}
           ${e.parceiro==='sim'?'<span class="tag parceiro">Parceiro PaceFly</span>':''}
         </div>
         <span class="evt-cta">Ver detalhes ${setaSVG}</span>`;
