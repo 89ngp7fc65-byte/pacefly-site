@@ -1022,6 +1022,32 @@ function pfJSONLD(obj) {
   document.head.appendChild(script);
 }
 
+/* ============================================================
+   PAGE_VIEW MANUAL COM ROTULO CORRETO (GA4)
+   ------------------------------------------------------------
+   evento.html, noticia.html e dica.html resolvem o item pelo id de
+   forma assincrona (pfLista/pfParceiro). O page_view AUTOMATICO que
+   o gtag dispara no gtag('config',...) injetado pelo Netlify sai
+   ANTES disso, sempre com o titulo generico do template ("Evento |
+   PaceFly" etc), por isso o Realtime do GA4 mostrava quase tudo sob
+   o mesmo rotulo generico em vez do nome de cada evento/noticia/dica.
+   Essas 3 paginas desligam esse automatico no proprio <head>
+   (gtag('set',{send_page_view:false})) e chamam esta funcao uma
+   unica vez, manualmente, quando o rotulo certo ja e conhecido.
+   'rotulo' e so o texto que aparece no relatorio do GA4 (ex.: "Evento
+   | Ho Ho Run 2026"); nao muda a <title> real da pagina, a URL
+   canonica nem nenhum outro dado enviado. Nao mexe na contagem total
+   de visualizacoes: continua exatamente 1 page_view por carregamento,
+   so que com o rotulo certo em vez do generico.
+   ============================================================ */
+function pfPageView(rotulo, url) {
+  try {
+    if (typeof gtag === 'function') {
+      gtag('event', 'page_view', { page_title: rotulo, page_location: url || location.href });
+    }
+  } catch (e) {}
+}
+
 if (typeof window !== "undefined") {
   window.pfTexto = pfTexto;
   window.pfAplicar = pfAplicar;
@@ -1034,4 +1060,5 @@ if (typeof window !== "undefined") {
   window.pfImg = pfImg;
   window.pfSEO = pfSEO;
   window.pfJSONLD = pfJSONLD;
+  window.pfPageView = pfPageView;
 }

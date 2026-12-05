@@ -6,7 +6,7 @@
 <!-- LGPD + Consent Mode v2: consentimento do Google Analytics comeca negado
      e so passa a concedido apos o aceite (cookies). Roda ANTES da tag do GA
      injetada pelo Netlify. Nao adicionar a tag do GA aqui. -->
-<script>/* PaceFly Consent Mode v2 */window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});(function(){try{if(localStorage.getItem('pf_cookie_consent')==='accepted'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}})();</script>
+<script>/* PaceFly Consent Mode v2 */window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});(function(){try{if(localStorage.getItem('pf_cookie_consent')==='accepted'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}})();gtag('set',{'send_page_view':false});</script>
 <script src="assets/consent.js" defer></script>
 <title>Evento | PaceFly</title>
 <meta name="description" content="Detalhes da prova: data, distâncias e link oficial de inscrição.">
@@ -116,6 +116,8 @@
   };
   const heroDefault="https://images.pexels.com/photos/5319384/pexels-photo-5319384.jpeg?auto=compress&cs=tinysrgb&w=1400";
 
+  let jaMediu=false;
+  function medir(rotulo,url){ if(jaMediu) return; jaMediu=true; pfPageView(rotulo,url); }
   async function render(){
     const id=new URLSearchParams(location.search).get('id');
     const [evs, parceiro]=await Promise.all([
@@ -126,6 +128,7 @@
     const alvo=document.getElementById('evConteudo');
     if(!ev){
       alvo.innerHTML=`<section class="wrap" style="padding:90px 0;text-align:center"><h1>Evento não encontrado</h1><p style="color:var(--cinza-cl);margin:14px 0 26px">O evento que você procura pode ter saído do calendário.</p><a class="btn btn-azul" href="index.html#calendario">Voltar ao calendário</a></section>`;
+      medir(document.title, location.href);
       return;
     }
     const evImagem=heroImgs[ev.id]||heroDefault;
@@ -157,6 +160,7 @@
       "organizer":ev.organizador?{"@type":"Organization","name":ev.organizador}:undefined,
       "offers":ev.oficialUrl?{"@type":"Offer","url":ev.oficialUrl,"availability":encerrada?"https://schema.org/SoldOut":"https://schema.org/InStock"}:undefined
     });
+    medir('Evento | '+ev.nome, evUrl);
     const distPills=ev.distancias.map(d=>`<span class="dist-pill">${d}</span>`).join('');
     const temLink=!!ev.oficialUrl;
 
@@ -252,7 +256,7 @@
         </div>
       </div>`;
   }
-  render();
+  render().catch(function(){ medir(document.title, location.href); });
 </script>
 <script src="assets/ui.js"></script>
 </body>

@@ -6,7 +6,7 @@
 <!-- LGPD + Consent Mode v2: consentimento do Google Analytics comeca negado
      e so passa a concedido apos o aceite (cookies). Roda ANTES da tag do GA
      injetada pelo Netlify. Nao adicionar a tag do GA aqui. -->
-<script>/* PaceFly Consent Mode v2 */window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});(function(){try{if(localStorage.getItem('pf_cookie_consent')==='accepted'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}})();</script>
+<script>/* PaceFly Consent Mode v2 */window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});(function(){try{if(localStorage.getItem('pf_cookie_consent')==='accepted'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}})();gtag('set',{'send_page_view':false});</script>
 <script src="assets/consent.js" defer></script>
 <title>Dica | PaceFly</title>
 <meta name="description" content="Dicas práticas de treino, alimentação, vestuário e recuperação para corredores.">
@@ -97,6 +97,8 @@
   const burger=document.getElementById('burger'), menu=document.getElementById('menu');
   burger.addEventListener('click',()=>menu.classList.toggle('open'));
 
+  let jaMediu=false;
+  function medir(rotulo,url){ if(jaMediu) return; jaMediu=true; pfPageView(rotulo,url); }
   async function render(){
     const id=new URLSearchParams(location.search).get('id');
     const lista=await pfLista('dicas', window.PACEFLY_DICAS||[]);
@@ -104,6 +106,7 @@
     const alvo=document.getElementById('dicaConteudo');
     if(!d){
       alvo.innerHTML=`<section class="wrap" style="padding:90px 0;text-align:center"><h1>Dica não encontrada</h1><p style="color:var(--cinza-cl);margin:14px 0 26px">Este conteúdo pode ter sido movido.</p><a class="btn btn-azul" href="index.html#dicas">Ver todas as dicas</a></section>`;
+      medir(document.title, location.href);
       return;
     }
     const dUrl='https://pacefly.com.br/dica.html?id='+d.id;
@@ -125,6 +128,7 @@
       "author":{"@type":"Organization","name":"PaceFly"},
       "publisher":{"@type":"Organization","name":"PaceFly","logo":{"@type":"ImageObject","url":"https://pacefly.com.br/assets/PaceFly_Logo_Oficial.png"}}
     });
+    medir('Dica | '+d.titulo, dUrl);
     const corpo=(d.corpo||[]).map(p=>`<p>${p}</p>`).join('');
 
     const outras=lista.filter(x=>x.id!==d.id).slice(0,3).map(o=>`
@@ -151,7 +155,7 @@
       </article>
       ${outras?`<section class="art-outras"><div class="wrap"><h2>Outras dicas</h2><div class="outras-grid">${outras}</div></div></section>`:''}`;
   }
-  render();
+  render().catch(function(){ medir(document.title, location.href); });
 </script>
 <script src="assets/ui.js"></script>
 </body>
