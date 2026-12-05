@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<!-- LGPD: desliga o Google Analytics ate o aceite do visitante (cookies). Roda
-     ANTES da tag do GA injetada pelo Netlify. Nao adicionar a tag do GA aqui. -->
-<script>/* PaceFly LGPD */(function(){try{if(localStorage.getItem('pf_cookie_consent')!=='accepted'){window['ga-disable-G-V8G0SJSVRF']=true;}}catch(e){window['ga-disable-G-V8G0SJSVRF']=true;}})();</script>
+<!-- LGPD + Consent Mode v2: consentimento do Google Analytics comeca negado
+     e so passa a concedido apos o aceite (cookies). Roda ANTES da tag do GA
+     injetada pelo Netlify. Nao adicionar a tag do GA aqui. -->
+<script>/* PaceFly Consent Mode v2 */window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});(function(){try{if(localStorage.getItem('pf_cookie_consent')==='accepted'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}})();</script>
 <script src="assets/consent.js" defer></script>
 <!-- Google Analytics 4: a tag da PaceFly (G-V8G0SJSVRF) é injetada pelo Netlify em todas as páginas
      (Site configuration > Snippet injection). NÃO repita a tag aqui, senão cada visita conta duas vezes.

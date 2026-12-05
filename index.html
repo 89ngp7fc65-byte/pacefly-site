@@ -3,9 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- LGPD: desliga o Google Analytics ate o aceite do visitante (cookies). Roda
-     ANTES da tag do GA injetada pelo Netlify. Nao adicionar a tag do GA aqui. -->
-<script>/* PaceFly LGPD */(function(){try{if(localStorage.getItem('pf_cookie_consent')!=='accepted'){window['ga-disable-G-V8G0SJSVRF']=true;}}catch(e){window['ga-disable-G-V8G0SJSVRF']=true;}})();</script>
+<!-- LGPD + Consent Mode v2: consentimento do Google Analytics comeca negado
+     e so passa a concedido apos o aceite (cookies). Roda ANTES da tag do GA
+     injetada pelo Netlify. Nao adicionar a tag do GA aqui. -->
+<script>/* PaceFly Consent Mode v2 */window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});(function(){try{if(localStorage.getItem('pf_cookie_consent')==='accepted'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}})();</script>
 <script src="assets/consent.js" defer></script>
 <title>PaceFly | Corrida de rua em Joinville e região</title>
 <meta name="description" content="Calendário de provas, dicas, notícias e assessoria esportiva para corredores de Joinville e do norte de Santa Catarina.">

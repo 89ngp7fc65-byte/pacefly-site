@@ -1,14 +1,17 @@
-/* PaceFly · Consentimento de cookies (LGPD)
+/* PaceFly · Consentimento de cookies (LGPD) + Google Consent Mode v2
    ------------------------------------------------------------------
-   O desligamento ANTECIPADO do Google Analytics
-   (window['ga-disable-G-V8G0SJSVRF'] = true) acontece num script inline
-   no <head> de cada pagina, ANTES da tag do GA que o Netlify injeta.
-   Este arquivo cuida apenas do banner, da escolha do visitante e do
-   link de privacidade no rodape.
+   O script inline no <head> de cada pagina (ANTES da tag do GA que o
+   Netlify injeta) define o consentimento padrao do Analytics como negado
+   (gtag('consent','default',{...:'denied'})). Este arquivo cuida do
+   banner, da escolha do visitante, de conceder/revogar o consentimento
+   via gtag('consent','update',...) e do link de privacidade no rodape.
 
-   GA: G-V8G0SJSVRF. Cookies gravados pelo GA: _ga, _ga_V8G0SJSVRF.
-   Escolha guardada em localStorage['pf_cookie_consent'] = 'accepted' | 'rejected'.
-   Enquanto nao houver escolha, o GA fica desligado (ver script do <head>).
+   GA: G-V8G0SJSVRF. Cookies gravados pelo GA quando concedido: _ga,
+   _ga_V8G0SJSVRF. Escolha guardada em
+   localStorage['pf_cookie_consent'] = 'accepted' | 'rejected'.
+   Enquanto nao houver escolha (ou se for recusada), o consentimento
+   fica negado: o GA4 so recebe sinais anonimos sem cookie (ping de
+   modelagem do Consent Mode), nunca usa _ga/_ga_V8G0SJSVRF.
 */
 (function () {
   var GA_ID = 'G-V8G0SJSVRF';
@@ -34,18 +37,34 @@
   var el = null;
   function esconder() { if (el) { el.style.display = 'none'; } }
 
+  function concederConsentimento() {
+    try { if (typeof gtag === 'function') { gtag('consent', 'update', { analytics_storage: 'granted' }); } } catch (e) {}
+  }
+
+  function revogarConsentimento() {
+    try {
+      if (typeof gtag === 'function') {
+        gtag('consent', 'update', {
+          analytics_storage: 'denied', ad_storage: 'denied',
+          ad_user_data: 'denied', ad_personalization: 'denied'
+        });
+      }
+    } catch (e) {}
+  }
+
   function aceitar() {
     gravar('accepted');
-    window['ga-disable-' + GA_ID] = false;
+    concederConsentimento();
     esconder();
-    /* Recarrega para a tag do GA (injetada pelo Netlify) inicializar com o
-       rastreio ligado. So acontece uma vez, no clique em Aceitar. */
+    /* Recarrega a pagina: o script do <head> ja le o consentimento salvo e
+       concede o Consent Mode antes da tag do GA (injetada pelo Netlify)
+       inicializar nessa nova carga. So acontece uma vez, no clique em Aceitar. */
     location.reload();
   }
 
   function recusar() {
     gravar('rejected');
-    window['ga-disable-' + GA_ID] = true;
+    revogarConsentimento();
     apagarCookiesGA();
     esconder();
   }
