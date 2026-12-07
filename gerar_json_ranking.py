@@ -45,8 +45,8 @@ OG_RANKING_HTML = AQUI / "og-ranking.html"
 META = {
     "atualizado_em": "06/12/2026",
     "temporada": 2026,
-    "total_provas": 33,
-    "total_participacoes": 26526,
+    "total_provas": 34,
+    "total_participacoes": 27933,
     "periodo_coberto": "14 de junho a 06 de dezembro de 2026",
     "provas": [
         "Meia Maratona Quiriri · 14/06 · Joinville",
@@ -82,6 +82,7 @@ META = {
         "6ª Corrida Bombeiros Voluntários · 15/11 · Joinville",
         "2ª Corrida Speed Life Run · 29/11 · Barra Velha",
         "5ª Corrida Proma · 06/12 · Jaraguá do Sul",
+        "Ho Ho Run · 06/12 · Joinville",
     ],
     # Setas de subida e queda voltam a True: o snapshot de 07/09 ja nasceu com
     # o calculo correto (posicao geral derivada do tempo), entao a comparacao

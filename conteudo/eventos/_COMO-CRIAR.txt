@@ -37,12 +37,17 @@
 #
 # link:
 #
+# retirada-kit:
+#
 # ------------------------------------------------------
 #
 # O que significa cada campo:
-#   nome:       o nome da prova como aparece no site
-#   descricao:  o texto de apresentacao da prova
-#   link:       endereco da inscricao oficial (https://...)
+#   nome:         o nome da prova como aparece no site
+#   descricao:    o texto de apresentacao da prova
+#   link:         endereco da inscricao oficial (https://...)
+#   retirada-kit: data, horario e local de retirada do kit
+#                 (so preencha quando a organizacao ja
+#                 tiver divulgado essa informacao)
 #
 # Depois de salvar, publique o site. Manual completo em:
 #   site\conteudo\COMO-ATUALIZAR-O-SITE.txt

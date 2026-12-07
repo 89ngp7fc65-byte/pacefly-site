@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  <!-- GERADO AUTOMATICAMENTE por scripts/gerar_sitemap.py em 2026-11-29.
+  <!-- GERADO AUTOMATICAMENTE por scripts/gerar_sitemap.py em 2026-12-07.
        Nao edite a mao: rode o gerar_sitemap.bat depois de mexer
        nos arrays de assets/data.js. -->
 
@@ -24,7 +24,7 @@
   <!-- JOINVILLE EM NUMEROS -->
   <url>
     <loc>https://pacefly.com.br/joinville-em-numeros.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -46,28 +46,20 @@
   </url>
 
   <!-- DICAS (gerado de PACEFLY_DICAS) -->
-  <url><loc>https://pacefly.com.br/dica.html?id=planejar-temporada-de-corridas-2027</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://pacefly.com.br/dica.html?id=recuperacao-pos-prova-nos-dias-seguintes</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://pacefly.com.br/dica.html?id=ajustar-o-ritmo-no-calor-intenso</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://pacefly.com.br/dica.html?id=alimentacao-antes-do-treino-no-calor</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://pacefly.com.br/dica.html?id=escolher-o-tenis-certo-para-o-verao</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://pacefly.com.br/dica.html?id=sono-e-descanso-recuperacao-fora-do-treino</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pacefly.com.br/dica.html?id=treinar-durante-as-festas-de-fim-de-ano</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pacefly.com.br/dica.html?id=protecao-solar-para-treinar-no-verao</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pacefly.com.br/dica.html?id=hidratacao-com-isotonicos-no-calor-extremo</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pacefly.com.br/dica.html?id=seguranca-nas-corridas-noturnas-de-dezembro</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pacefly.com.br/dica.html?id=definir-metas-para-o-ano-novo-na-corrida</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pacefly.com.br/dica.html?id=evitar-lesoes-em-semanas-com-varias-provas</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
   <!-- NOTICIAS (gerado de PACEFLY_NOTICIAS) -->
+  <url><loc>https://pacefly.com.br/noticia.html?id=ho-ho-run-joinville-resultados-2026</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://pacefly.com.br/noticia.html?id=corrida-speed-life-run-barra-velha-resultados-2026</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://pacefly.com.br/noticia.html?id=ho-ho-run-joinville-historico-5a-edicao-2026</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://pacefly.com.br/noticia.html?id=maratona-monumental-de-brasilia-2026-resultados</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://pacefly.com.br/noticia.html?id=maratona-internacional-de-maringa-2026-resultados</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://pacefly.com.br/noticia.html?id=rock-n-roll-quito-2026-resultados</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pacefly.com.br/noticia.html?id=maratona-de-valencia-2026-resultados</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pacefly.com.br/noticia.html?id=strava-year-in-sport-2026-forca-no-brasil</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- EVENTOS / CALENDARIO (gerado de PACEFLY_EVENTOS) -->
-  <url><loc>https://pacefly.com.br/evento.html?id=ho-ho-run-joinville</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://pacefly.com.br/evento.html?id=corrida-rustica-trentina-rio-dos-cedros</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://pacefly.com.br/evento.html?id=corrida-proma-jaragua-do-sul</loc><lastmod>2026-09-27</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://pacefly.com.br/evento.html?id=12a-corrida-de-natal-blumenau</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://pacefly.com.br/evento.html?id=3a-corrida-do-pelznickel-guabiruba</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://pacefly.com.br/evento.html?id=1a-ampe-run-picarras</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://pacefly.com.br/evento.html?id=eco-run-navegantes</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://pacefly.com.br/evento.html?id=2a-night-run-natal-jaragua</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://pacefly.com.br/evento.html?id=2a-corrida-de-natal-de-brusque</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://pacefly.com.br/evento.html?id=3a-alles-park-night-run-pomerode</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -92,5 +84,6 @@
   <url><loc>https://pacefly.com.br/evento.html?id=maratona-internacional-de-blumenau-2027</loc><lastmod>2026-11-15</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://pacefly.com.br/evento.html?id=maratona-internacional-de-floripa-2027</loc><lastmod>2026-11-15</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://pacefly.com.br/evento.html?id=maratona-internacional-de-pomerode</loc><lastmod>2026-11-22</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/evento.html?id=corrida-de-natal-coas-park-porto-uniao-2026</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 
 </urlset>

@@ -68,6 +68,9 @@ local:        cidade/estado (usado nas noticias)
 fonte-nome:   nome do site de onde veio a informacao
 fonte-url:    o link (endereco) desse site
 link:         (so em eventos) link da inscricao oficial
+retirada-kit: (so em eventos) data, horario e local de
+              retirada do kit, quando a organizacao ja
+              divulgou essa informacao
 corpo:        o texto completo, em varios paragrafos
 
 REGRA DO CORPO: tudo que voce escrever DEPOIS da linha

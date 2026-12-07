@@ -43,126 +43,6 @@
 
 const PACEFLY_EVENTOS = [
   {
-    "id": "ho-ho-run-joinville",
-    "nome": "Ho Ho Run",
-    "dia": "06",
-    "mes": "12",
-    "mesTxt": "DEZ",
-    "ano": 2026,
-    "dataExtenso": "6 de dezembro de 2026",
-    "cidade": "Joinville, SC",
-    "largada": "Arena de Prova, Rua Rio Branco, 229, Centro, às 20h (Corrida Kids às 18h30)",
-    "organizador": "Number Esportes",
-    "edicao": "Edição 2026",
-    "distancias": ["5 km", "Kids", "Kangoo"],
-    "descricao": "Corrida noturna de Natal que integra a programação oficial de Natal da Prefeitura de Joinville, com percurso de 5 km pelo Centro, além de Corrida Kids e categoria Kangoo. Todos os participantes que concluírem a prova recebem medalha. Página de inscrição da organização sem inscrição ativa no momento (conferido em 29/11/2026).",
-    "oficialUrl": "https://gruposnumber.ultranocode.com.br/i/ho-ho-run-joinville-2026-2026?g=2549c330456b45b6a6383955621ac2cc",
-    "inscricoesEncerradas": true
-  },
-  {
-    "id": "corrida-rustica-trentina-rio-dos-cedros",
-    "nome": "2ª Corrida Rústica Trentina",
-    "dia": "06",
-    "mes": "12",
-    "mesTxt": "DEZ",
-    "ano": 2026,
-    "dataExtenso": "6 de dezembro de 2026",
-    "cidade": "Rio dos Cedros, SC",
-    "largada": "Pavilhão da Festa Trentina, Rua Trento, às 7h30",
-    "organizador": "KW Eventos Esportivos",
-    "edicao": "2ª edição",
-    "distancias": ["5 km"],
-    "descricao": "Segunda edição da Corrida Rústica Trentina, no Centro de Eventos de Rio dos Cedros, com largada no Pavilhão da Festa Trentina, na Rua Trento, e percurso de 5 km. A prova, que seria em outubro, teve a data alterada pela organização para 6 de dezembro.",
-    "oficialUrl": "https://www.kweventosesportivos.com.br/evento/corrida-rustica-trentina-2026",
-    "prazoInscricaoDia": "26",
-    "prazoInscricaoMes": "11",
-    "prazoInscricaoAno": 2026
-  },
-  {
-    "id": "corrida-proma-jaragua-do-sul",
-    "nome": "5ª Corrida Proma",
-    "dia": "06",
-    "mes": "12",
-    "mesTxt": "DEZ",
-    "ano": 2026,
-    "dataExtenso": "6 de dezembro de 2026",
-    "cidade": "Jaraguá do Sul, SC",
-    "largada": "Local exato a definir pela organização; largada principal às 6h e largada kids às 7h30",
-    "organizador": "Sesi Jaraguá do Sul",
-    "edicao": "5ª edição",
-    "distancias": ["10 km", "5 km", "Caminhada 5 km", "Kids"],
-    "descricao": "Quinta edição da Corrida Proma, organizada pelo Sesi Jaraguá do Sul, com largada principal às 6h e largada kids às 7h30. Os percursos são de 10 km, 5 km e caminhada de 5 km, com kit de camiseta, número de peito, chip e medalha. A retirada de kits acontece em 5 de dezembro, das 8h às 15h, na sede do Sesi Jaraguá do Sul, na Rua Walter Marquardt, 835, bairro Barra do Rio Molha. O local exato da largada ainda não foi divulgado pela organização.",
-    "oficialUrl": "https://www.movnow.com.br/eventos/235-corrida-proma-2026",
-    "prazoInscricaoDia": "29",
-    "prazoInscricaoMes": "11",
-    "prazoInscricaoAno": 2026
-  },
-  {
-    "id": "12a-corrida-de-natal-blumenau",
-    "nome": "12ª Corrida de Natal",
-    "dia": "06",
-    "mes": "12",
-    "mesTxt": "DEZ",
-    "ano": 2026,
-    "dataExtenso": "6 de dezembro de 2026",
-    "cidade": "Blumenau, SC",
-    "largada": "Shopping Park Europeu, às 18h (Corrida Kids às 17h)",
-    "organizador": "DTO Sports",
-    "edicao": "12ª edição",
-    "distancias": ["10 km", "5 km", "Kids"],
-    "descricao": "Décima segunda edição da Corrida de Natal de Blumenau, organizada pela DTO Sports, com largada às 18h no Shopping Park Europeu e Corrida Kids às 17h. Percursos de 10 km e 5 km.",
-    "oficialUrl": "https://app.sprinta.com.br/event/733996ada0628e858e"
-  },
-  {
-    "id": "3a-corrida-do-pelznickel-guabiruba",
-    "nome": "3ª Corrida do Pelznickel",
-    "dia": "06",
-    "mes": "12",
-    "mesTxt": "DEZ",
-    "ano": 2026,
-    "dataExtenso": "6 de dezembro de 2026",
-    "cidade": "Guabiruba, SC",
-    "largada": "Prefeitura Municipal de Guabiruba, às 6h30",
-    "organizador": "DTO Sports",
-    "edicao": "3ª edição",
-    "distancias": ["10 km", "5 km", "Caminhada 3 km", "Kids"],
-    "descricao": "Terceira edição da Corrida do Pelznickel, organizada pela DTO Sports, com largada às 6h30 em frente à Prefeitura Municipal de Guabiruba. Percursos de 10 km e 5 km, além de caminhada de 3 km e Corrida Kids.",
-    "oficialUrl": "https://app.sprinta.com.br/event/733996ab3c4e33def6"
-  },
-  {
-    "id": "1a-ampe-run-picarras",
-    "nome": "1ª Ampe Run",
-    "dia": "06",
-    "mes": "12",
-    "mesTxt": "DEZ",
-    "ano": 2026,
-    "dataExtenso": "6 de dezembro de 2026",
-    "cidade": "Balneário Piçarras, SC",
-    "largada": "Parque Linear do Itacolomi, na divisa com Barra Velha, às 6h",
-    "edicao": "1ª edição",
-    "distancias": ["10 km", "5 km", "Kids"],
-    "descricao": "Primeira edição da Ampe Run, com largada às 6h no Parque Linear do Itacolomi, na divisa entre Balneário Piçarras e Barra Velha. Percursos de 10 km e 5 km, além de Corrida Kids.",
-    "oficialUrl": "https://www.ticketsports.com.br/e/1%C2%AA+AMPE+RUN+PI%C3%87ARRAS+-+SC-88874",
-    "prazoInscricaoDia": "29",
-    "prazoInscricaoMes": "11",
-    "prazoInscricaoAno": 2026
-  },
-  {
-    "id": "eco-run-navegantes",
-    "nome": "Eco Run Navegantes",
-    "dia": "06",
-    "mes": "12",
-    "mesTxt": "DEZ",
-    "ano": 2026,
-    "dataExtenso": "6 de dezembro de 2026",
-    "cidade": "Navegantes, SC",
-    "largada": "Rua José Gaya, às 7h",
-    "edicao": "Edição 2026",
-    "distancias": ["10 km", "5 km"],
-    "descricao": "Corrida com largada às 7h na Rua José Gaya, em Navegantes, com percursos de 10 km e 5 km.",
-    "oficialUrl": "https://www.runningland.com.br/eco-run-navegantes-2026"
-  },
-  {
     "id": "2a-night-run-natal-jaragua",
     "nome": "2ª Night Run Natal Jaraguá",
     "dia": "12",
@@ -177,6 +57,7 @@ const PACEFLY_EVENTOS = [
     "distancias": ["5 km", "2,5 km"],
     "descricao": "Segunda edição da Night Run Natal, organizada pela Km Eventos e pela ACORJS, com largada às 18h30 na Via Verde, em Jaraguá do Sul. Percursos de 5 km e 2,5 km.",
     "oficialUrl": "https://eventos.km.esp.br/kmsports/evento/2-night-run-natal-jaragua",
+    "retiradaKit": "Dias 10 e 11 de dezembro de 2026; horário e local ainda a serem informados pela organização.",
     "prazoInscricaoDia": "04",
     "prazoInscricaoMes": "12",
     "prazoInscricaoAno": 2026
@@ -208,11 +89,11 @@ const PACEFLY_EVENTOS = [
     "ano": 2026,
     "dataExtenso": "12 de dezembro de 2026",
     "cidade": "Pomerode, SC",
-    "largada": "Alles Park; horário a confirmar pela organização (18h30 ou 19h30, conforme a página oficial)",
+    "largada": "Alles Park Pomerode, Av. 21 de Janeiro, 2300, Centro, às 19h30 (Corrida Kids a partir das 18h30)",
     "organizador": "FTA Sports",
     "edicao": "3ª edição",
     "distancias": ["10 km", "5 km", "Kids"],
-    "descricao": "Terceira edição da Alles Park Night Run, organizada pela FTA Sports, em Pomerode. Percursos de 10 km e 5 km, além de Corrida Kids.",
+    "descricao": "Terceira edição da Alles Park Night Run, organizada pela FTA Sports, no Alles Park, em Pomerode. Percursos de 10 km e 5 km, com largada às 19h30, além de Corrida Kids a partir das 18h30.",
     "oficialUrl": "https://www.ticketsports.com.br/e/3%C2%AA+ALLES+PARK+NIGHT+RUN-88234",
     "prazoInscricaoDia": "06",
     "prazoInscricaoMes": "12",
@@ -237,6 +118,7 @@ const PACEFLY_EVENTOS = [
     ],
     "descricao": "Terceira edição da Corrida Ailos Civia pela Cooperação, com largada às 6h30 na Igreja Matriz São José, em São Bento do Sul. Corrida de 5 km, caminhada de 3 km e corrida kids, com limite de 500 inscritos.",
     "oficialUrl": "https://www.ticketsports.com.br/e/corrida-ailos-civia-pela-cooperacao-edicao-sao-bento-do-sul-87819",
+    "retiradaKit": "11 e 12 de dezembro (sexta e sábado), das 10h às 18h, na Igreja Matriz São José, Rua Otto Eduardo Lepper, 336, Serra Alta; também no dia da prova (13/12), das 4h30 às 6h30, no local de largada.",
     "prazoInscricaoDia": "08",
     "prazoInscricaoMes": "12",
     "prazoInscricaoAno": 2026
@@ -566,6 +448,28 @@ const PACEFLY_EVENTOS = [
     "distancias": ["42 km", "21 km", "6 km"],
     "descricao": "Maratona Internacional de Pomerode 2027, disputada em dois dias na cidade de tradição alemã do Vale do Itajaí: sábado com os 6 km, domingo com as provas de 21 km e 42 km, além de corrida kids. Retirada de kit na sexta-feira (22/10), no Pavilhão de Eventos Municipal.",
     "oficialUrl": "https://www.vemcorrer.com/evento/397-maratona-internacional-de-pomerode-2027"
+  },
+  {
+    "id": "corrida-de-natal-coas-park-porto-uniao-2026",
+    "nome": "3ª Corrida de Natal Coas Park",
+    "dia": "13",
+    "mes": "12",
+    "mesTxt": "DEZ",
+    "ano": 2026,
+    "dataExtenso": "13 de dezembro de 2026",
+    "cidade": "Porto União, SC",
+    "largada": "Coas Bike Park, Rua Brigadeiro Eduardo Gomes, s/n, km 8, às 8h30 (concentração às 8h)",
+    "organizador": "Coas Bike Park, ACORVALI e Capis Sports",
+    "edicao": "3ª edição",
+    "distancias": [
+      "6 km (rústica, trail)"
+    ],
+    "descricao": "Terceira edição da Corrida de Natal Coas Park, prova rústica de 6 km com 220 m de subida acumulada e tempo limite de 1h45, passando por um túnel ferroviário no Coas Bike Park, em Porto União.",
+    "oficialUrl": "https://app.assessocor.online/evento/trail-run-de-natal/944",
+    "retiradaKit": "12 de dezembro (sábado), das 9h às 16h, na Loja Via Brasil Esportes, Rua Siqueira Campos, nº 33, Centro, Porto União; atletas de outros municípios também podem retirar no dia da prova (13/12), até 30 minutos antes da largada, na secretaria da prova.",
+    "prazoInscricaoDia": "11",
+    "prazoInscricaoMes": "12",
+    "prazoInscricaoAno": 2026
   }
 ];
 
@@ -573,21 +477,21 @@ const PACEFLY_EVENTOS = [
 
 const PACEFLY_NOTICIAS = [
 {
-    id: "ho-ho-run-joinville-historico-5a-edicao-2026",
+    id: "ho-ho-run-joinville-resultados-2026",
     categoria: "5ª Ho Ho Run Joinville",
-    titulo: "Ho Ho Run chega à 5ª edição e já é a corrida que fecha o ano das provas de rua em Joinville",
-    resumo: "A Ho Ho Run, corrida noturna de Natal que integra a programação oficial do Natal de Joinville, chega à 5ª edição em 6 de dezembro. Criada em 2022, a prova de 5 km cresceu a cada ano: de 1.049 concluintes em 2024 para 1.079 em 2025, com maioria feminina crescente (58% e depois 61% do pelotão). No calendário de provas da cidade, costuma ser a última corrida de rua do ano em Joinville.",
+    titulo: "Luciano Manfio vence a Ho Ho Run e emenda a terceira vitória em três semanas no Norte de SC",
+    resumo: "A 5ª Ho Ho Run reuniu corredores no Centro de Joinville na noite deste domingo, 6 de dezembro, com largada às 20h. No masculino, Luciano Manfio venceu os 5 km com 15min44s, sua terceira vitória em três semanas depois de já ter vencido a Corrida dos Bombeiros Voluntários e a Speed Life Run. No feminino, Keidyane Mary foi a campeã, com 19min13s.",
     dataTxt: "6 de dezembro de 2026",
     local: "Joinville, SC",
     imagem: "https://images.pexels.com/photos/17789396/pexels-photo-17789396.jpeg?auto=compress&cs=tinysrgb&w=1200",
     fonteNome: "Number Esportes (organização da prova)",
     fonteUrl: "https://www.nataldejoinville.com.br/atracoes/corrida-ho-ho-run/",
     corpo: [
-      "A Ho Ho Run chega à 5ª edição neste ano, com largada marcada para domingo, 6 de dezembro, na Arena de Prova, na Rua Rio Branco, no Centro de Joinville. A prova integra a programação oficial do Natal de Joinville e tem percurso principal de 5 km, além da Corrida Kids e da categoria Kangoo. Todos os participantes que concluírem a prova principal recebem medalha.",
-      "Criada em 2022, a corrida é organizada pela Number Esportes e cresceu a cada edição. Em 2023, na 2ª edição, a Prefeitura de Joinville estimava reunir cerca de mil corredores na noite de 3 de dezembro daquele ano. Em 2024, na 3ª edição, a prova confirmou 1.049 concluintes somando as três modalidades: 1.010 na corrida principal de 5 km (587 mulheres e 423 homens), 20 na categoria Kangoo e 19 na 5 km adaptada, segundo o resultado oficial divulgado pela organização da prova. Os melhores tempos da 5 km principal naquele ano foram 16min12s no masculino e 19min36s no feminino. Em 2025, na 4ª edição, a prova cresceu de novo: 1.079 concluintes na 5 km, com 658 mulheres e 421 homens. Os melhores tempos de 2025 foram 16min25s no masculino e 20min17s no feminino.",
-      "Chama atenção a maioria feminina na 5 km principal, que não só se mantém como cresce: 58% do pelotão em 2024 e 61% em 2025, numa prova que mistura esporte com o clima natalino da cidade: trajeto pelo Centro decorado para o Natal, fantasias temáticas no pelotão e largada à noite, bem diferente da maioria das corridas de rua da região, normalmente disputadas de manhã cedo.",
-      "Para quem mora em Joinville, a Ho Ho Run também carrega um significado simbólico: no calendário de provas de rua da própria cidade, costuma ser a última antes da virada do ano, com a corrida seguinte dentro de Joinville só em janeiro, na 1ª Corrida do Fritz, dia 17. Virou, para boa parte do pelotão joinvilense, a corrida que fecha o ano antes do Réveillon.",
-      "A página de inscrição da 5ª edição, na plataforma da própria Number Esportes, não estava com inscrições ativas na checagem mais recente, em 29 de novembro. Mais informações sobre valores, lotes e retirada de kit devem ser divulgadas pela organização na página oficial do evento."
+      "A 5ª Ho Ho Run teve largada às 20h deste domingo, 6 de dezembro, na Arena de Prova, na Rua Rio Branco, no Centro de Joinville, dentro da programação oficial do Natal da cidade. A prova principal teve 5 km de percurso, além da Corrida Kids, que saiu antes, às 18h30, e da categoria Kangoo.",
+      "No masculino, Luciano Manfio venceu com 15min44s, à frente de Arnaldo Franklin da Silva Rosedo (16min32s) e Vitor Estivalet de Souza (16min57s), líder geral do ranking PaceFly, que folgou no pelotão sem comprometer sua ponta na classificação da temporada. Paulo Belarmino da Silveira Neto e Weverton Luiz Lopes completaram as primeiras posições, respectivamente em quarto e quinto.",
+      "É a terceira vitória de Luciano Manfio em três semanas: ele também tinha vencido os 9 km da 6ª Corrida Bombeiros Voluntários, em Joinville, em 15 de novembro (30min19s), e os 10 km da 2ª Corrida Speed Life Run, em Barra Velha, em 29 de novembro (35min39s). Três distâncias diferentes, três provas da região, três vitórias seguidas.",
+      "No feminino, Keidyane Mary foi a campeã com 19min13s, seguida por Rafah Galdino (19min24s) e Bruna Macedo (20min01s), com Mariana Coelho Strutzel e Gisleine Regina Stuckel completando as cinco primeiras posições.",
+      "Criada em 2022 e organizada pela Number Esportes, a Ho Ho Run é tradicionalmente a última corrida de rua do calendário de Joinville a cada ano, com a próxima prova na cidade marcada só para janeiro, na 1ª Corrida do Fritz, dia 17. Mais informações sobre a 5ª edição estão disponíveis na página oficial do Natal de Joinville."
     ]
   },
 {
@@ -610,144 +514,129 @@ const PACEFLY_NOTICIAS = [
     ]
   },
 {
-    id: "maratona-monumental-de-brasilia-2026-resultados",
-    categoria: "Brasil \u00b7 Maratona de Bras\u00edlia",
-    titulo: "Maratona de Bras\u00edlia conquista Permit Ouro in\u00e9dito e tem brasileiras da mesma faixa et\u00e1ria dividindo o p\u00f3dio feminino",
-    resumo: "A 7\u00aa edi\u00e7\u00e3o da Maratona Monumental de Bras\u00edlia conquistou o Permit Ouro da Confedera\u00e7\u00e3o Brasileira de Atletismo, a categoria mais alta para provas de rua na dist\u00e2ncia, e reuniu corredores de mais de 40 pa\u00edses neste domingo, 22 de novembro. No p\u00f3dio feminino, as duas primeiras colocadas vieram da mesma faixa et\u00e1ria (45-49 anos); no masculino, Jonailton Franca da Cruz venceu com 5 minutos de vantagem, uma diferen\u00e7a rara numa maratona.",
-    dataTxt: "22 de novembro de 2026",
-    local: "Bras\u00edlia, DF",
-    imagem: "https://images.pexels.com/photos/2461982/pexels-photo-2461982.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "Ruta Running",
-    fonteUrl: "https://rutarunning.com/noticias/resultados-maraton-brasilia-2026/",
+    id: "maratona-de-valencia-2026-resultados",
+    categoria: "Maratona de Valência 2026",
+    titulo: "Agnes Ngetich vence a Maratona de Valência na estreia na distância, mas chuva tira o recorde mundial e o prêmio de 1 milhão de euros",
+    resumo: "A queniana Agnes Ngetich venceu a Maratona de Valência neste domingo, 6 de dezembro, em sua estreia na distância, com 2h15min31s. A prova, que tinha o recorde mundial feminino (2h09min56s) na mira e um prêmio de 1 milhão de euros para quem o batesse, foi disputada sob chuva, vento e frio, e nenhum recorde caiu. No masculino, o etíope Tesfaye Deriba venceu com 2h03min11s, seu melhor tempo na carreira.",
+    dataTxt: "6 de dezembro de 2026",
+    local: "Valência, Espanha",
+    imagem: "https://images.pexels.com/photos/2402777/pexels-photo-2402777.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    fonteNome: "Maratón Valencia (cobertura da prova)",
+    fonteUrl: "https://runningvalencia.com/actualidad/maraton-valencia-2026-resultados/",
     corpo: [
-      "A 7\u00aa edi\u00e7\u00e3o da Maratona Monumental de Bras\u00edlia reuniu corredores de todos os estados brasileiros e de mais de 40 pa\u00edses neste domingo, 22 de novembro, com largada dos 42,195 km \u00e0s 5h e da meia maratona \u00e0s 6h, na Esplanada dos Minist\u00e9rios. A prova deste ano conquistou o Permit Ouro da Confedera\u00e7\u00e3o Brasileira de Atletismo, a categoria mais alta concedida pela entidade para provas de rua na dist\u00e2ncia da maratona, al\u00e9m do selo da World Athletics e medi\u00e7\u00e3o certificada pela AIMS.",
-      "No masculino, o brasileiro Jonailton Franca da Cruz, da categoria 35-39 anos, venceu com 2h26min00s, cruzando a linha de chegada com 5 minutos de vantagem sobre o segundo colocado, uma diferen\u00e7a ampla para uma maratona. Andre Luiz Silva Antonio ficou em segundo, com 2h31min00s, e Alex Ivo de Aguiar em terceiro, com 2h31min35s, apenas 35 segundos atr\u00e1s.",
-      "No feminino, a vit\u00f3ria ficou com Marily dos Santos, da categoria 45-49 anos, que fechou os 42 km em 3h11min23s. Rosimeri da Costa Mota, tamb\u00e9m da categoria 45-49 anos, foi a segunda colocada, com 3h15min49s: as duas primeiras do p\u00f3dio geral feminino vieram da mesma faixa et\u00e1ria, um resultado pouco comum numa maratona.",
-      "O evento, que tamb\u00e9m teve provas de 5 km e 10 km no s\u00e1bado (21/11), \u00e9 o \u00fanico representante brasileiro no Mega Finisher, circuito que re\u00fane cinco maratonas de capitais sul-americanas, e contou com uma feira esportiva de tr\u00eas dias no P\u00e1tio Brasil Shopping. Mais informa\u00e7\u00f5es e a classifica\u00e7\u00e3o completa est\u00e3o dispon\u00edveis no site da Ruta Running e no site oficial da Maratona Monumental de Bras\u00edlia."
+      "A 46ª Maratona de Valência, uma das provas de rótulo Platinum da World Athletics, teve largada neste domingo, 6 de dezembro, às 8h15 (horário local), na Cidade das Artes e das Ciências. Era a primeira vez que a organização mirava abertamente o recorde mundial feminino, de 2h09min56s, com a Fundação Trinidad Alfonso oferecendo 1 milhão de euros a quem o batesse. Chuva, vento e frio ao longo do percurso afastaram esse objetivo.",
+      "No feminino, a queniana Agnes Ngetich venceu com 2h15min31s, na estreia na distância depois de já ser campeã mundial de cross-country e de meia maratona. Ela passou a metade do percurso junto com a etíope Fotyen Tesfay, apontada como a favorita ao recorde, em 1h04min55s, e abriu vantagem a partir do quilômetro 25, quando a chuva piorou. Tesfay esmoreceu no fim e terminou em 5º. Nenhum recorde mundial, de percurso ou da Espanha caiu na prova.",
+      "No masculino, o etíope Tesfaye Deriba, ex-especialista em 3.000 m com obstáculos e sem favoritismo antes da prova, venceu com 2h03min11s, melhor marca pessoal, 5 segundos à frente de Nibret Melak. Os favoritos Yomif Kejelcha e John Korir, atual campeão da prova, haviam desistido por lesão antes do domingo, e o queniano Alexander Mutiso abandonou por volta do quilômetro 25 após escorregar na pista molhada.",
+      "Os vencedores de cada naipe receberam 80 mil euros em prêmios, o teto da tabela da organização. A prova teve 36.500 inscritos, em nove ondas de largada entre 8h15 e 9h35, e reuniu cerca de 17.800 corredores em sua primeira vez em Valência e quase 7.000 estreantes na distância da maratona, segundo a organização.",
+      "Mais informações e a classificação completa estão disponíveis na cobertura da prova feita pela imprensa esportiva espanhola."
     ]
   },
 {
-    id: "maratona-internacional-de-maringa-2026-resultados",
-    categoria: "Brasil · Maratona Internacional de Maringá",
-    titulo: "Quenianos vencem a elite dos 21 km, mas brasileiros fecham o pódio quase colados na estreia da Maratona de Maringá",
-    resumo: "A estreia da Maratona Internacional de Maringá reuniu cerca de 12 mil inscritos neste fim de semana (21 e 22 de novembro), com premiaão de R$ 33 mil para a elite dos 21 km, valor comparável ao de provas consolidadas no calendário nacional. Os quenianos Vestus Cheboi Chemjor e Naum Jepchirchir venceram a elite masculina e feminina, mas os brasileiros Joel Ferreira Júnior e Tatiane Raquel da Silva cruzaram a linha poucos segundos atrás, completando o pódio.",
-    dataTxt: "21 e 22 de novembro de 2026",
-    local: "Maringá, PR",
-    imagem: "https://images.pexels.com/photos/2524739/pexels-photo-2524739.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "AL1 Notícias",
-    fonteUrl: "https://al1.com.br/noticias/esporte/212484-quenianos-vencem-a-elite-dos-21-km-e-brasileiros-completam-o-podio-da-maratona-internacional-de-maringa-conheca-os-vencedores",
+    id: "strava-year-in-sport-2026-forca-no-brasil",
+    categoria: "Strava · Year in Sport 2026",
+    titulo: "Treino de força já é a 2ª atividade mais registrada por quem corre no Brasil, segundo o Strava",
+    resumo: "O relatório anual Year in Sport do Strava, divulgado em 1º de dezembro, mostra o Brasil como o segundo maior mercado do aplicativo no mundo, atrás só dos Estados Unidos, com mais de 19 milhões de usuários brasileiros. Entre eles, o treino de força já é a segunda atividade mais registrada, atrás apenas da corrida, e os clubes de corrida cresceram 52% no país ao longo de 2026.",
+    dataTxt: "1 de dezembro de 2026",
+    local: "",
+    imagem: "https://images.pexels.com/photos/2402777/pexels-photo-2402777.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    fonteNome: "Bloomberg Línea",
+    fonteUrl: "https://www.bloomberglinea.com.br/2026/12/01/com-4-bi-de-atividades-no-ano-strava-usa-avanco-do-esporte-em-negocio-para-marcas/",
     corpo: [
-      "A primeira edição da Maratona Internacional de Maringá (MIM) reuniu cerca de 12 mil inscritos no fim de semana de 21 e 22 de novembro, com provas de 5 km e 21 km no sábado e 10 km e 42 km no domingo, além de uma ‘maratoninha’ infantil. A organização, a Voa Esportes, apostou numa premiaão de R$ 33 mil para os campeões da elite dos 21 km — valor que os organizadores compararam ao de provas já consolidadas no calendário nacional — na tentativa de firmar Maringá como destino de turismo esportivo. Uma tempestade atingiu a cidade na noite de sábado, e a organização precisou resolver problemas de última hora antes da largada.",
-      "Na elite masculina dos 21 km, o queniano Vestus Cheboi Chemjor venceu com 1h05min51s. O brasileiro Joel Ferreira Júnior foi o segundo colocado, com 1h08min33s, e Jose Roberto Pereira de Jesus completou o pódio em terceiro, com 1h09min07s. Na elite feminina, a queniana Naum Jepchirchir venceu com 1h16min29s, e a brasileira Tatiane Raquel da Silva ficou a apenas 19 segundos, em segundo lugar, com 1h16min48s.",
-      "A prova de 42 km, disputada no domingo, teve entre os inscritos da elite o maratonista olímpico Franck Caldeira, que correu ao lado de atletas amadores, e dois quenianos e etiopíanos em estreia em competições no Brasil, segundo a organização. José Márcio Leão, campeão da Maratona de Guaratuba seis meses antes, também disputou a prova em busca de uma segunda vitória no ano.",
-      "Entre as histórias da prova, a maringaense Juliana Mewes completou os 5 km no nono mês de gravidez, acompanhada do pai do bebê, e disse já ter corrido uma meia maratona no início da gestação. Mais informações e a classificação completa estão disponíveis no site da AL1 Notícias."
-    ]
-  },
-{
-    id: "rock-n-roll-quito-2026-resultados",
-    categoria: "Mundo \u00b7 Rock 'n' Roll Quito",
-    titulo: "Rock 'n' Roll Running Series estreia no Equador com meia maratona disputada a quase 3.000 m de altitude",
-    resumo: "A Rock 'n' Roll Running Series, circuito conhecido por combinar quil\u00f4metros com m\u00fasica ao vivo, estreou em Quito neste domingo, com a meia maratona chegando na Plaza San Francisco a 2.850 metros de altitude, uma exig\u00eancia extra que n\u00e3o existe em provas ao n\u00edvel do mar. O local Gerson Tulcanazo venceu o masculino por apenas 6 segundos, e Susana Quinteros Esp\u00edn foi a campe\u00e3 feminina.",
-    dataTxt: "22 de novembro de 2026",
-    local: "Quito, Equador",
-    imagem: "https://images.pexels.com/photos/5319384/pexels-photo-5319384.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "Ruta Running",
-    fonteUrl: "https://rutarunning.com/noticias/resultados-rock-n-roll-quito-2026/",
-    corpo: [
-      "A Rock 'n' Roll Running Series, circuito conhecido por combinar quil\u00f4metros com m\u00fasica ao vivo ao longo do percurso, estreou em Quito neste domingo, 22 de novembro, com provas de 10 km e 21 km (meia maratona). A largada da meia maratona foi \u00e0s 6h30, no norte da capital equatoriana, com chegada na Plaza San Francisco, no Centro Hist\u00f3rico, a 2.850 metros de altitude.",
-      "No masculino, venceu Gerson Tulcanazo, corredor local de 35 anos, com 1h15min02s, tamb\u00e9m campe\u00e3o da categoria 35-39 anos. A disputa pelo p\u00f3dio foi decidida nos detalhes: Seamus Fraser ficou em segundo, a apenas 6 segundos, e Joaqu\u00edn L\u00f3pez em terceiro, a 29 segundos do vencedor, os tr\u00eas primeiros em suas respectivas faixas et\u00e1rias.",
-      "No feminino, a vit\u00f3ria ficou com Susana Quinteros Esp\u00edn, tamb\u00e9m de Quito, que fechou a prova em 1h24min02s, vencendo ainda a categoria 30-34 anos.",
-      "A altitude de Quito, quase 3.000 metros acima do n\u00edvel do mar, torna cada quil\u00f4metro mais exigente do que em provas ao n\u00edvel do mar, segundo a organiza\u00e7\u00e3o. Mais informa\u00e7\u00f5es e a classifica\u00e7\u00e3o completa est\u00e3o dispon\u00edveis no site da Ruta Running."
+      "O Strava divulgou em 1º de dezembro seu relatório anual Year in Sport 2026, com números de atividades registradas no aplicativo ao longo do ano. Segundo a reportagem da Bloomberg Línea, o Brasil é o segundo maior mercado do Strava no mundo, atrás só dos Estados Unidos, com mais de 19 milhões de usuários no país.",
+      "Entre os brasileiros no aplicativo, o treino de força ficou em segundo lugar entre as atividades mais registradas, atrás apenas da corrida. As caminhadas também cresceram: alta de 51% no Brasil ao longo do ano, acima da média mundial de 42%.",
+      "Um dado que interessa direto a quem corre em grupo: os clubes de corrida cadastrados no Strava cresceram 52% no Brasil em 2026, depois de já terem multiplicado por 8,6 em 2025, segundo o mesmo levantamento. O relatório também mostra que 44% dos usuários brasileiros experimentaram um esporte novo ao longo do ano.",
+      "Vitor Rocha, que lidera o Strava for Business na América Latina, disse à Bloomberg Línea que essa divisão do aplicativo cresce cerca de 60% ao ano na região.",
+      "Fonte: reportagem da Bloomberg Línea de 1º de dezembro de 2026, com dados do relatório Year in Sport 2026 do Strava."
     ]
   },
 ];
 
-/* DICAS_ULTIMA_ROTACAO: 2026-11-22
+/* DICAS_ULTIMA_ROTACAO: 2026-12-06
    As 6 dicas são trocadas por completo a cada 2 semanas.
    Ao rodar a rotação, atualize a data acima. */
 const PACEFLY_DICAS = [
   {
-    id: "planejar-temporada-de-corridas-2027",
+    id: "treinar-durante-as-festas-de-fim-de-ano",
     categoria: "Planejamento",
-    titulo: "Como planejar sua temporada de corridas para 2027",
-    resumo: "Com boa parte do calendário de 2027 do Norte de Santa Catarina já confirmado no site da PaceFly, dezembro é um bom momento para escolher a prova objetivo do ano que vem e montar o treino com antecedência, em vez de se inscrever de última hora.",
-    imagem: "https://images.pexels.com/photos/5319384/pexels-photo-5319384.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    corpo: [
-      "Com boa parte das provas de 2027 da região já confirmadas no calendário, dezembro é um bom momento para planejar a temporada do ano que vem com calma, em vez de se inscrever de última hora quando a prova já está com o lote de inscrição mais caro ou até esgotado.",
-      "O primeiro passo é escolher uma prova de referência, aquela que vai organizar o treino dos meses anteriores, e não necessariamente a mais próxima no calendário. Provas como a 32ª Meia Maratona de Joinville, em março, ou a Meia Maratona de Schroeder, no mesmo mês, já têm data e inscrição abertas e dão tempo suficiente de preparo para quem está nos 5 km ou nos 10 km hoje.",
-      "Depois da prova de referência, vale escolher uma ou duas provas de calendário, usadas como treino em ritmo de prova ao longo da preparação, sem a pressão de bater um tempo. Isso ajuda a testar estratégia de hidratação, calçado e ritmo antes do dia que realmente importa.",
-      "Montar o cronograma de treino de trás para frente, a partir da data da prova de referência, evita semanas apertadas demais perto do evento. Quem pretende migrar de distância, como sair dos 10 km para os 21 km, se beneficia especialmente de começar esse planejamento com alguns meses de antecedência.",
-      "Por fim, vale revisar a lista de provas periodicamente: novas datas e links de inscrição continuam sendo confirmados ao longo do verão, então o calendário de 2027 no site da PaceFly tende a crescer nos próximos meses."
-    ]
-  },
-  {
-    id: "recuperacao-pos-prova-nos-dias-seguintes",
-    categoria: "Saúde",
-    titulo: "Recuperação pós-prova: o que fazer nos dias seguintes à linha de chegada",
-    resumo: "Com a Corrida Bombeiros Voluntários recém disputada e a Speed Life Run, a Proma e a Ho Ho Run ainda por vir, vale lembrar que os dias depois da linha de chegada fazem parte do treino tanto quanto a prova em si.",
-    imagem: "https://images.pexels.com/photos/28766046/pexels-photo-28766046.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    corpo: [
-      "A linha de chegada marca o fim do esforço da prova, mas não o fim do trabalho do corpo: nas primeiras 24 a 48 horas depois, os músculos ainda estão se recuperando do impacto repetido da corrida, mesmo que a sensação de cansaço pareça ter passado rápido.",
-      "Nesse período, uma caminhada leve ou um treino bem curto e tranquilo ajuda a manter a circulação sem forçar os músculos ainda sensíveis, o que costuma funcionar melhor do que ficar completamente parado ou, no outro extremo, voltar direto ao treino forte do dia a dia.",
-      "Dormir bem nas noites seguintes à prova pesa mais do que qualquer recurso extra de recuperação, porque é durante o sono profundo que o corpo repara boa parte do tecido muscular que trabalhou na corrida.",
-      "Vale também prestar atenção a qualquer dor que não vem diminuindo com os dias, principalmente em articulações como joelho e tornozelo. Dor muscular comum tende a melhorar de forma constante; dor que persiste ou piora depois de alguns dias merece avaliação, em vez de ser tratada como cansaço normal.",
-      "Para quem já tem outra prova marcada em poucas semanas, como a Proma ou a Ho Ho Run em dezembro, a recuperação completa da prova anterior é o que garante treino de qualidade até a próxima largada, em vez de acumular cansaço de uma corrida para a outra."
-    ]
-  },
-  {
-    id: "ajustar-o-ritmo-no-calor-intenso",
-    categoria: "Técnica",
-    titulo: "Ajustar o ritmo no calor intenso sem perder a forma",
-    resumo: "Treinar no mesmo ritmo do inverno em pleno calor de dezembro é um dos jeitos mais comuns de forçar demais o corpo sem perceber. Pequenos ajustes no ritmo e no horário protegem o desempenho nos próximos meses.",
-    imagem: "https://images.pexels.com/photos/2461982/pexels-photo-2461982.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    corpo: [
-      "O calor por si só já exige mais do corpo: o coração trabalha mais para ajudar a dissipar o calor pela pele, então o mesmo ritmo que parecia confortável no inverno pode ficar bem mais pesado num dia de verão, mesmo sem nenhuma mudança no condicionamento.",
-      "Em vez de insistir no tempo por quilômetro de outros meses, vale guiar o treino pela sensação de esforço: se o ritmo de sempre está exigindo muito mais do que o normal num dia de calor, reduzir o passo é ajuste, não desistência.",
-      "Treinar mais cedo de manhã ou mais tarde à noite, fugindo do sol mais forte entre 11h e 16h, ajuda a manter um ritmo mais próximo do habitual com menos risco. Quando esse horário não é possível, encurtar o treino em troca de manter a intensidade costuma valer mais do que manter a distância toda sob o sol mais forte.",
-      "Os primeiros dias de uma onda de calor costumam ser os mais arriscados, porque o corpo ainda não se adaptou à temperatura mais alta. Depois de uma ou duas semanas treinando no calor, essa adaptação melhora naturalmente, e o mesmo esforço passa a parecer mais leve.",
-      "Sinais como tontura, calafrio mesmo no calor ou parada repentina de suar pedem parar o treino na hora e buscar sombra e água, não esperar o fim do percurso planejado. Ajustar o ritmo ao calor é o que permite treinar com consistência até a próxima prova do calendário."
-    ]
-  },
-  {
-    id: "alimentacao-antes-do-treino-no-calor",
-    categoria: "Nutrição",
-    titulo: "O que comer antes do treino em dias de calor",
-    resumo: "Treinar em jejum ou com o estômago muito pesado pesa mais no calor do que em dias frescos. Pequenos ajustes na refeição antes do treino ajudam a render melhor nos dias mais quentes do fim de ano.",
-    imagem: "https://images.pexels.com/photos/18408962/pexels-photo-18408962.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    corpo: [
-      "Em dias de calor, o corpo já está ocupado regulando a temperatura, e isso deixa menos energia disponível para digerir uma refeição pesada ao mesmo tempo em que corre. Por isso, uma refeição mais leve antes do treino costuma funcionar melhor no verão do que no inverno.",
-      "Carboidratos de fácil digestão, como banana, pão branco ou um punhado de frutas secas, fornecem energia rápida sem pesar no estômago, e podem ser consumidos de 30 a 60 minutos antes de um treino mais curto.",
-      "Para treinos mais longos, vale antecipar a refeição principal para uma ou duas horas antes de sair, dando tempo da digestão avançar antes do esforço. Alimentos muito gordurosos ou com excesso de fibra demoram mais para digerir e tendem a causar desconforto justamente nos dias mais quentes.",
-      "A hidratação começa antes do treino, não só durante: beber água com calma ao longo da manhã ou da tarde que antecede o treino deixa o corpo em melhores condições de suar e se refrigerar desde o primeiro quilômetro.",
-      "Treinar completamente em jejum no calor forte aumenta o risco de tontura e queda de energia no meio do percurso. Testar diferentes combinações de horário e alimento nos treinos, nunca no dia da prova, é o jeito mais seguro de descobrir o que funciona melhor para cada corredor."
-    ]
-  },
-  {
-    id: "escolher-o-tenis-certo-para-o-verao",
-    categoria: "Equipamento",
-    titulo: "Escolher o tênis certo para treinar no verão",
-    resumo: "Calor, suor e, às vezes, chuva de verão mudam as exigências do calçado de treino. Alguns pontos simples ajudam a escolher ou adaptar o tênis para os meses mais quentes do ano.",
-    imagem: "https://images.pexels.com/photos/2404056/pexels-photo-2404056.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    corpo: [
-      "O pé incha um pouco mais em dias de calor, então o mesmo tênis que serve perfeitamente no inverno pode ficar mais apertado no verão. Vale testar o calçado num horário mais quente do dia antes de decidir pelo número, em vez de provar só pela manhã, quando o pé costuma estar menos inchado.",
-      "Cabedais com mais tela e ventilação ajudam o pé a respirar e secar mais rápido depois de um treino de calor ou de uma chuva de verão repentina, reduzindo o risco de bolha por excesso de umidade dentro do calçado.",
-      "Meias sintéticas ou técnicas, que secam mais rápido que o algodão, continuam valendo tanto para dias de calor quanto para dias de chuva, já que ajudam a manter o pé mais seco por mais tempo durante o treino.",
-      "Ter dois pares de tênis para alternar entre os treinos, mesmo que pareça desnecessário, dá tempo de cada par secar e descomprimir o amortecimento entre um uso e outro, o que ajuda tanto no conforto quanto na vida útil do calçado nos meses de treino mais frequente.",
-      "Qualquer troca de tênis, mesmo dentro da mesma marca, merece alguns treinos curtos de adaptação antes de ser usada numa prova. O verão, com mais provas no calendário da região, não é o melhor momento para estrear calçado sem teste prévio."
-    ]
-  },
-  {
-    id: "sono-e-descanso-recuperacao-fora-do-treino",
-    categoria: "Saúde",
-    titulo: "Sono e descanso: a recuperação que acontece fora do treino",
-    resumo: "Treino, prova e alimentação ganham bastante atenção, mas o sono é onde boa parte da recuperação realmente acontece. Com a rotina mais cheia de dezembro se aproximando, vale proteger esse descanso de propósito.",
+    titulo: "Como manter o treino em dia durante as festas de fim de ano",
+    resumo: "Entre ceia, viagem e a agenda social mais cheia de dezembro, o treino costuma ser a primeira coisa a sair do lugar. Pequenos ajustes ajudam a chegar em janeiro sem perder o que foi construído ao longo do ano.",
     imagem: "https://images.pexels.com/photos/2402777/pexels-photo-2402777.jpeg?auto=compress&cs=tinysrgb&w=1200",
     corpo: [
-      "É durante o sono mais profundo que o corpo libera boa parte dos hormônios responsáveis por reparar o músculo trabalhado no treino, o que faz da noite de sono uma peça do treino tão importante quanto o treino em si.",
-      "Dormir menos do que o corpo precisa, mesmo que pareça compensado por um café antes do treino, costuma aparecer depois em forma de ritmo mais lento, sensação de esforço maior do que o normal e recuperação mais lenta entre um treino e outro.",
-      "Manter um horário de dormir parecido todos os dias, inclusive nos fins de semana, ajuda o corpo a entrar em sono profundo mais rápido do que uma rotina que varia bastante de um dia para o outro, o que tende a ficar mais difícil justamente em dezembro, com festas e compromissos fora do comum.",
-      "Treinos muito tarde da noite ou estimulantes como café perto da hora de dormir podem atrapalhar quem já tem dificuldade para pegar no sono, então vale observar se algum desses hábitos está competindo com o próprio descanso que o treino depende.",
-      "Nas semanas de mais provas no calendário, como agora com Proma, Ho Ho Run e Corrida da Virada ACORDE se aproximando, dormir bem nas noites antes da prova rende mais do que qualquer ajuste de última hora no treino ou na alimentação."
+      "Dezembro naturalmente aperta a agenda, e tentar manter o mesmo volume de treino de outros meses costuma gerar mais frustração do que resultado. Um treino mais curto, mas feito, vale bem mais do que esperar o dia perfeito para treinar com calma e acabar não treinando nada.",
+      "Treinar mais cedo pela manhã, antes dos compromissos da família e das festas começarem, costuma ser o horário que menos sofre mudança de última hora nessa época do ano, mesmo para quem não é dessa rotina no resto do ano.",
+      "Vale trocar o dia ou o horário do treino dentro da semana em vez de insistir sempre no mesmo horário fixo. Adaptar a rotina à agenda cheia de dezembro é diferente de abandonar o treino, e geralmente garante mais consistência no mês inteiro.",
+      "Depois de uma ceia ou almoço mais pesado, o corpo ainda está digerindo por algumas horas, então treinar bem em seguida tende a render pouco e pesar no estômago. Esperar um intervalo maior antes de calçar o tênis costuma funcionar melhor do que treinar com pressa logo depois de comer.",
+      "Não é um mês para cobrar desempenho de si mesmo: um dezembro mais leve, com menos treinos mas sem parar de vez, já cumpre o papel de manter a base para o ano que chega, com provas como a Corrida da Virada ACORDE, em Blumenau, e a 1ª Corrida do Fritz, já em janeiro, logo no horizonte."
+    ]
+  },
+  {
+    id: "protecao-solar-para-treinar-no-verao",
+    categoria: "Equipamento",
+    titulo: "Proteção solar para treinar sem queimar no verão",
+    resumo: "Com o sol mais forte do verão e várias provas de dezembro acontecendo à noite, proteger a pele nos treinos de luz do dia vira parte do equipamento, não um detalhe opcional.",
+    imagem: "https://images.pexels.com/photos/2404056/pexels-photo-2404056.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    corpo: [
+      "Protetor solar resistente à água e ao suor, aplicado cerca de 30 minutos antes de sair de casa, dá tempo do produto fazer efeito antes do primeiro contato com o suor do treino, diferente de passar em cima da hora de calçar o tênis.",
+      "Em treinos mais longos, vale reaplicar o protetor a cada duas horas aproximadamente, principalmente em áreas mais expostas como nuca, orelhas e ombros, que costumam ficar de fora do cuidado do rosto.",
+      "Boné ou viseira, somados a um óculos escuro com proteção UV, reduzem a exposição direta do sol no rosto e nos olhos, e ajudam também a enxergar melhor em dias de sol forte, sem o incômodo de ficar semicerrando os olhos o treino inteiro.",
+      "Roupas leves e de cor clara refletem mais calor do que tecidos escuros, e alguns tecidos esportivos já vêm com proteção UV própria, uma opção a mais para quem treina boa parte do ano sob o sol direto da região.",
+      "Quem está treinando ou vai disputar uma das provas noturnas de dezembro, como a Ho Ho Run, a Night Run Jaraguá ou a Alles Park Night Run, tem menos exposição ao sol na prova em si, mas o cuidado continua valendo para os treinos de corrida feitos de dia."
+    ]
+  },
+  {
+    id: "hidratacao-com-isotonicos-no-calor-extremo",
+    categoria: "Nutrição",
+    titulo: "Quando vale trocar água por isotônico nos treinos de calor extremo",
+    resumo: "Em treinos mais longos sob o calor de dezembro, suar bastante também significa perder sódio e outros eletrólitos que a água pura não repõe. Saber quando vale a pena um isotônico ajuda a treinar com mais segurança.",
+    imagem: "https://images.pexels.com/photos/18408962/pexels-photo-18408962.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    corpo: [
+      "O suor carrega água, mas também sódio e outros eletrólitos, e quanto mais forte o calor e mais longo o treino, maior essa perda. Para treinos curtos, de até uma hora, a água pura costuma repor bem o que o corpo perde.",
+      "Já em treinos mais longos, acima de uma hora, ou em dias de calor mais intenso mesmo em distâncias menores, um isotônico ajuda a repor o sódio perdido no suor, o que a água sozinha não faz, e reduz o risco de cãibra por desequilíbrio de eletrólitos.",
+      "Sinais como cãibra recorrente, sensação de fraqueza fora do normal ou enjoo no meio do treino, mesmo bebendo bastante água, podem indicar que só água não está sendo suficiente para repor o que o calor está tirando do corpo.",
+      "Vale testar o isotônico nos treinos, nunca estrear um produto novo direto numa prova, para o corpo se acostumar ao sabor e à digestão da bebida sem surpresa no dia que importa.",
+      "Com o calor de dezembro e os treinos mais longos de quem está se preparando para as provas do início do ano, prestar atenção na hidratação deixa de ser só sobre beber água e passa a incluir também repor o que o suor leva embora."
+    ]
+  },
+  {
+    id: "seguranca-nas-corridas-noturnas-de-dezembro",
+    categoria: "Segurança",
+    titulo: "Segurança nos treinos e provas noturnas de dezembro",
+    resumo: "Dezembro reúne várias provas de corrida noturna na região, como a Ho Ho Run, a Night Run Jaraguá e a Alles Park Night Run. Treinar à noite também virou rotina para fugir do calor do dia, e alguns cuidados de visibilidade fazem diferença.",
+    imagem: "https://images.pexels.com/photos/17789396/pexels-photo-17789396.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    corpo: [
+      "Roupas ou acessórios com faixas refletivas ajudam motoristas a enxergar o corredor de longe, principalmente em ruas sem boa iluminação, e custam bem menos do que o risco de um treino sem nenhuma visibilidade extra à noite.",
+      "Escolher um percurso já conhecido e bem iluminado, de preferência correndo acompanhado, reduz o risco tanto de acidente de trânsito quanto de imprevisto no próprio percurso, algo mais difícil de notar à noite do que de dia.",
+      "Correr de frente para o trânsito, pelo acostamento ou calçada quando não houver, dá mais tempo de reação tanto para o corredor quanto para o motorista perceber um ao outro a tempo.",
+      "A sensação térmica mais amena da noite pode enganar: o esforço pode parecer mais leve, mas a visibilidade reduzida pega mais tempo de reação para evitar buracos, guias e outros obstáculos do percurso.",
+      "Com várias provas noturnas no calendário de dezembro, da Ho Ho Run em Joinville até a Alles Park Night Run em Pomerode, os treinos noturnos das próximas semanas são uma boa oportunidade de testar esses cuidados antes da largada oficial de cada uma."
+    ]
+  },
+  {
+    id: "definir-metas-para-o-ano-novo-na-corrida",
+    categoria: "Planejamento",
+    titulo: "Definir metas de corrida para o ano novo sem exagerar",
+    resumo: "A virada do ano é um gatilho natural para metas novas, e correr não foge disso. Com o calendário de 2027 da região já bem adiantado no site da PaceFly, vale transformar a vontade de treinar mais numa meta específica e possível de acompanhar.",
+    imagem: "https://images.pexels.com/photos/5319384/pexels-photo-5319384.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    corpo: [
+      "Uma meta mais específica, como concluir os 21 km numa prova com data marcada, orienta o treino de um jeito que uma meta genérica, como \"correr mais em 2027\", não consegue. O calendário da região, já com provas como a 32ª Meia Maratona de Joinville em março, ajuda a escolher essa data de referência.",
+      "Para quem pretende aumentar a distância, o salto ideal é gradual: sair direto dos 5 km para os 21 km costuma gerar lesão por excesso de carga nova, enquanto um aumento mais devagar, de prova em prova, dá tempo do corpo se adaptar.",
+      "Acompanhar a meta por mais do que só a distância total ajuda a enxergar o progresso: ritmo médio, constância das semanas de treino e como o corpo responde ao esforço contam tanto quanto o número de quilômetros somados no mês.",
+      "O entusiasmo de início de ano é real, mas também é quando mais gente se machuca por treinar demais rápido demais. Vale incluir dias de descanso na meta desde o início, não como algo a cortar se sobrar tempo.",
+      "Com boa parte do calendário de 2027 do Norte de Santa Catarina já no site da PaceFly, dá para montar essa meta com antecedência, escolhendo a prova certa em vez de se inscrever de última hora quando o lote mais barato já passou."
+    ]
+  },
+  {
+    id: "evitar-lesoes-em-semanas-com-varias-provas",
+    categoria: "Saúde",
+    titulo: "Evitar lesão numa época com várias provas seguidas",
+    resumo: "Dezembro concentra várias provas na região em poucas semanas, e corredores mais animados acabam disputando mais de uma seguida. Sem descanso suficiente entre elas, o risco de lesão por acúmulo de fadiga aumenta.",
+    imagem: "https://images.pexels.com/photos/28766046/pexels-photo-28766046.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    corpo: [
+      "O corpo não recupera totalmente de uma prova em poucos dias, mesmo que a sensação de cansaço pareça ter passado. Disputar uma segunda prova forte antes dessa recuperação completa soma fadiga em cima de fadiga, o que aumenta o risco de lesão.",
+      "Nem toda prova da sequência precisa ser disputada no limite: escolher uma como objetivo principal e encarar as demais num ritmo mais tranquilo, quase como treino, ajuda a aproveitar o calendário cheio sem pagar o preço do acúmulo de esforço.",
+      "Dor muscular comum tende a diminuir de um dia para o outro; dor que persiste, piora ou se concentra numa articulação específica, como joelho ou tornozelo, é sinal de atenção redobrada antes da próxima largada, não de \"malhar através da dor\".",
+      "Um pouco de fortalecimento e mobilidade nas semanas de mais provas ajuda a sustentar as articulações que mais sofrem o impacto repetido da corrida, um cuidado que costuma ficar de lado justamente quando a agenda está mais cheia.",
+      "Com Night Run Jaraguá, Corrida de Natal de Brusque e Alles Park Night Run todas no mesmo fim de semana (12/12), mais a Corrida Ailos Civia em São Bento do Sul (13/12), a Corrida de Natal de Apiúna (20/12) e a Corrida da Virada ACORDE (31/12), vale escolher com calma quais dessas valem o esforço máximo."
     ]
   }
 ];
@@ -846,6 +735,7 @@ function pfAplicar(item, ov) {
   if (ov['fonte-nome']) m.fonteNome = ov['fonte-nome'];
   if (ov['fonte-url']) m.fonteUrl = ov['fonte-url'];
   if (ov.link) m.oficialUrl = ov.link;
+  if (ov['retirada-kit']) m.retiradaKit = ov['retirada-kit'];
   if (ov.corpo) m.corpo = ov.corpo;
   if (ov.parceiro) m.parceiro = ov.parceiro; // 'sim' marca o evento como parceiro
   if (ov.cupom) m.cupom = ov.cupom;          // código do cupom (para badge no calendário)
