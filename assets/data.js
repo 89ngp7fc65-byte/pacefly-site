@@ -157,6 +157,7 @@ const PACEFLY_EVENTOS = [
     "descricao": "Sexta edição da Corrida da Virada ACORDE, tradicional prova de Réveillon de Blumenau, com largada às 6h30 na Praça Vitor Konder, em frente à Prefeitura Municipal. Percursos de 8 km e caminhada de 3 km, com inscrição gratuita para crianças de 2 a 13 anos na Corrida Kids.",
     "oficialUrl": "https://www.kweventosesportivos.com.br/evento/vi-corrida-da-virada-acorde-2026"
   },
+    // Fonte: regulamento oficial KM Eventos (eventos.km.esp.br/kmsports/evento/corrida-de-verao-clinica-bem-estar/regulamento), conferido em 12/12/2026.
   {
     "id": "corrida-verao-clinica-bem-estar",
     "nome": "Corrida de Verão Clínica Bem Estar",
@@ -166,13 +167,14 @@ const PACEFLY_EVENTOS = [
     "ano": 2027,
     "dataExtenso": "10 de janeiro de 2027",
     "cidade": "São Francisco do Sul, SC",
-    "largada": "Avenida Atlântica, 1344, Enseada; horário de largada a divulgar pela organização",
+    "largada": "Avenida Atlântica, 1344, Enseada, às 7h (aquecimento às 6h50); Corrida Kids às 9h",
     "organizador": "KM Eventos",
     "edicao": "Edição 2027",
     "distancias": ["5 km", "3 km", "Caminhada 3 km", "Kids"],
-    "descricao": "Corrida de verão organizada pela KM Eventos no bairro Enseada, em São Francisco do Sul, com percursos de 5 km e 3 km, além de caminhada de 3 km e Corrida Kids. Horário de largada ainda a ser divulgado pela organização.",
+    "descricao": "Corrida de verão organizada pela KM Eventos no bairro Enseada, em São Francisco do Sul, com largada às 7h para os percursos de 5 km e 3 km (corrida e caminhada) e Corrida Kids às 9h. Lote atual: R$ 97 com camisa ou R$ 82 sem camisa nas distâncias adultas; Kids R$ 52,90. Retirada de kit ainda sem data e local definidos pela organização; quem vier de outra cidade pode retirar no próprio dia, a partir das 6h. Percurso ainda sem mapa divulgado; hidratação ao longo do trajeto.",
     "oficialUrl": "https://eventos.km.esp.br/kmsports/evento/corrida-de-verao-clinica-bem-estar"
   },
+    // Fonte: ticketsports.com.br/e/1a-corrida-do-fritz-87974 (local e horário); valores e lotes corroborados por duas fontes independentes (jlle.net e guiadacorrida.com.br), conferido em 12/12/2026. Organizador não confirmado na fonte oficial, por isso não incluído. prazoInscricaoDia/Mes/Ano anterior (10/12/2026) já estava vencido e fechava a inscrição por engano; removido.
   {
     "id": "corrida-do-fritz",
     "nome": "1ª Corrida do Fritz",
@@ -182,15 +184,13 @@ const PACEFLY_EVENTOS = [
     "ano": 2027,
     "dataExtenso": "17 de janeiro de 2027",
     "cidade": "Joinville, SC",
-    "largada": "Câmara de Vereadores de Joinville, às 7h",
+    "largada": "Câmara de Vereadores de Joinville, Av. Hermann August Lepper, 1100, Saguaçu, às 7h; caminhada de 4 km às 7h05; Corrida Kids às 8h",
     "edicao": "1ª edição",
     "distancias": ["8 km", "4 km"],
-    "descricao": "Primeira edição da Corrida do Fritz, com largada às 7h na Câmara de Vereadores de Joinville e percursos de 8 km e 4 km. A organização da prova ainda não foi divulgada; a página de inscrição já está disponível.",
-    "oficialUrl": "https://www.ticketsports.com.br/e/1a-corrida-do-fritz-87974",
-    "prazoInscricaoDia": "10",
-    "prazoInscricaoMes": "12",
-    "prazoInscricaoAno": 2026
+    "descricao": "Primeira edição da Corrida do Fritz, com largada às 7h na Câmara de Vereadores de Joinville (Av. Hermann August Lepper, 1100, Saguaçu) e percursos de 8 km e 4 km; caminhada de 4 km às 7h05 e Corrida Kids às 8h. Lote atual: R$ 129 com camisa ou R$ 95 sem camisa; Kids R$ 50. Retirada de kit ainda não divulgada pela organização. Percurso ainda sem mapa oficial; hidratação no km 2 (4 km) e nos km 2, 4, 6 e chegada (8 km).",
+    "oficialUrl": "https://www.ticketsports.com.br/e/1a-corrida-do-fritz-87974"
   },
+    // Fonte: regulamento oficial KM Eventos (eventos.km.esp.br/kmsports/evento/corrida-do-jec-2027/regulamento), conferido em 12/12/2026. prazoInscricaoDia/Mes/Ano anterior (10/12/2026) já estava vencido e fechava a inscrição por engano; removido.
   {
     "id": "corrida-do-jec",
     "nome": "Corrida do JEC 2027",
@@ -200,15 +200,12 @@ const PACEFLY_EVENTOS = [
     "ano": 2027,
     "dataExtenso": "24 de janeiro de 2027",
     "cidade": "Joinville, SC",
-    "largada": "Arena Joinville, Rua Inácio Bastos, Bucarein; horário de largada a divulgar pela organização",
+    "largada": "Arena Joinville, Rua Inácio Bastos, 1084, Bucarein, às 6h; Corrida Kids a partir das 7h",
     "organizador": "KM Eventos",
     "edicao": "Edição 2027",
     "distancias": ["7 km", "3,5 km", "Kids"],
-    "descricao": "Corrida organizada pela KM Eventos com largada na Arena Joinville, no bairro Bucarein, e percursos de 7 km e 3,5 km, além de Corrida Kids. Horário de largada ainda a ser divulgado pela organização.",
-    "oficialUrl": "https://eventos.km.esp.br/kmsports/evento/corrida-do-jec-2027",
-    "prazoInscricaoDia": "10",
-    "prazoInscricaoMes": "12",
-    "prazoInscricaoAno": 2026
+    "descricao": "Corrida organizada pela KM Eventos com largada às 6h na Arena Joinville (Rua Inácio Bastos, 1084, Bucarein) e percursos de 7 km e 3,5 km, além de Corrida Kids a partir das 7h. Tempo limite de prova: 1 hora. Lote atual: R$ 118 com camisa ou R$ 95 sem camisa; Kids R$ 65. Retirada de kit a divulgar pela organização, até a semana do evento; também pode ser retirado por terceiros com protocolo de inscrição e documento com foto. Percurso ainda não divulgado pela organização; hidratação a cada 3 km e na chegada.",
+    "oficialUrl": "https://eventos.km.esp.br/kmsports/evento/corrida-do-jec-2027"
   },
   {
     "id": "2a-meia-maratona-de-canoinhas",
@@ -229,6 +226,7 @@ const PACEFLY_EVENTOS = [
     "prazoInscricaoMes": "01",
     "prazoInscricaoAno": 2027
   },
+    // Fonte: ticketsports.com.br/e/3a-corrida-de-sao-jose-88255 (data, local, inscrições abertas), conferido em 12/12/2026. Organizador citado por agregador (guiadacorrida) mas não confirmado na fonte oficial; não incluído.
   {
     "id": "corrida-de-sao-jose",
     "nome": "3ª Corrida de São José",
@@ -238,12 +236,13 @@ const PACEFLY_EVENTOS = [
     "ano": 2027,
     "dataExtenso": "31 de janeiro de 2027",
     "cidade": "Rio Negrinho, SC",
-    "largada": "Horário de largada previsto para as 6h30; local exato a divulgar pela organização",
+    "largada": "Seminário São José, Rua do Seminário, 245; horário de largada a divulgar pela organização",
     "edicao": "3ª edição",
     "distancias": ["10 km", "5 km", "3 km"],
-    "descricao": "Terceira edição da Corrida de São José, em Rio Negrinho, com largada prevista para as 6h30 e percursos de 10 km, 5 km e 3 km. Organização e inscrições ainda não foram divulgadas.",
-    "infoIndisponivel": "Inscrições ainda não divulgadas pela organização"
+    "descricao": "Terceira edição da Corrida de São José, em Rio Negrinho, com largada no Seminário São José (Rua do Seminário, 245) e percursos de 10 km, 5 km e 3 km. Inscrições abertas na Ticket Sports; horário de largada, valores, lotes, retirada de kit e percurso ainda não divulgados pela organização.",
+    "oficialUrl": "https://www.ticketsports.com.br/e/3a-corrida-de-sao-jose-88255"
   },
+    // Fonte: roadrunners.run/evento/2027-corre-89/, conferido em 12/12/2026. prazoInscricaoDia/Mes/Ano anterior (15/02/2027) marcava uma virada de lote, não um fechamento real de inscrição confirmado; removido por segurança.
   {
     "id": "corrida-corre-89",
     "nome": "Corre, 89",
@@ -257,12 +256,10 @@ const PACEFLY_EVENTOS = [
     "organizador": "42K Assessoria Esportiva",
     "edicao": "1ª edição",
     "distancias": ["10 km", "5 km", "Kids"],
-    "descricao": "Primeira edição da Corre, 89, organizada pela 42K Assessoria Esportiva, com largada no Mercado Municipal de Joinville às 6h para os percursos de 10 km e 5 km, e Corrida Kids a partir das 7h30.",
-    "oficialUrl": "https://site.ticketsports.com.br/Inscricao/categoria.aspx?__idEvento=88854&origem=novo-site&lang=en-US",
-    "prazoInscricaoDia": "15",
-    "prazoInscricaoMes": "02",
-    "prazoInscricaoAno": 2027
+    "descricao": "Primeira edição da Corre, 89, organizada pela 42K Assessoria Esportiva, com largada no Mercado Municipal de Joinville às 6h para os percursos de 10 km e 5 km, e Corrida Kids a partir das 7h30. Valor varia por lote e por opção com ou sem camisa, com reajustes em etapas até fevereiro de 2027. Retirada de kit ainda não agendada; organização informa que os detalhes saem até 10 dias antes da prova. Percurso ainda sem mapa detalhado no regulamento; hidratação a cada 2,5 km e na chegada.",
+    "oficialUrl": "https://site.ticketsports.com.br/Inscricao/categoria.aspx?__idEvento=88854&origem=novo-site&lang=en-US"
   },
+    // Fonte: regulamento oficial KM Eventos (eventos.km.esp.br/kmsports/evento/32-meia-maratona-de-joinville/regulamento), conferido em 12/12/2026. prazoInscricaoDia/Mes/Ano anterior (15/12/2026) marcava a virada de lote, não o fechamento real das inscrições; removido para não encerrar a página indevidamente (ver CONTEXTO.md).
   {
     "id": "meia-maratona-joinville-32",
     "nome": "32ª Meia Maratona de Joinville",
@@ -272,16 +269,14 @@ const PACEFLY_EVENTOS = [
     "ano": 2027,
     "dataExtenso": "14 de março de 2027",
     "cidade": "Joinville, SC",
-    "largada": "Expocentro Edmundo Doubrawa, Avenida José Vieira, 315, América; horário de largada a divulgar pela organização",
+    "largada": "Expocentro Edmundo Doubrawa, Avenida José Vieira, 315, América, às 5h30 (21 km) e 6h (5 km); aquecimento às 5h15",
     "organizador": "KM Eventos",
     "edicao": "32ª edição",
     "distancias": ["21 km", "5 km"],
-    "descricao": "32ª edição da tradicional Meia Maratona de Joinville, organizada pela KM Eventos, com largada no Expocentro Edmundo Doubrawa e percursos de 21 km e 5 km. Inscrições no 2º lote (até 15/12, conforme a página oficial, com valor reajustado em relação ao 1º lote, encerrado em 23/11); horários de largada e retirada de kits serão divulgados na semana do evento.",
-    "oficialUrl": "https://eventos.km.esp.br/kmsports/evento/32-meia-maratona-de-joinville",
-    "prazoInscricaoDia": "15",
-    "prazoInscricaoMes": "12",
-    "prazoInscricaoAno": 2026
+    "descricao": "32ª edição da tradicional Meia Maratona de Joinville, organizada pela KM Eventos, com largada no Expocentro Edmundo Doubrawa: 21 km às 5h30 e 5 km às 6h; premiação às 8h. Lote atual (2º lote): R$ 124,90 com camisa ou R$ 104,90 sem camisa; o lote sobe em 16/12 (3º lote, valores mais altos). Retirada de kit apenas no dia da prova, das 4h às 5h15, no Expocentro; não há envio por correio. Percurso ainda sem mapa oficial divulgado; hidratação nos km 3, 6, 9, 12 e 18, com isotônico no km 15 e na chegada.",
+    "oficialUrl": "https://eventos.km.esp.br/kmsports/evento/32-meia-maratona-de-joinville"
   },
+    // Fonte: roadrunners.run/evento/2027-1-meia-maratona-de-schroeder/ (organizador e percurso), conferido em 12/12/2026. A página oficial de inscrição (Sprinta) é renderizada via JavaScript e não expôs valores, lote ou retirada de kit nesta checagem.
   {
     "id": "meia-maratona-de-schroeder",
     "nome": "1ª Meia Maratona de Schroeder",
@@ -291,11 +286,11 @@ const PACEFLY_EVENTOS = [
     "ano": 2027,
     "dataExtenso": "20 e 21 de março de 2027",
     "cidade": "Schroeder, SC",
-    "largada": "Sábado (20/03): corrida rústica de 5 km e 10 km, no asfalto; domingo (21/03): prova de 21 km, no asfalto; local exato de largada a divulgar pela organização",
+    "largada": "Local exato de largada a divulgar pela organização; sábado (20/03), corrida rústica de 5 km e 10 km; domingo (21/03), prova de 21 km",
     "organizador": "Conecta Eventos",
     "edicao": "1ª edição",
     "distancias": ["21 km", "10 km", "5 km"],
-    "descricao": "Primeira edição da Meia Maratona de Schroeder, disputada em dois dias: no sábado, corrida rústica de 5 km e 10 km, mais Corrida Kids; no domingo, a meia maratona de 21 km, com 150 m de ganho acumulado, percurso que passa por pontos da história da cidade.",
+    "descricao": "Primeira edição da Meia Maratona de Schroeder, disputada em dois dias: no sábado, corrida rústica de 5 km e 10 km, mais Corrida Kids; no domingo, a meia maratona de 21 km, no asfalto, com 150 m de ganho acumulado, passando por pontos da história da cidade. Valores, lotes, retirada de kit e mapa detalhado do percurso ainda não divulgados pela organização.",
     "oficialUrl": "https://app.sprinta.com.br/event/3946956abfeb728b55d"
   },
   {

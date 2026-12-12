@@ -92,7 +92,7 @@
   </div>
 </footer>
 
-<script src="assets/data.js?v=20261122-2"></script>
+<script src="assets/data.js?v=20261212-1"></script>
 <script>
   const burger=document.getElementById('burger'), menu=document.getElementById('menu');
   burger.addEventListener('click',()=>menu.classList.toggle('open'));
@@ -135,9 +135,14 @@
     const evUrl='https://pacefly.com.br/evento.html?id='+ev.id;
     const encerrada=window.pfInscricoesEncerradas?window.pfInscricoesEncerradas(ev):false;
     const prazoBreve=window.pfInscricaoEncerrandoEmBreve?window.pfInscricaoEncerrandoEmBreve(ev):false;
+    const cidadeCurta=(ev.cidade||'').replace(/,\s*SC$/i,'');
+    const temAno=/\b(19|20)\d{2}\b/.test(ev.nome);
+    const tituloBase=temAno?ev.nome:(ev.nome+' '+ev.ano);
+    const seoTitulo=tituloBase+' em '+cidadeCurta+': inscrição, percurso e kit | PaceFly';
+    const seoDescricao=(ev.dataExtenso||(ev.dia+'/'+ev.mes+'/'+ev.ano))+' em '+cidadeCurta+'. Distâncias: '+ev.distancias.join(', ')+'. Inscreva-se e confira todos os detalhes na PaceFly.';
     window.pfSEO({
-      title: ev.nome+' | PaceFly',
-      description: ev.descricao || ('Prova de rua em '+ev.cidade+', '+ev.dataExtenso+'. Distâncias: '+ev.distancias.join(', ')+'.'),
+      title: seoTitulo,
+      description: seoDescricao,
       url: evUrl,
       image: evImagem,
       type: 'article'
@@ -178,7 +183,7 @@
             <span class="ev-badge">${ev.edicao}</span>
             <span class="ev-badge">${ev.cidade}</span>
           </div>
-          <h1>${ev.nome}</h1>
+          <h1>${tituloBase} em ${cidadeCurta}</h1>
           <p class="sub">${ev.descricao||''}</p>
           <div class="ev-hero-cta">
             ${temLink?`<a class="btn ${encerrada?'btn-encerrada':'btn-amar'}" href="${ev.oficialUrl}" target="_blank" rel="noopener">${encerrada?'Inscrições encerradas':'Quero me inscrever'}</a>`:`<span class="ev-badge">${ev.infoIndisponivel || 'Mais informações em breve'}</span>`}
