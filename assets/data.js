@@ -52,87 +52,6 @@
 
 const PACEFLY_EVENTOS = [
   {
-    "id": "2a-night-run-natal-jaragua",
-    "nome": "2ª Night Run Natal Jaraguá",
-    "dia": "12",
-    "mes": "12",
-    "mesTxt": "DEZ",
-    "ano": 2026,
-    "dataExtenso": "12 de dezembro de 2026",
-    "cidade": "Jaraguá do Sul, SC",
-    "largada": "Via Verde, às 18h30",
-    "organizador": "Km Eventos e ACORJS",
-    "edicao": "2ª edição",
-    "distancias": ["5 km", "2,5 km"],
-    "descricao": "Segunda edição da Night Run Natal, organizada pela Km Eventos e pela ACORJS, com largada às 18h30 na Via Verde, em Jaraguá do Sul. Percursos de 5 km e 2,5 km.",
-    "oficialUrl": "https://eventos.km.esp.br/kmsports/evento/2-night-run-natal-jaragua",
-    "retiradaKit": "Dias 10 e 11 de dezembro de 2026; horário e local ainda a serem informados pela organização.",
-    "prazoInscricaoDia": "04",
-    "prazoInscricaoMes": "12",
-    "prazoInscricaoAno": 2026
-  },
-  {
-    "id": "2a-corrida-de-natal-de-brusque",
-    "nome": "2ª Corrida de Natal de Brusque",
-    "dia": "12",
-    "mes": "12",
-    "mesTxt": "DEZ",
-    "ano": 2026,
-    "dataExtenso": "12 de dezembro de 2026",
-    "cidade": "Brusque, SC",
-    "largada": "RiverMall, às 17h30",
-    "edicao": "2ª edição",
-    "distancias": ["10 km", "5 km", "3 km", "Caminhada 3 km"],
-    "descricao": "Segunda edição da Corrida de Natal de Brusque, com largada às 17h30 no RiverMall. Percursos de 10 km, 5 km e 3 km, além de caminhada de 3 km.",
-    "oficialUrl": "https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+DE+NATAL+DE+BRUSQUE-88428",
-    "prazoInscricaoDia": "03",
-    "prazoInscricaoMes": "12",
-    "prazoInscricaoAno": 2026
-  },
-  {
-    "id": "3a-alles-park-night-run-pomerode",
-    "nome": "3ª Alles Park Night Run",
-    "dia": "12",
-    "mes": "12",
-    "mesTxt": "DEZ",
-    "ano": 2026,
-    "dataExtenso": "12 de dezembro de 2026",
-    "cidade": "Pomerode, SC",
-    "largada": "Alles Park Pomerode, Av. 21 de Janeiro, 2300, Centro, às 19h30 (Corrida Kids a partir das 18h30)",
-    "organizador": "FTA Sports",
-    "edicao": "3ª edição",
-    "distancias": ["10 km", "5 km", "Kids"],
-    "descricao": "Terceira edição da Alles Park Night Run, organizada pela FTA Sports, no Alles Park, em Pomerode. Percursos de 10 km e 5 km, com largada às 19h30, além de Corrida Kids a partir das 18h30.",
-    "oficialUrl": "https://www.ticketsports.com.br/e/3%C2%AA+ALLES+PARK+NIGHT+RUN-88234",
-    "prazoInscricaoDia": "06",
-    "prazoInscricaoMes": "12",
-    "prazoInscricaoAno": 2026
-  },
-  {
-    "id": "corrida-ailos-civia-sao-bento-do-sul-2026",
-    "nome": "3ª Corrida Ailos Civia pela Cooperação",
-    "dia": "13",
-    "mes": "12",
-    "mesTxt": "DEZ",
-    "ano": 2026,
-    "dataExtenso": "13 de dezembro de 2026",
-    "cidade": "São Bento do Sul, SC",
-    "largada": "Igreja Matriz São José, Rua Otto Eduardo Lepper, 336, às 6h30",
-    "organizador": "Ailos",
-    "edicao": "3ª edição",
-    "distancias": [
-      "5 km",
-      "Caminhada 3 km",
-      "Kids"
-    ],
-    "descricao": "Terceira edição da Corrida Ailos Civia pela Cooperação, com largada às 6h30 na Igreja Matriz São José, em São Bento do Sul. Corrida de 5 km, caminhada de 3 km e corrida kids, com limite de 500 inscritos.",
-    "oficialUrl": "https://www.ticketsports.com.br/e/corrida-ailos-civia-pela-cooperacao-edicao-sao-bento-do-sul-87819",
-    "retiradaKit": "11 e 12 de dezembro (sexta e sábado), das 10h às 18h, na Igreja Matriz São José, Rua Otto Eduardo Lepper, 336, Serra Alta; também no dia da prova (13/12), das 4h30 às 6h30, no local de largada.",
-    "prazoInscricaoDia": "08",
-    "prazoInscricaoMes": "12",
-    "prazoInscricaoAno": 2026
-  },
-  {
     "id": "4a-corrida-de-natal-de-apiuna",
     "nome": "4ª Corrida de Natal",
     "dia": "20",
@@ -452,28 +371,6 @@ const PACEFLY_EVENTOS = [
     "distancias": ["42 km", "21 km", "6 km"],
     "descricao": "Maratona Internacional de Pomerode 2027, disputada em dois dias na cidade de tradição alemã do Vale do Itajaí: sábado com os 6 km, domingo com as provas de 21 km e 42 km, além de corrida kids. Retirada de kit na sexta-feira (22/10), no Pavilhão de Eventos Municipal.",
     "oficialUrl": "https://www.vemcorrer.com/evento/397-maratona-internacional-de-pomerode-2027"
-  },
-  {
-    "id": "corrida-de-natal-coas-park-porto-uniao-2026",
-    "nome": "3ª Corrida de Natal Coas Park",
-    "dia": "13",
-    "mes": "12",
-    "mesTxt": "DEZ",
-    "ano": 2026,
-    "dataExtenso": "13 de dezembro de 2026",
-    "cidade": "Porto União, SC",
-    "largada": "Coas Bike Park, Rua Brigadeiro Eduardo Gomes, s/n, km 8, às 8h30 (concentração às 8h)",
-    "organizador": "Coas Bike Park, ACORVALI e Capis Sports",
-    "edicao": "3ª edição",
-    "distancias": [
-      "6 km (rústica, trail)"
-    ],
-    "descricao": "Terceira edição da Corrida de Natal Coas Park, prova rústica de 6 km com 220 m de subida acumulada e tempo limite de 1h45, passando por um túnel ferroviário no Coas Bike Park, em Porto União.",
-    "oficialUrl": "https://app.assessocor.online/evento/trail-run-de-natal/944",
-    "retiradaKit": "12 de dezembro (sábado), das 9h às 16h, na Loja Via Brasil Esportes, Rua Siqueira Campos, nº 33, Centro, Porto União; atletas de outros municípios também podem retirar no dia da prova (13/12), até 30 minutos antes da largada, na secretaria da prova.",
-    "prazoInscricaoDia": "11",
-    "prazoInscricaoMes": "12",
-    "prazoInscricaoAno": 2026
   }
 ];
 
@@ -496,25 +393,6 @@ const PACEFLY_NOTICIAS = [
       "É a terceira vitória de Luciano Manfio em três semanas: ele também tinha vencido os 9 km da 6ª Corrida Bombeiros Voluntários, em Joinville, em 15 de novembro (30min19s), e os 10 km da 2ª Corrida Speed Life Run, em Barra Velha, em 29 de novembro (35min39s). Três distâncias diferentes, três provas da região, três vitórias seguidas.",
       "No feminino, Keidyane Mary foi a campeã com 19min13s, seguida por Rafah Galdino (19min24s) e Bruna Macedo (20min01s), com Mariana Coelho Strutzel e Gisleine Regina Stuckel completando as cinco primeiras posições.",
       "Criada em 2022 e organizada pela Number Esportes, a Ho Ho Run é tradicionalmente a última corrida de rua do calendário de Joinville a cada ano, com a próxima prova na cidade marcada só para janeiro, na 1ª Corrida do Fritz, dia 17. Mais informações sobre a 5ª edição estão disponíveis na página oficial do Natal de Joinville."
-    ]
-  },
-{
-    id: "corrida-speed-life-run-barra-velha-resultados-2026",
-    categoria: "2ª Corrida Speed Life Run",
-    titulo: "2ª Corrida Speed Life Run reúne 960 corredores em Barra Velha, e Luciano Manfio vence pela segunda vez em 15 dias",
-    resumo: "A 2ª Corrida Speed Life Run levou 960 corredores às ruas de Barra Velha neste domingo, 29 de novembro, nos percursos de 10 km e 5 km à beira-mar, com mulheres somando 55% dos concluintes. No masculino dos 10 km, Luciano Manfio venceu pela segunda vez em 15 dias: ele também tinha vencido os 9 km da Corrida dos Bombeiros Voluntários, em Joinville, no dia 15 de novembro.",
-    dataTxt: "29 de novembro de 2026",
-    local: "Barra Velha, SC",
-    imagem: "https://images.pexels.com/photos/28766046/pexels-photo-28766046.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "Speed Life Run (organização da prova)",
-    fonteUrl: "https://www.ticketsports.com.br/e/2-corrida-speed-life-run-85505",
-    corpo: [
-      "A 2ª Corrida Speed Life Run teve largada na Praça Lauro Loyola, em Barra Velha, neste domingo, 29 de novembro, com os 10 km às 7h e os 5 km e a caminhada de 3 km às 7h05, segundo a programação divulgada pela organização. Ao todo, 960 corredores completaram as duas distâncias, num percurso à beira-mar e perto da lagoa da cidade.",
-      "As mulheres somaram 527 das 960 pessoas que cruzaram a linha de chegada, 54,9% do total. A maioria feminina apareceu sobretudo nos 5 km, onde elas foram 416 das 712 concluintes (58,4%); nos 10 km, os homens foram maioria, 137 das 248 pessoas (55,2%).",
-      "Nos 10 km, Luciano Manfio venceu com 35min39s, seguido por Oscar Alejandro Cordoba (36min44s) e Jorge Nestor Pereira (36min59s). No feminino da mesma distância, Tatiana Gomes liderou com 39min30s, à frente de Pamela Policarpo (44min57s) e Erica Koaski (46min00s).",
-      "É a segunda vitória de Luciano Manfio em 15 dias: ele também tinha vencido os 9 km da 6ª Corrida Bombeiros Voluntários, em Joinville, no dia 15 de novembro, com 30min19s, segundo o resultado oficial publicado pela organização daquela prova.",
-      "Nos 5 km, Guilherme Machado Lopes fechou em primeiro com 18min18s, à frente de Luiz Fernando Chaves de Oliveira (18min35s) e Edilson Ferreira de Araujo Neto (18min36s). No feminino, Bruna Macedo Teixeira venceu com 22min35s, seguida por Maria da Glória Marinho Melo Ferreira (22min50s) e Patrícia de Oliveira (23min51s).",
-      "A prova, organizada pela Speed Life Run, também teve corrida kids, premiação e uma versão virtual para corredores de fora da cidade. Mais informações sobre a 2ª Corrida Speed Life Run estão disponíveis na página oficial do evento, no Ticket Sports."
     ]
   },
 {

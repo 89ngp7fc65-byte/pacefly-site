@@ -43,11 +43,11 @@ OG_RANKING_HTML = AQUI / "og-ranking.html"
 # A lista de provas aparece na página, na seção de transparência. Ela responde
 # a pergunta que mais gera desconfiança: "corri, por que não estou aqui?".
 META = {
-    "atualizado_em": "06/12/2026",
+    "atualizado_em": "13/12/2026",
     "temporada": 2026,
-    "total_provas": 34,
-    "total_participacoes": 27933,
-    "periodo_coberto": "14 de junho a 06 de dezembro de 2026",
+    "total_provas": 37,
+    "total_participacoes": 30651,
+    "periodo_coberto": "14 de junho a 13 de dezembro de 2026",
     "provas": [
         "Meia Maratona Quiriri · 14/06 · Joinville",
         "12ª Corrida do 8º BPM · 21/06 · Joinville",
@@ -83,6 +83,9 @@ META = {
         "2ª Corrida Speed Life Run · 29/11 · Barra Velha",
         "5ª Corrida Proma · 06/12 · Jaraguá do Sul",
         "Ho Ho Run · 06/12 · Joinville",
+        "2ª Night Run – Natal Jaraguá · 12/12 · Jaraguá do Sul",
+        "Corrida Ailos Civia pela Cooperação, edição São Bento do Sul · 13/12 · São Bento do Sul",
+        "3ª Alles Park Night Run · 12/12 · Pomerode",
     ],
     # Setas de subida e queda voltam a True: o snapshot de 07/09 ja nasceu com
     # o calculo correto (posicao geral derivada do tempo), entao a comparacao

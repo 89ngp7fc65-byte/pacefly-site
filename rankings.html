@@ -103,8 +103,8 @@
     <div class="rkl-resultado" id="rklResultado"></div>
 
     <div class="rkl-stats">
-      <div><b id="stTotal">4.577</b><small>atletas classificados</small></div>
-      <div><b id="stProvas">34</b><small>provas apuradas</small></div>
+      <div><b id="stTotal">5.106</b><small>atletas classificados</small></div>
+      <div><b id="stProvas">37</b><small>provas apuradas</small></div>
       <div><b>72h</b><small>para entrar após a prova</small></div>
       <div><b>2026</b><small>temporada em andamento</small></div>
     </div>
@@ -120,7 +120,7 @@
       <p>Todos os atletas com duas provas ou mais concluídas na região em 2026, ordenados por pontos acumulados. Toque em qualquer nome da lista para abrir a posição completa e gerar a imagem de compartilhamento.</p>
     </div>
 
-    <span class="rkl-atualizado" id="rklAtualizado">Atualizado em 06/12/2026</span>
+    <span class="rkl-atualizado" id="rklAtualizado">Atualizado em 13/12/2026</span>
 
     <div class="rkl-abas" id="rklAbas" role="tablist">
       <button type="button" class="rkl-aba on" data-cat="geral" role="tab">Geral <span class="qt" id="qtGeral"></span></button>
@@ -377,20 +377,20 @@ const burger=document.getElementById('burger'), menu=document.getElementById('me
 burger.addEventListener('click',()=>menu.classList.toggle('open'));
 menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
 
-// Reserva: Top 10 da apuração de 06/12/2026
+// Reserva: Top 10 da apuração de 13/12/2026
 const RESERVA = {
-  atualizado_em:"06/12/2026", total_atletas:4577, total_provas:34,
+  atualizado_em:"13/12/2026", total_atletas:5106, total_provas:37,
   atletas:[
     {p:1,n:"VITOR ESTIVALET DE SOUZA",pt:510},
     {p:2,n:"HERBERT SCHRÖDER NETO",pt:390},
     {p:3,n:"JORGE NESTOR PEREIRA",pt:375},
     {p:4,n:"WAGNER CARVALHO CARDOZO BORGES",pt:340},
-    {p:5,n:"NICOLAS DIAS",pt:310},
-    {p:6,n:"RAFAELA PEREIRA BENEVENUTO",pt:295},
-    {p:7,n:"HAILANDER DA SILVA",pt:260},
-    {p:8,n:"ANSELMO MAXIMILIANO FERREIRA DA COSTA",pt:235},
-    {p:9,n:"FELIPE RODRIGUES GONCALVES",pt:230},
-    {p:10,n:"ADEMIR ALCANTARA DA SILVA",pt:230}
+    {p:5,n:"HAILANDER DA SILVA",pt:320},
+    {p:6,n:"RAFAELA PEREIRA BENEVENUTO",pt:310},
+    {p:7,n:"NICOLAS DIAS",pt:310},
+    {p:8,n:"ANSELMO MAXIMILIANO FERREIRA DA COSTA",pt:285},
+    {p:9,n:"LUCIANO MANFIO",pt:270},
+    {p:10,n:"EDER SANTANA",pt:240}
   ]
 };
 
