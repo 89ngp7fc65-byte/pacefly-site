@@ -3,10 +3,19 @@
    ------------------------------------------------------------
    COMO EDITAR:
    - EVENTOS: array PACEFLY_EVENTOS. Cada prova é um objeto { }.
-     "id" é usado na URL (evento.html?id=SEU-ID): minúsculas,
-     hífens, sem espaços/acentos.
+     "id" é usado na URL: minúsculas, hífens, sem espaços/acentos.
+     Desde 12/12/2026 (correção de SEO), a URL definitiva de cada
+     prova é /prova/<id> (página estática própria, com título,
+     descrição, canonical e JSON-LD únicos já no HTML inicial);
+     evento.html?id=<id> continua funcionando (canonical aponta
+     para /prova/<id>), mas não é mais o link usado no calendário,
+     no sitemap nem em nenhum link interno do site.
    - Para adicionar prova: copie um bloco { ... }, cole no fim
-     da lista e troque os valores.
+     da lista e troque os valores. Depois, SEMPRE rode
+     scripts/gerar_paginas_evento.py (gera a página em site/prova/)
+     e scripts/gerar_sitemap.py, antes de publicar — os dois são
+     parte obrigatória do fluxo, o primeiro não existia antes de
+     12/12/2026.
    - "oficialUrl" DEVE apontar para a fonte oficial da prova:
      site do evento, do organizador ou a plataforma de inscrição
      indicada por ele. NUNCA usar agregadores/sites de terceiros

@@ -184,7 +184,7 @@
           curId = p.e.id;
           nomeEl.textContent = p.e.nome;
           if (metaEl) metaEl.textContent = (p.e.dataExtenso || (p.e.dia + "/" + p.e.mes + "/" + p.e.ano)) + " · " + (p.e.cidade || "");
-          if (linkEl) linkEl.href = "evento.html?id=" + p.e.id;
+          if (linkEl) linkEl.href = "/prova/" + p.e.id;
         }
         var diff = p.alvo - new Date();
         if (diff <= 0) { clockEl.innerHTML = '<span class="cd-hoje">É hoje! Boa prova.</span>'; return; }

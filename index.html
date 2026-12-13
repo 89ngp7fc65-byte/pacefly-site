@@ -517,7 +517,7 @@
       const dist=e.distancias.slice(0,3).map(d=>`<span class="tag km">${d}</span>`).join('');
       const a=document.createElement('a');
       a.className='evt'+(e.destaque?' evt-destaque':'');
-      a.href='evento.html?id='+e.id;
+      a.href='/prova/'+e.id;
       a.innerHTML=`
         <div class="evt-top">
           <div class="evt-date"><b>${e.dia}</b><small>${e.mesTxt}</small></div>

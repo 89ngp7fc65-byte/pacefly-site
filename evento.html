@@ -132,7 +132,7 @@
       return;
     }
     const evImagem=heroImgs[ev.id]||heroDefault;
-    const evUrl='https://pacefly.com.br/evento.html?id='+ev.id;
+    const evUrl='https://pacefly.com.br/prova/'+ev.id;
     const encerrada=window.pfInscricoesEncerradas?window.pfInscricoesEncerradas(ev):false;
     const prazoBreve=window.pfInscricaoEncerrandoEmBreve?window.pfInscricaoEncerrandoEmBreve(ev):false;
     const cidadeCurta=(ev.cidade||'').replace(/,\s*SC$/i,'');
@@ -184,7 +184,6 @@
             <span class="ev-badge">${ev.cidade}</span>
           </div>
           <h1>${tituloBase} em ${cidadeCurta}</h1>
-          <p class="sub">${ev.descricao||''}</p>
           <div class="ev-hero-cta">
             ${temLink?`<a class="btn ${encerrada?'btn-encerrada':'btn-amar'}" href="${ev.oficialUrl}" target="_blank" rel="noopener">${encerrada?'Inscrições encerradas':'Quero me inscrever'}</a>`:`<span class="ev-badge">${ev.infoIndisponivel || 'Mais informações em breve'}</span>`}
             <a class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.35)" href="index.html#calendario">Ver outras provas</a>
