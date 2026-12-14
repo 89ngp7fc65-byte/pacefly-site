@@ -1,0 +1,129 @@
+PaceFly - Como adicionar noticia, dica ou prova nova no site
+(sem precisar do Claude, do jeito mais simples possivel)
+================================================================
+
+Isso e diferente das pastas de site\imagens\ e site\conteudo\ que
+voce ja usa: aquelas so TROCAM a foto ou o texto de um item que ja
+existe no site. Aqui voce CRIA um item novo do zero.
+
+PASSO A PASSO
+--------------
+
+1. Escolha o tipo:
+     site\novidades\noticias\   (noticia)
+     site\novidades\dicas\      (dica)
+     site\novidades\eventos\    (prova nova no calendario)
+
+2. Crie uma pasta dentro da pasta certa, com qualquer nome que ajude
+   voce a lembrar do assunto, por exemplo:
+     site\novidades\eventos\Corrida do Fritz 2027
+
+3. Dentro dessa pasta, crie um arquivo de texto chamado
+   item.txt (bloco de notas mesmo) e cole um dos modelos abaixo,
+   preenchendo os campos.
+
+4. Se quiser, salve uma foto na MESMA pasta, com o nome:
+     foto.jpg   (ou foto.png, foto.jpeg, foto.webp)
+   Se nao colocar foto, o site usa uma imagem padrao ate voce
+   trocar depois (do jeito de sempre, pela pasta de imagens).
+
+5. De dois cliques em scripts\importar_novidades.bat
+
+6. Leia o relatorio que aparece na tela. Se dizer [OK], o item
+   ja foi adicionado. Se dizer [ATENCAO] com algum motivo, corrija
+   o que falta na pasta e rode o .bat de novo.
+
+7. Confira o resultado com scripts\ver_site_local.bat
+
+8. Gostou do que viu? Publique com scripts\publicar_site.bat
+   (igual voce sempre faz - isso aqui nunca publica sozinho).
+
+Depois de importado, a pasta some de site\novidades\ e vai para
+site\novidades\_processados\ (guardada, nao apagada) - e normal,
+e assim o script nao reimporta a mesma coisa duas vezes.
+
+Se quiser trocar a foto ou ajustar o texto depois de importado,
+use as pastas em site\imagens\ e site\conteudo\, do jeito que voce
+ja conhece.
+
+IMPORTANTE SOBRE O CALENDARIO (eventos): esta ferramenta so
+ADICIONA prova nova. Tirar prova que ja passou continua sendo
+trabalho do Claude (precisa julgar o que ja aconteceu, prova
+cancelada, etc), nao mexa nisso por aqui.
+
+
+MODELO PARA NOTICIA (item.txt dentro de site\novidades\noticias\...)
+----------------------------------------------------------------------
+# Apague esta linha e as de # abaixo, ou deixe - elas nao aparecem no site.
+# Preencha titulo e resumo, os outros campos sao opcionais.
+
+titulo: Escreva aqui o titulo da noticia
+resumo: Um resumo curto, de 1 a 3 frases, que aparece no card da noticia.
+categoria: Nome curto da categoria (ex: Resultados, Calendario)
+local: Cidade, SC
+data: 15/12/2026
+fonte-nome: Nome de quem divulgou o resultado (organizacao da prova, etc)
+fonte-url: https://link-publico-da-fonte.com.br
+destaque: nao
+
+corpo:
+Primeiro paragrafo da noticia, com o contexto geral.
+
+Segundo paragrafo, com mais detalhes ou numeros.
+
+Terceiro paragrafo, se precisar.
+----------------------------------------------------------------------
+Dica: destaque: sim coloca a noticia em primeiro lugar na lista do
+site (normalmente reservado para noticias de Joinville).
+
+Atencao com a regra de confidencialidade: nunca escreva o nome da
+plataforma de cronometragem (ChipTiming, SuperCrono, Km Sports,
+etc) no texto nem no fonte-url. Use "cronometragem eletronica
+oficial" ou "organizacao da prova", e linke para uma pagina
+publica da prova, nunca para o resultado bruto da cronometragem.
+
+
+MODELO PARA DICA (item.txt dentro de site\novidades\dicas\...)
+----------------------------------------------------------------------
+# Apague esta linha e as de # abaixo, ou deixe - elas nao aparecem no site.
+# Preencha titulo e resumo, os outros campos sao opcionais.
+
+titulo: Escreva aqui o titulo da dica
+resumo: Um resumo curto, de 1 a 2 frases, que aparece no card da dica.
+categoria: Nome curto da categoria (ex: Hidratacao, Equipamento)
+
+corpo:
+Primeiro paragrafo da dica.
+
+Segundo paragrafo, se precisar.
+----------------------------------------------------------------------
+
+
+MODELO PARA PROVA NOVA NO CALENDARIO (item.txt dentro de site\novidades\eventos\...)
+----------------------------------------------------------------------
+# Apague esta linha e as de # abaixo, ou deixe - elas nao aparecem no site.
+# Preencha nome, data, cidade e distancias. Os outros sao opcionais.
+# A data tem que ser dd/mm/aaaa e ainda nao pode ter passado.
+
+nome: Nome da prova (ex: 5a Corrida do Fritz)
+data: 20/01/2027
+cidade: Cidade, SC
+distancias: 5 km, 10 km, Caminhada 3 km
+largada: Endereco completo da largada, com horario (ex: Praca Central, as 7h)
+organizador: Nome de quem organiza a prova
+edicao: Edicao 2027 (ou: 5a edicao)
+oficial-url: https://link-oficial-de-inscricao-da-prova.com.br
+prazo-inscricao: 15/01/2027
+descricao: Um ou dois paragrafos sobre a prova. Se deixar em branco,
+o site monta uma frase simples sozinho com nome, cidade e data.
+fonte: De onde veio a informacao (regulamento, site do organizador etc)
+
+----------------------------------------------------------------------
+IMPORTANTE sobre oficial-url: tem que ser a pagina onde a pessoa
+consegue se inscrever de verdade (site do organizador, plataforma
+de inscricao oficial da prova). NUNCA um site que so lista varias
+provas sem ser quem organiza (agregador de calendario).
+
+A "distancias" vai separada por virgula, na ordem que quiser que
+apareca no site.
+----------------------------------------------------------------------

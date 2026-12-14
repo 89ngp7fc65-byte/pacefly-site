@@ -1,0 +1,21 @@
+# Edite os campos abaixo. Deixe em branco para manter o texto padrao do site.
+# Linhas iniciadas por # nao aparecem no site.
+
+titulo: Night Run Natal Jaraguá reúne 825 concluintes em 12/12 e tem maioria feminina
+resumo: A 2ª Night Run Natal Jaraguá, disputada em Jaraguá do Sul no sábado, 12/12/2026, fechou com 825 concluintes e maioria de mulheres no pelotão. Nos 5 km, os títulos ficaram com Hellison Elton do Nascimento e Ana Claudia de Moura.
+categoria: Resultado regional
+local: Jaraguá do Sul
+fonte-nome: KM Eventos
+fonte-url:
+
+corpo: A 2ª Night Run Natal Jaraguá foi disputada no sábado, 12/12/2026, em Jaraguá do Sul, e fechou a noite com 825 concluintes, segundo o resultado oficial publicado na KM Eventos. 
+A prova teve duas distâncias, 5 km e 2,5 km, em clima de Natal e com largada noturna, formato que virou marca registrada das corridas de dezembro no norte de Santa Catarina.
+
+A maior parte do pelotão correu os 5 km, com 669 concluintes, enquanto os 2,5 km somaram 156 chegadas. O dado que mais chama atenção é a composição do pelotão: 493 mulheres cruzaram a linha de chegada, cerca de 60% do total de concluintes. 
+Para comparar, na apuração da PaceFly sobre as provas de Joinville em 2026, o pelotão da cidade é 52% feminino. Em Jaraguá do Sul, a presença das mulheres foi ainda maior.
+
+Nos 5 km, a vitória masculina ficou com Hellison Elton do Nascimento, que completou o percurso em 16:26. Entre as mulheres, a campeã foi Ana Claudia de Moura, com 19:58. São tempos fortes para uma prova noturna de fim de temporada, disputada em dezembro, quando boa parte dos corredores já está em ritmo de fechamento de ano.
+
+Para quem acompanha o PaceFly Ranking, a prova conta. Jaraguá do Sul é um dos municípios elegíveis da temporada 2026, e os 5 km estão entre as distâncias que pontuam, ao lado de 10, 15, 21 e 42 km. Já os 2,5 km não pontuam, porque a distância fica fora dessa lista. Quem correu os 5 km em Jaraguá do Sul e já tinha outra prova elegível no ano entra ou sobe na classificação. Quem ainda está com uma prova só tem até 31/12/2026 para completar a segunda e garantir o nome no Ranking.
+
+As corridas noturnas de Natal fecham o calendário regional de dezembro, e a Night Run Natal Jaraguá mostrou que o formato segue forte fora de Joinville também. Para quem já está pensando na temporada seguinte, o calendário de 2027 da PaceFly já reúne as primeiras provas do ano na região, com datas e distâncias para montar o planejamento desde janeiro.

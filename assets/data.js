@@ -378,57 +378,90 @@ const PACEFLY_EVENTOS = [
 
 const PACEFLY_NOTICIAS = [
 {
-    id: "ho-ho-run-joinville-resultados-2026",
-    categoria: "5ª Ho Ho Run Joinville",
-    titulo: "Luciano Manfio vence a Ho Ho Run e emenda a terceira vitória em três semanas no Norte de SC",
-    resumo: "A 5ª Ho Ho Run reuniu corredores no Centro de Joinville na noite deste domingo, 6 de dezembro, com largada às 20h. No masculino, Luciano Manfio venceu os 5 km com 15min44s, sua terceira vitória em três semanas depois de já ter vencido a Corrida dos Bombeiros Voluntários e a Speed Life Run. No feminino, Keidyane Mary foi a campeã, com 19min13s.",
-    dataTxt: "6 de dezembro de 2026",
+    id: "joinville-recorde-corridas-2026",
+    categoria: "Joinville em Números",
+    titulo: "Joinville tem 16 corridas de rua e 12.252 resultados entre junho e dezembro de 2026",
+    resumo: "Joinville reuniu 16 corridas de rua e 12.252 resultados analisados entre junho e dezembro de 2026, com 8.279 corredores diferentes na linha de chegada, segundo o levantamento Joinville em Números da PaceFly. A 6ª Corrida Bombeiros Voluntários foi a mais concorrida, com 1.563 finalistas, e novembro marcou a estreia da 1ª Maratona de Joinville.",
+    dataTxt: "Levantamento junho a dezembro de 2026 (dados até 6 de dezembro)",
     local: "Joinville, SC",
-    imagem: "https://images.pexels.com/photos/17789396/pexels-photo-17789396.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "Number Esportes (organização da prova)",
-    fonteUrl: "https://www.nataldejoinville.com.br/atracoes/corrida-ho-ho-run/",
+    imagem: "https://images.pexels.com/photos/2402777/pexels-photo-2402777.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    fonteNome: "PaceFly (apuração própria)",
+    fonteUrl: "https://pacefly.com.br/joinville-em-numeros.html",
     corpo: [
-      "A 5ª Ho Ho Run teve largada às 20h deste domingo, 6 de dezembro, na Arena de Prova, na Rua Rio Branco, no Centro de Joinville, dentro da programação oficial do Natal da cidade. A prova principal teve 5 km de percurso, além da Corrida Kids, que saiu antes, às 18h30, e da categoria Kangoo.",
-      "No masculino, Luciano Manfio venceu com 15min44s, à frente de Arnaldo Franklin da Silva Rosedo (16min32s) e Vitor Estivalet de Souza (16min57s), líder geral do ranking PaceFly, que folgou no pelotão sem comprometer sua ponta na classificação da temporada. Paulo Belarmino da Silveira Neto e Weverton Luiz Lopes completaram as primeiras posições, respectivamente em quarto e quinto.",
-      "É a terceira vitória de Luciano Manfio em três semanas: ele também tinha vencido os 9 km da 6ª Corrida Bombeiros Voluntários, em Joinville, em 15 de novembro (30min19s), e os 10 km da 2ª Corrida Speed Life Run, em Barra Velha, em 29 de novembro (35min39s). Três distâncias diferentes, três provas da região, três vitórias seguidas.",
-      "No feminino, Keidyane Mary foi a campeã com 19min13s, seguida por Rafah Galdino (19min24s) e Bruna Macedo (20min01s), com Mariana Coelho Strutzel e Gisleine Regina Stuckel completando as cinco primeiras posições.",
-      "Criada em 2022 e organizada pela Number Esportes, a Ho Ho Run é tradicionalmente a última corrida de rua do calendário de Joinville a cada ano, com a próxima prova na cidade marcada só para janeiro, na 1ª Corrida do Fritz, dia 17. Mais informações sobre a 5ª edição estão disponíveis na página oficial do Natal de Joinville."
+      "Joinville teve 16 corridas de rua entre junho e dezembro de 2026, somando 12.252 resultados analisados, segundo o levantamento Joinville em Números, da PaceFly, divulgado em 7 de dezembro de 2026. No período, 8.279 corredores diferentes cruzaram a linha de chegada na cidade, uma média de 766 finalistas por prova.",
+      "A 6ª Corrida Bombeiros Voluntários, em 15 de novembro, foi a prova que reuniu mais gente na linha de chegada, com 1.563 finalistas, à frente da Ho Ho Run, com 1.407 em 6 de dezembro, e do 4º Desafio Drogaria Catarinense, com 1.185 em 19 de setembro.",
+      "Novembro também marcou a estreia da 1ª Maratona de Joinville, primeira prova de 42 km já realizada na cidade: 163 finalistas na distância cheia, além de 690 corredores em revezamento.",
+      "Entre as provas analisadas, a RunFest Cidade das Águas teve o pelotão mais rápido tanto no 5 km quanto no 10 km. O levantamento completo, com o perfil por idade e gênero, o pace mediano de cada distância e a tabela com todas as provas, está disponível na página Joinville em Números, no site da PaceFly, atualizada em 7 de dezembro de 2026."
+    ]
+  },
+{
+    id: "night-run-natal-jaragua-2026-resultados",
+    categoria: "2ª Night Run Natal Jaraguá",
+    titulo: "Night Run Natal Jaraguá reúne 825 concluintes em Jaraguá do Sul, com maioria feminina",
+    resumo: "A 2ª Night Run Natal Jaraguá, disputada em Jaraguá do Sul no sábado, 12 de dezembro, fechou com 825 concluintes e maioria de mulheres no pelotão. Nos 5 km, os títulos ficaram com Hellison Elton do Nascimento e Ana Claudia de Moura.",
+    dataTxt: "12 de dezembro de 2026",
+    local: "Jaraguá do Sul, SC",
+    imagem: "https://images.pexels.com/photos/17789396/pexels-photo-17789396.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    fonteNome: "Km Eventos e ACORJS (organização da prova)",
+    fonteUrl: "https://eventos.km.esp.br/kmsports/evento/2-night-run-natal-jaragua",
+    corpo: [
+      "A 2ª Night Run Natal Jaraguá foi disputada no sábado, 12 de dezembro, em Jaraguá do Sul, e fechou a noite com 825 concluintes, segundo o resultado oficial publicado pela organização. A prova teve duas distâncias, 5 km e 2,5 km, em clima de Natal e com largada noturna, formato que virou marca registrada das corridas de dezembro no norte de Santa Catarina.",
+      "A maior parte do pelotão correu os 5 km, com 669 concluintes, enquanto os 2,5 km somaram 156 chegadas. O dado que mais chama atenção é a composição do pelotão: 493 mulheres cruzaram a linha de chegada, cerca de 60% do total de concluintes.",
+      "Nos 5 km, a vitória masculina ficou com Hellison Elton do Nascimento, que completou o percurso em 16min26s. Entre as mulheres, a campeã foi Ana Claudia de Moura, com 19min58s. São tempos fortes para uma prova noturna de fim de temporada, disputada em dezembro, quando boa parte dos corredores já está em ritmo de fechamento de ano.",
+      "Para quem acompanha o PaceFly Ranking, a prova conta: Jaraguá do Sul é um dos municípios elegíveis da temporada 2026, e os 5 km estão entre as distâncias que pontuam, ao lado de 10, 15, 21 e 42 km. Já os 2,5 km não pontuam, porque a distância fica fora dessa lista. Quem correu os 5 km em Jaraguá do Sul e já tinha outra prova elegível no ano entra ou sobe na classificação.",
+      "As corridas noturnas de Natal fecham o calendário regional de dezembro, e a Night Run Natal Jaraguá mostrou que o formato segue forte fora de Joinville também."
+    ]
+  },
+{
+    id: "alles-park-night-run-pomerode-2026-resultados",
+    categoria: "3ª Alles Park Night Run",
+    titulo: "Alles Park Night Run tem 1.528 concluintes em classificação extraoficial, em Pomerode",
+    resumo: "A 3ª Alles Park Night Run foi disputada no sábado, 12 de dezembro, em Pomerode, com provas de 5 km e 10 km. Na classificação extraoficial lida em 13 de dezembro, a prova soma 1.528 concluintes, 1.022 nos 5 km e 506 nos 10 km. O regulamento previa a divulgação dos resultados oficiais em até 72 horas após o evento, e a lista final pode ajustar os números.",
+    dataTxt: "12 de dezembro de 2026",
+    local: "Pomerode, SC",
+    imagem: "https://images.pexels.com/photos/28766046/pexels-photo-28766046.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    fonteNome: "FTA Sports (organização da prova)",
+    fonteUrl: "https://www.pomerode.sc.gov.br/cidadao/pagina/calendario-de-eventos",
+    corpo: [
+      "A 3ª Alles Park Night Run foi disputada no sábado, 12 de dezembro, em Pomerode, com largada principal às 19h30 em frente ao Alles Park e Corrida Kids a partir das 18h30, nos percursos de 5 km e 10 km, organizada pela FTA Sports.",
+      "Na classificação extraoficial divulgada pela cronometragem eletrônica oficial da prova e lida em 13 de dezembro de 2026, a Alles Park Night Run somou 1.528 concluintes, 1.022 nos 5 km e 506 nos 10 km. Das 1.528 pessoas que cruzaram a linha de chegada, 846 eram mulheres e 682 homens.",
+      "Nos 5 km, a classificação geral extraoficial aponta Jair Haskel e Hannek Dias como primeiros colocados. Nos 10 km, os líderes extraoficiais são Marinilso Mendes e Simoni Gabriel.",
+      "O regulamento da prova previa a divulgação dos resultados oficiais em até 72 horas após o evento, e a lista final ainda pode ajustar esses números; por isso os dados desta notícia são tratados como extraoficiais até a confirmação da organização.",
+      "Pomerode é um dos municípios elegíveis do PaceFly Ranking, e tanto os 5 km quanto os 10 km estão entre as distâncias que pontuam na temporada 2026, ao lado de 15, 21 e 42 km; a confirmação da lista final deve refletir na classificação assim que sair."
+    ]
+  },
+{
+    id: "corrida-sao-silveira-barueri-2026-resultados",
+    categoria: "50ª Corrida São Silveira",
+    titulo: "Quenianos vencem a 50ª Corrida São Silveira em Barueri, com brasileiro no pódio",
+    resumo: "A Corrida São Silveira completou 50 edições no domingo, 13 de dezembro, em Barueri, na Grande São Paulo, com vitórias quenianas nos 7,5 km. Vestus Cheboi Chemjor venceu entre os homens com 21min59s, seguido pelo ugandense Jonathan Akankwasa e pelo brasileiro Fabio de Jesus Correia, terceiro colocado. Entre as mulheres, Vivian Jeptanui Kiplagati venceu com 26min25s.",
+    dataTxt: "13 de dezembro de 2026",
+    local: "Barueri, SP",
+    imagem: "https://images.pexels.com/photos/17789396/pexels-photo-17789396.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    fonteNome: "Hora de S. Paulo",
+    fonteUrl: "https://horasp.com.br/quenianos-vencem-a-50a-corrida-sao-silveira-em-barueri/",
+    corpo: [
+      "A Corrida São Silveira completou 50 edições no domingo, 13 de dezembro de 2026, em Barueri, na Grande São Paulo, com prova de 7,5 km e caminhada de 3,8 km.",
+      "No masculino, o queniano Vestus Cheboi Chemjor venceu com 21min59s, à frente do ugandense Jonathan Akankwasa, com 22min09s, e do brasileiro Fabio de Jesus Correia, que completou o pódio em 22min24s.",
+      "No feminino, a também queniana Vivian Jeptanui Kiplagati venceu com 26min25s, seguida por Caroline Alves Dias, com 27min13s, e Jaciane Barroso de Jesus, com 27min36s.",
+      "A prova é uma das mais tradicionais do calendário paulista em distância curta, com 50 edições completadas neste domingo e disputa de nível internacional, com atletas do Quênia e de Uganda no pódio ao lado de brasileiros."
     ]
   },
 {
     id: "maratona-de-valencia-2026-resultados",
     categoria: "Maratona de Valência 2026",
-    titulo: "Agnes Ngetich vence a Maratona de Valência na estreia na distância, mas chuva tira o recorde mundial e o prêmio de 1 milhão de euros",
-    resumo: "A queniana Agnes Ngetich venceu a Maratona de Valência neste domingo, 6 de dezembro, em sua estreia na distância, com 2h15min31s. A prova, que tinha o recorde mundial feminino (2h09min56s) na mira e um prêmio de 1 milhão de euros para quem o batesse, foi disputada sob chuva, vento e frio, e nenhum recorde caiu. No masculino, o etíope Tesfaye Deriba venceu com 2h03min11s, seu melhor tempo na carreira.",
+    titulo: "Marina Richwin faz 2h30min54 em Valência e entra no top 4 histórico do Brasil",
+    resumo: "No domingo, 6 de dezembro, a brasileira Marina Richwin completou a Maratona de Valência, na Espanha, em 2h30min54, recorde pessoal e quarta melhor marca de uma brasileira na história da maratona em percursos válidos para recorde. O resultado colocou Marina na liderança do Ranking Brasileiro de 2026, à frente de Jéssica Ladeira, que fez 2h35min28 na mesma prova.",
     dataTxt: "6 de dezembro de 2026",
     local: "Valência, Espanha",
     imagem: "https://images.pexels.com/photos/2402777/pexels-photo-2402777.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "Maratón Valencia (cobertura da prova)",
-    fonteUrl: "https://runningvalencia.com/actualidad/maraton-valencia-2026-resultados/",
+    fonteNome: "Contra Relógio",
+    fonteUrl: "https://contrarelogio.com.br/marina-richwin-faz-2h30min54-em-valencia-e-assume-a-lideranca-do-ranking-brasileiro/",
     corpo: [
-      "A 46ª Maratona de Valência, uma das provas de rótulo Platinum da World Athletics, teve largada neste domingo, 6 de dezembro, às 8h15 (horário local), na Cidade das Artes e das Ciências. Era a primeira vez que a organização mirava abertamente o recorde mundial feminino, de 2h09min56s, com a Fundação Trinidad Alfonso oferecendo 1 milhão de euros a quem o batesse. Chuva, vento e frio ao longo do percurso afastaram esse objetivo.",
-      "No feminino, a queniana Agnes Ngetich venceu com 2h15min31s, na estreia na distância depois de já ser campeã mundial de cross-country e de meia maratona. Ela passou a metade do percurso junto com a etíope Fotyen Tesfay, apontada como a favorita ao recorde, em 1h04min55s, e abriu vantagem a partir do quilômetro 25, quando a chuva piorou. Tesfay esmoreceu no fim e terminou em 5º. Nenhum recorde mundial, de percurso ou da Espanha caiu na prova.",
-      "No masculino, o etíope Tesfaye Deriba, ex-especialista em 3.000 m com obstáculos e sem favoritismo antes da prova, venceu com 2h03min11s, melhor marca pessoal, 5 segundos à frente de Nibret Melak. Os favoritos Yomif Kejelcha e John Korir, atual campeão da prova, haviam desistido por lesão antes do domingo, e o queniano Alexander Mutiso abandonou por volta do quilômetro 25 após escorregar na pista molhada.",
-      "Os vencedores de cada naipe receberam 80 mil euros em prêmios, o teto da tabela da organização. A prova teve 36.500 inscritos, em nove ondas de largada entre 8h15 e 9h35, e reuniu cerca de 17.800 corredores em sua primeira vez em Valência e quase 7.000 estreantes na distância da maratona, segundo a organização.",
-      "Mais informações e a classificação completa estão disponíveis na cobertura da prova feita pela imprensa esportiva espanhola."
-    ]
-  },
-{
-    id: "strava-year-in-sport-2026-forca-no-brasil",
-    categoria: "Strava · Year in Sport 2026",
-    titulo: "Treino de força já é a 2ª atividade mais registrada por quem corre no Brasil, segundo o Strava",
-    resumo: "O relatório anual Year in Sport do Strava, divulgado em 1º de dezembro, mostra o Brasil como o segundo maior mercado do aplicativo no mundo, atrás só dos Estados Unidos, com mais de 19 milhões de usuários brasileiros. Entre eles, o treino de força já é a segunda atividade mais registrada, atrás apenas da corrida, e os clubes de corrida cresceram 52% no país ao longo de 2026.",
-    dataTxt: "1 de dezembro de 2026",
-    local: "",
-    imagem: "https://images.pexels.com/photos/2402777/pexels-photo-2402777.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "Bloomberg Línea",
-    fonteUrl: "https://www.bloomberglinea.com.br/2026/12/01/com-4-bi-de-atividades-no-ano-strava-usa-avanco-do-esporte-em-negocio-para-marcas/",
-    corpo: [
-      "O Strava divulgou em 1º de dezembro seu relatório anual Year in Sport 2026, com números de atividades registradas no aplicativo ao longo do ano. Segundo a reportagem da Bloomberg Línea, o Brasil é o segundo maior mercado do Strava no mundo, atrás só dos Estados Unidos, com mais de 19 milhões de usuários no país.",
-      "Entre os brasileiros no aplicativo, o treino de força ficou em segundo lugar entre as atividades mais registradas, atrás apenas da corrida. As caminhadas também cresceram: alta de 51% no Brasil ao longo do ano, acima da média mundial de 42%.",
-      "Um dado que interessa direto a quem corre em grupo: os clubes de corrida cadastrados no Strava cresceram 52% no Brasil em 2026, depois de já terem multiplicado por 8,6 em 2025, segundo o mesmo levantamento. O relatório também mostra que 44% dos usuários brasileiros experimentaram um esporte novo ao longo do ano.",
-      "Vitor Rocha, que lidera o Strava for Business na América Latina, disse à Bloomberg Línea que essa divisão do aplicativo cresce cerca de 60% ao ano na região.",
-      "Fonte: reportagem da Bloomberg Línea de 1º de dezembro de 2026, com dados do relatório Year in Sport 2026 do Strava."
+      "No domingo, 6 de dezembro de 2026, a brasileira Marina Richwin completou a Maratona de Valência, na Espanha, em 2h30min54, melhor marca pessoal e um recorde pessoal 5min13s mais rápido que os 2h36min07 que ela tinha feito na mesma prova em 2025.",
+      "O tempo coloca Marina Richwin na quarta melhor marca da história de uma brasileira na maratona, em percursos elegíveis para recorde, atrás apenas de Adriana Aparecida da Silva (2h29min17, Tóquio, 2012), Carmem de Oliveira (2h29min34, Nagoia, 1996) e Márcia Narloch (2h29min59, Hamburgo, 2003).",
+      "O resultado também colocou Marina na liderança do Ranking Brasileiro de Maratona de 2026, à frente de Jéssica Ladeira, que fez 2h35min28 na mesma prova e também bateu seu recorde pessoal. As duas despontam na disputa pelas vagas femininas do Brasil para a maratona dos Jogos Pan-Americanos de Lima, marcada para 25 de julho de 2027.",
+      "A prova foi vencida pelo etíope Tesfaye Deriba, com 2h03min11s, e pela queniana Agnes Ngetich, com 2h15min31s na estreia dela na distância, disputada sob chuva, vento e frio."
     ]
   },
 ];

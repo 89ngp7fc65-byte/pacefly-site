@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  <!-- GERADO AUTOMATICAMENTE por scripts/gerar_sitemap.py em 2026-12-13.
+  <!-- GERADO AUTOMATICAMENTE por scripts/gerar_sitemap.py em 2026-12-14.
        Nao edite a mao: rode o gerar_sitemap.bat depois de mexer
        nos arrays de assets/data.js. -->
 
@@ -54,9 +54,11 @@
   <url><loc>https://pacefly.com.br/dica.html?id=evitar-lesoes-em-semanas-com-varias-provas</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
   <!-- NOTICIAS (gerado de PACEFLY_NOTICIAS) -->
-  <url><loc>https://pacefly.com.br/noticia.html?id=ho-ho-run-joinville-resultados-2026</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pacefly.com.br/noticia.html?id=joinville-recorde-corridas-2026</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pacefly.com.br/noticia.html?id=night-run-natal-jaragua-2026-resultados</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pacefly.com.br/noticia.html?id=alles-park-night-run-pomerode-2026-resultados</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pacefly.com.br/noticia.html?id=corrida-sao-silveira-barueri-2026-resultados</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://pacefly.com.br/noticia.html?id=maratona-de-valencia-2026-resultados</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://pacefly.com.br/noticia.html?id=strava-year-in-sport-2026-forca-no-brasil</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- EVENTOS / CALENDARIO (gerado de PACEFLY_EVENTOS, URL /prova/<id>) -->
   <url><loc>https://pacefly.com.br/prova/4a-corrida-de-natal-de-apiuna</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>

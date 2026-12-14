@@ -1,0 +1,17 @@
+# Edite os campos abaixo. Deixe em branco para manter o texto padrao do site.
+# Linhas iniciadas por # nao aparecem no site.
+
+titulo:Corrida São Silveira, Barueri, 13/12/2026
+resumo:A Corrida São Silveira completou 50 edições no domingo, 13/12/2026, em Barueri, com vitórias quenianas nos 7,5 km e o brasileiro Fabio de Jesus Correia em terceiro no masculino. A prova tradicional da Grande São Paulo mostrou, mais uma vez, o nível da elite internacional em distância curta.
+categoria:Resultado-Nacional
+local:Barueri, SP
+fonte-nome:Hora de S. Paulo
+fonte-url:
+
+corpo:A Corrida São Silveira completou 50 edições no domingo, 13/12/2026, em Barueri, na Grande São Paulo. A prova principal teve 7,5 km, além de uma caminhada de 3,8 km, e reuniu elite internacional no pelotão da frente, com vitórias quenianas nas duas disputas.
+No masculino, Vestus Cheboi Chemjor, do Quênia, venceu com 21min59s. O ugandense Jonathan Akankwasa foi o segundo, com 22min09s, e o brasileiro Fabio de Jesus Correia completou o pódio em terceiro, com 22min24s, a 25 segundos do campeão. Em uma prova de 7,5 km, é uma diferença curta, que mostra o brasileiro correndo no ritmo do pelotão internacional até o fim.
+No feminino, a vitória também foi queniana. Vivian Jeptanui Kiplagati venceu com 26min25s, à frente da brasileira Caroline Alves Dias, segunda colocada com 27min13s. Jaciane Barroso de Jesus completou o pódio em terceiro, com 27min36s. Duas brasileiras entre as três primeiras, atrás apenas da campeã.
+
+Chegar a 50 edições não é pouca coisa no calendário brasileiro. A São Silveira é daquelas provas tradicionais que atravessam gerações de corredores e seguem atraindo elite de fora do país mesmo em distância curta, fora do eixo das grandes maratonas. Para o corredor amador, é uma referência de como uma prova de rua pode se manter relevante por décadas: percurso conhecido, data fixa no calendário de dezembro e pelotão forte na frente puxando o nível da disputa.
+
+Para quem corre no norte de Santa Catarina, a leitura é de inspiração e de régua. Os tempos dos vencedores mostram o tamanho do salto entre o pelotão amador e a elite internacional nos 7,5 km, e o pódio brasileiro mostra que dá para encostar. Enquanto isso, o calendário regional de 2027 já está no ar na PaceFly, com as primeiras provas do ano para quem quer transformar inspiração em meta com data marcada.
