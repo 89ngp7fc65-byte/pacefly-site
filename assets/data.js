@@ -375,7 +375,7 @@ const PACEFLY_EVENTOS = [
     // Fonte: página oficial de inscrição da Number Esportes (gruposnumber.ultranocode.com.br), conferida em 16/12/2026, conferido em 16/12/2026.
   {
     "id": "3a-corrida-da-guarda-municipal-2027",
-    "nome": "3ª Corrida da Guarda Municipal de Joinville",
+    "nome": "3ª Corrida da Guarda Municipal",
     "dia": "08",
     "mes": "03",
     "mesTxt": "MAR",
