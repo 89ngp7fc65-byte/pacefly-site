@@ -1,0 +1,11 @@
+nome: 3ª Corrida da Guarda Municipal de Joinville
+data: 08/03/2027
+cidade: Joinville, SC
+distancias: 5,5 km, Caminhada 5,5 km, Kids
+largada: Mercado Municipal de Joinville, Av. Dr. Paulo Medeiros, S/N, Centro, às 20h30 (corrida e caminhada de 5,5 km); Corrida Kids às 20h
+organizador: Number Esportes e Km Eventos, pela Associação dos Guardas Municipais de Joinville (AGMJ)
+edicao: 3ª edição
+oficial-url: https://gruposnumber.ultranocode.com.br/corrida-publica/3-corrida-da-guarda-municipal-2027
+prazo-inscricao: 12/02/2027
+descricao: A 3ª Corrida da Guarda Municipal de Joinville acontece na segunda-feira, 8 de março de 2027, com largada no Mercado Municipal de Joinville. Corrida e caminhada têm 5,5 km, às 20h30, além da Corrida Kids às 20h. Realização da Associação dos Guardas Municipais de Joinville (AGMJ), com organização da Number Esportes e Km Eventos. Percurso plano e asfaltado pela região central; tempo máximo de prova de 1 hora.
+fonte: página oficial de inscrição da Number Esportes (gruposnumber.ultranocode.com.br), conferida em 16/12/2026

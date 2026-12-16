@@ -371,7 +371,27 @@ const PACEFLY_EVENTOS = [
     "distancias": ["42 km", "21 km", "6 km"],
     "descricao": "Maratona Internacional de Pomerode 2027, disputada em dois dias na cidade de tradição alemã do Vale do Itajaí: sábado com os 6 km, domingo com as provas de 21 km e 42 km, além de corrida kids. Retirada de kit na sexta-feira (22/10), no Pavilhão de Eventos Municipal.",
     "oficialUrl": "https://www.vemcorrer.com/evento/397-maratona-internacional-de-pomerode-2027"
-  }
+  },
+    // Fonte: página oficial de inscrição da Number Esportes (gruposnumber.ultranocode.com.br), conferida em 16/12/2026, conferido em 16/12/2026.
+  {
+    "id": "3a-corrida-da-guarda-municipal-2027",
+    "nome": "3ª Corrida da Guarda Municipal de Joinville",
+    "dia": "08",
+    "mes": "03",
+    "mesTxt": "MAR",
+    "ano": 2027,
+    "dataExtenso": "8 de março de 2027",
+    "cidade": "Joinville, SC",
+    "largada": "Mercado Municipal de Joinville, Av. Dr. Paulo Medeiros, S/N, Centro, às 20h30 (corrida e caminhada de 5,5 km); Corrida Kids às 20h",
+    "organizador": "Number Esportes e Km Eventos, pela Associação dos Guardas Municipais de Joinville (AGMJ)",
+    "edicao": "3ª edição",
+    "distancias": ["5,5 km", "Caminhada 5,5 km", "Kids"],
+    "descricao": "A 3ª Corrida da Guarda Municipal de Joinville acontece na segunda-feira, 8 de março de 2027, com largada no Mercado Municipal de Joinville. Corrida e caminhada têm 5,5 km, às 20h30, além da Corrida Kids às 20h. Realização da Associação dos Guardas Municipais de Joinville (AGMJ), com organização da Number Esportes e Km Eventos. Percurso plano e asfaltado pela região central; tempo máximo de prova de 1 hora.",
+    "oficialUrl": "https://gruposnumber.ultranocode.com.br/corrida-publica/3-corrida-da-guarda-municipal-2027",
+    "prazoInscricaoDia": "12",
+    "prazoInscricaoMes": "02",
+    "prazoInscricaoAno": 2027
+  },
 ];
 
 
