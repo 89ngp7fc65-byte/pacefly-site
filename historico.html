@@ -9,7 +9,7 @@
 <script>/* PaceFly Consent Mode v2 */window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});(function(){try{if(localStorage.getItem('pf_cookie_consent')==='accepted'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}})();gtag('set',{'send_page_view':false});</script>
 <script src="assets/consent.js" defer></script>
 <title>Histórico de provas | PaceFly</title>
-<meta name="description" content="Resultados e edições anteriores das provas de corrida de rua de Joinville e do norte de Santa Catarina: concluintes e campeões por distância.">
+<meta name="description" content="Índice de provas de corrida de rua de Joinville e do norte de Santa Catarina com histórico registrado: busque por prova ou cidade e veja concluintes e campeões de cada edição.">
 <link rel="canonical" href="https://pacefly.com.br/historico.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PaceFly">
@@ -52,16 +52,21 @@
     <div class="wrap">
       <div class="breadcrumb"><a href="index.html#top">Início</a> › <span>Histórico de provas</span></div>
       <div class="sec-head">
-        <span class="eyebrow">Resultados por prova</span>
+        <span class="eyebrow">Índice regional</span>
         <h2>Histórico de provas</h2>
-        <p>Concluintes e campeões das edições já realizadas das provas que passam pelo calendário da PaceFly, reunidos a partir da divulgação oficial de cada organização.</p>
+        <p>Todas as provas de corrida de rua de Joinville e do norte de Santa Catarina com resultado já registrado no site. Busque por nome ou cidade e acesse concluintes e campeões de cada edição.</p>
       </div>
+      <div class="hist-busca-wrap">
+        <input type="search" id="histBusca" class="hist-busca" placeholder="Buscar por prova ou cidade… (ex: Joinville, meia maratona)" autocomplete="off">
+      </div>
+      <p id="histStats" class="hist-stats"></p>
     </div>
   </section>
 
   <section style="padding:0 0 90px">
     <div class="wrap">
-      <div class="dicas-grid" id="histGrid"></div>
+      <div id="histLista"></div>
+      <p id="histSemResultado" class="hist-sem-resultado">Nenhuma prova encontrada para essa busca. Tente outro nome de prova ou cidade.</p>
       <p id="histVazio" style="display:none;color:var(--cinza-cl);text-align:center;padding:40px 0">Ainda não temos histórico cadastrado para nenhuma prova. À medida que as provas acontecem e os resultados são divulgados, elas aparecem aqui.</p>
     </div>
   </section>
@@ -117,42 +122,93 @@
   const burger=document.getElementById('burger'), menu=document.getElementById('menu');
   burger.addEventListener('click',()=>menu.classList.toggle('open'));
 
-  const heroDefault="https://pacefly.com.br/imagens/eventos/_padrao/imagem.jpg";
+  let jaMediu=false;
+  function medir(rotulo,url){ if(jaMediu) return; jaMediu=true; pfPageView(rotulo,url); }
+
+  function distOrdenadas(lista){
+    return lista.slice().sort(function(a,b){
+      const na=parseFloat(String(a).replace(',','.'))||0, nb=parseFloat(String(b).replace(',','.'))||0;
+      return na-nb;
+    });
+  }
+
+  let ITENS=[], POR_CIDADE={}, CIDADES=[];
+
+  function normaliza(s){
+    return (s||'').toString().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  }
+
+  function desenhar(termoBruto){
+    const termo=normaliza(termoBruto);
+    const lista=document.getElementById('histLista');
+    const semResultado=document.getElementById('histSemResultado');
+    const stats=document.getElementById('histStats');
+    let totalProvas=0;
+    const cidadesVisiveis=[];
+
+    const blocos=CIDADES.map(function(cidade){
+      const provas=POR_CIDADE[cidade].filter(function(it){
+        if(!termo) return true;
+        return normaliza(it.nome).indexOf(termo)>-1 || normaliza(cidade).indexOf(termo)>-1;
+      });
+      if(!provas.length) return '';
+      totalProvas+=provas.length;
+      cidadesVisiveis.push(cidade);
+      const linhas=provas.map(function(it){
+        return `
+        <a class="hist-linha" href="historico-prova.html?id=${encodeURIComponent(it.id)}">
+          <span class="hist-linha-nome">${it.nome}</span>
+          <span class="hist-linha-dist">${distOrdenadas(it.distancias).join(' · ')}</span>
+          <span class="hist-linha-seta">&rarr;</span>
+        </a>`;
+      }).join('');
+      return `
+      <div class="hist-grupo">
+        <h3 class="hist-grupo-titulo">${cidade}<span class="hist-grupo-conta">${provas.length}</span></h3>
+        <div class="hist-grupo-lista">${linhas}</div>
+      </div>`;
+    }).join('');
+
+    lista.innerHTML=blocos;
+    semResultado.style.display=totalProvas?'none':'block';
+    stats.textContent=totalProvas
+      ? totalProvas+' prova'+(totalProvas>1?'s':'')+' · '+cidadesVisiveis.length+' cidade'+(cidadesVisiveis.length>1?'s':'')+' com histórico registrado'
+      : '';
+  }
 
   async function render(){
     const historicoMapa=await fetch('assets/historico.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():{};}).catch(function(){return {};});
     const chaves=Object.keys(historicoMapa);
-    const grid=document.getElementById('histGrid');
     const vazio=document.getElementById('histVazio');
+    const buscaWrap=document.querySelector('.hist-busca-wrap');
     if(!chaves.length){
-      grid.style.display='none';
+      buscaWrap.style.display='none';
       vazio.style.display='block';
+      medir('Histórico de provas | PaceFly', location.href);
       return;
     }
-    const itens=chaves.map(function(id){
-      const h=historicoMapa[id];
-      const edicoes=(h.edicoes||[]).slice().sort(function(a,b){return (b.ano||0)-(a.ano||0);});
-      const ultima=edicoes[0]||{};
-      const cidadeCurta=(h.cidade||'').replace(/,\s*SC$/i,'');
-      return {id:id, h:h, edicoes:edicoes, ultima:ultima, cidadeCurta:cidadeCurta};
-    }).sort(function(a,b){return (b.ultima.ano||0)-(a.ultima.ano||0);});
 
-    grid.innerHTML=itens.map(function(it){
-      return `
-      <a class="dica" href="historico-prova.html?id=${encodeURIComponent(it.id)}">
-        <div class="dica-img">
-          <img ${pfImg('eventos',it.id,it.h.imagem||heroDefault)} alt="${it.h.nome}">
-          <span class="dica-cat">${it.edicoes.length} edição${it.edicoes.length>1?'ões':''}</span>
-        </div>
-        <div class="dica-body">
-          <h3>${it.h.nome}</h3>
-          <p>${it.cidadeCurta} · última edição em ${it.ultima.dataExtenso||it.ultima.ano}${it.ultima.concluintes?' · '+it.ultima.concluintes+' concluintes':''}</p>
-          <span class="link-seta">Ver resultados</span>
-        </div>
-      </a>`;
-    }).join('');
+    ITENS=chaves.map(function(id){
+      const h=historicoMapa[id];
+      const edicoes=h.edicoes||[];
+      const distancias=Array.from(new Set(edicoes.reduce(function(acc,ed){
+        return acc.concat((ed.distancias||[]).map(function(d){return d.distancia;}));
+      },[])));
+      const cidade=(h.cidade||'').replace(/,\s*SC$/i,'').trim()||'Outras cidades';
+      return {id:id, nome:h.nome, cidade:cidade, distancias:distancias};
+    }).sort(function(a,b){return a.nome.localeCompare(b.nome,'pt-BR');});
+
+    POR_CIDADE={};
+    ITENS.forEach(function(it){
+      (POR_CIDADE[it.cidade]=POR_CIDADE[it.cidade]||[]).push(it);
+    });
+    CIDADES=Object.keys(POR_CIDADE).sort(function(a,b){return a.localeCompare(b,'pt-BR');});
+
+    desenhar('');
+    document.getElementById('histBusca').addEventListener('input',function(e){desenhar(e.target.value);});
+    medir('Histórico de provas | PaceFly', location.href);
   }
-  render();
+  render().catch(function(){ medir(document.title, location.href); });
 </script>
 <script src="assets/ui.js"></script>
 </body>

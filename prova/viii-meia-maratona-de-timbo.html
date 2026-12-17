@@ -178,26 +178,30 @@
     /* Histórico de edições anteriores: só aparece quando a prova tem um
        historicoId cadastrado em PACEFLY_EVENTOS (identidade estável da
        prova, igual em todas as edições) e esse id existe como chave em
-       assets/historico.json com pelo menos uma edição registrada. */
+       assets/historico.json com PELO MENOS DUAS edições registradas (a
+       partir da segunda prova existente com o histórico cadastrado;
+       com uma edição só, ainda não há "histórico" a mostrar). O link
+       aponta direto para a prova equivalente em historico-prova.html,
+       nunca para a página inicial do histórico. */
     const histEntrada=ev.historicoId?(historicoMapa[ev.historicoId]||null):null;
-    const historicoCard=(histEntrada && histEntrada.edicoes && histEntrada.edicoes.length) ? (function(){
+    const historicoCard=(histEntrada && histEntrada.edicoes && histEntrada.edicoes.length>=2) ? (function(){
       const edOrdenadas=histEntrada.edicoes.slice().sort(function(a,b){return (b.ano||0)-(a.ano||0);});
       const ultima=edOrdenadas[0];
       const resumoVencedores=(ultima.distancias||[]).filter(function(d){return (d.podiumMasc&&d.podiumMasc[0])||(d.podiumFem&&d.podiumFem[0]);}).map(function(d){
-        const partes=[];
         const cm=d.podiumMasc&&d.podiumMasc[0], cf=d.podiumFem&&d.podiumFem[0];
-        if(cm) partes.push('Masc: '+cm.nome+(cm.tempo?' ('+cm.tempo+')':''));
-        if(cf) partes.push('Fem: '+cf.nome+(cf.tempo?' ('+cf.tempo+')':''));
-        return '<b>'+d.distancia+'</b> — '+partes.join(' · ');
-      }).join('<br>');
+        const linhas=[];
+        if(cm) linhas.push('<div class="podio-row"><span class="medal medal-m">M</span><span class="nome">'+cm.nome+'</span>'+(cm.tempo?'<span class="tempo">'+cm.tempo+'</span>':'')+'</div>');
+        if(cf) linhas.push('<div class="podio-row"><span class="medal medal-f">F</span><span class="nome">'+cf.nome+'</span>'+(cf.tempo?'<span class="tempo">'+cf.tempo+'</span>':'')+'</div>');
+        return '<div class="camp-dist"><h4>'+d.distancia+'</h4>'+linhas.join('')+'</div>';
+      }).join('');
       return `
             <div class="ev-card">
               <h2>${I.trofeu} Edições anteriores</h2>
-              <p>${histEntrada.edicoes.length>1?'Esta prova já teve '+histEntrada.edicoes.length+' edições no site.':'Esta prova já tem uma edição anterior registrada no site.'} Confira concluintes e campeões de cada ano.</p>
+              <p>Esta prova já teve ${histEntrada.edicoes.length} edições no site. Confira concluintes e campeões de cada ano.</p>
               <div class="info-rows" style="margin-top:10px">
                 <div class="info-row"><span class="k">${ultima.edicao||('Edição '+ultima.ano)}</span><span class="v">${ultima.concluintes?ultima.concluintes+' concluintes':''}</span></div>
-                ${resumoVencedores?`<div class="info-row"><span class="k">Campeões</span><span class="v">${resumoVencedores}</span></div>`:''}
               </div>
+              ${resumoVencedores?`<div class="camp-wrap"><span class="camp-titulo">Campeões</span>${resumoVencedores}</div>`:''}
               <div style="margin-top:16px"><a class="btn btn-ghost" href="/historico-prova.html?id=${encodeURIComponent(ev.historicoId)}">Ver histórico completo da prova</a></div>
             </div>`;
     })() : '';

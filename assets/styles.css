@@ -583,3 +583,42 @@ body.anim .hero.lit h1 span::after{transform:scaleX(1)}
 .nav-novo{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--amarelo);color:var(--preto);border-radius:999px;padding:2px 7px;margin-left:6px;vertical-align:2px}
 @media(max-width:900px){.jnh-card{grid-template-columns:1fr;padding:30px 26px;gap:26px}}
 @media(max-width:560px){.jnh{padding:52px 0}.jnh-kpi{padding:16px}.jnh-kpi b{font-size:1.45rem;white-space:nowrap}}
+
+
+/* ===== Campeões por distância (card "Edições anteriores" em evento.html):
+   um bloco por distância, cada campeão em sua própria linha, nome e tempo
+   lado a lado — reaproveita .podio-row/.medal/.nome/.tempo já usados em
+   historico-prova.html pra manter a mesma linguagem visual ===== */
+.camp-wrap{margin-top:16px}
+.camp-titulo{display:block;color:var(--cinza-cl);font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
+.camp-dist{margin-bottom:14px}
+.camp-dist:last-child{margin-bottom:0}
+.camp-dist h4{font-size:.86rem;color:var(--azul);margin-bottom:8px;text-transform:uppercase;letter-spacing:.04em}
+.medal-m{background:var(--azul)}
+.medal-f{background:#c23b7a}
+
+/* ===== Índice de histórico de provas (historico.html): listagem textual
+   agrupada por cidade, com busca ao vivo — sem imagens genéricas e sem
+   menção a edição nesta tela (edições ficam só na página de cada prova) ===== */
+.hist-busca-wrap{max-width:580px;margin:0 0 10px}
+.hist-busca{width:100%;padding:16px 24px;border-radius:999px;border:2px solid var(--linha);font-family:inherit;font-size:1rem;font-weight:600;color:var(--preto);background:#fff;transition:.2s}
+.hist-busca::placeholder{color:var(--cinza-cl);font-weight:500}
+.hist-busca:focus{outline:none;border-color:var(--azul);box-shadow:0 0 0 4px rgba(0,87,184,.1)}
+.hist-stats{color:var(--cinza-cl);font-size:.86rem;font-weight:600;margin:16px 0 40px}
+.hist-grupo{margin-bottom:40px}
+.hist-grupo:last-child{margin-bottom:0}
+.hist-grupo-titulo{display:flex;align-items:center;gap:10px;font-size:1rem;color:var(--azul);text-transform:uppercase;letter-spacing:.06em;padding-bottom:12px;border-bottom:2px solid var(--linha);margin-bottom:2px}
+.hist-grupo-conta{background:var(--off);color:var(--cinza-cl);font-size:.72rem;font-weight:700;padding:3px 11px;border-radius:999px;border:1px solid var(--linha);letter-spacing:0}
+.hist-grupo-lista{display:flex;flex-direction:column}
+.hist-linha{display:flex;align-items:center;gap:16px;padding:17px 4px;border-bottom:1px solid var(--linha);transition:.15s;border-radius:12px}
+.hist-grupo-lista .hist-linha:last-child{border-bottom:0}
+.hist-linha:hover{background:var(--off);padding-left:16px;padding-right:16px;margin:0 -16px}
+.hist-linha-nome{font-weight:700;color:var(--preto);font-size:1.02rem;flex:1}
+.hist-linha-dist{color:var(--cinza-cl);font-size:.84rem;font-weight:600;white-space:nowrap}
+.hist-linha-seta{color:var(--azul);font-weight:800;font-size:1.15rem;transition:.15s;flex:0 0 auto}
+.hist-linha:hover .hist-linha-seta{transform:translateX(4px)}
+.hist-sem-resultado{display:none;text-align:center;color:var(--cinza-cl);padding:60px 0}
+@media(max-width:560px){
+  .hist-linha-dist{display:none}
+  .hist-busca{padding:14px 20px;font-size:.92rem}
+}
