@@ -72,6 +72,7 @@
       <a href="#dicas">Dicas</a>
       <a href="#noticias">Notícias</a>
       <a href="rankings.html" class="nav-rk">Ranking<span class="nav-rk-dot"></span></a>
+      <a href="historico.html">Histórico</a>
       <a href="joinville-em-numeros.html">Em números<span class="nav-novo">novo</span></a>
       <a href="#assessoria">Assessoria</a>
       <a href="#assessoria" class="btn btn-azul">Quero começar</a>
@@ -196,29 +197,14 @@
       <p>Do 5K de bairro à primeira maratona da cidade, passando pelo planalto norte, pelo litoral e pelo Vale do Itajaí. Clique em uma prova para ver percurso, inscrição, retirada de kit e resultados das últimas edições.</p>
     </div>
 
-    <div class="cal-filtros" id="calFiltrosAno">
-      <button class="chip on" data-ano="2026">2026</button>
-      <button class="chip" data-ano="2027">2027</button>
-    </div>
-
-    <div class="cal-filtros" id="calFiltros">
-      <button class="chip" data-mes="todos" data-ano="todos">Todas</button>
-      <button class="chip on" data-mes="12" data-ano="2026">Dezembro</button>
-      <button class="chip" data-mes="01" data-ano="2027">Janeiro</button>
-      <button class="chip" data-mes="02" data-ano="2027">Fevereiro</button>
-      <button class="chip" data-mes="03" data-ano="2027">Março</button>
-      <button class="chip" data-mes="04" data-ano="2027">Abril</button>
-      <button class="chip" data-mes="05" data-ano="2027">Maio</button>
-      <button class="chip" data-mes="06" data-ano="2027">Junho</button>
-      <button class="chip" data-mes="07" data-ano="2027">Julho</button>
-      <button class="chip" data-mes="08" data-ano="2027">Agosto</button>
-      <button class="chip" data-mes="10" data-ano="2027">Outubro</button>
+    <div class="cal-filtros-sel">
+      <select id="calPeriodo" aria-label="Filtrar por mês"></select>
+      <select id="calDist" aria-label="Filtrar por distância"></select>
+      <select id="calCidade" aria-label="Filtrar por cidade"></select>
     </div>
 
     <div class="cal-busca">
       <input type="search" id="calBusca" placeholder="Buscar prova por nome, cidade ou distância...">
-      <select id="calDist" aria-label="Filtrar por distância"></select>
-      <select id="calCidade" aria-label="Filtrar por cidade"></select>
     </div>
 
     <div class="cal-grid" id="calGrid"></div>
@@ -424,6 +410,7 @@
           <li><a href="#calendario">Calendário</a></li>
           <li><a href="#dicas">Dicas</a></li>
           <li><a href="#noticias">Notícias</a></li>
+          <li><a href="historico.html">Histórico de provas</a></li>
           <li><a href="joinville-em-numeros.html">Joinville em números</a></li>
           <li><a href="#assessoria">Assessoria</a></li>
         </ul>
@@ -473,36 +460,65 @@
   const busca=document.getElementById('calBusca');
   const selDist=document.getElementById('calDist');
   const selCidade=document.getElementById('calCidade');
-  const anoChips=document.querySelectorAll('#calFiltrosAno .chip');
-  const mesChips=document.querySelectorAll('#calFiltros .chip');
+  const selPeriodo=document.getElementById('calPeriodo');
   const eyebrowAno=document.getElementById('calEyebrowAno');
 
-  // padrao: ano atual e mes atual (de hoje), para nao sobrecarregar a rolagem.
-  // se nao houver chip de mes cadastrado para o mes atual do ano atual
-  // (ex.: mes sem prova nenhuma), cai para "Todas" daquele ano.
-  let fAno=String(hoje.getFullYear());
+  // Lista de ano+mes que existe prova cadastrada; vira as opcoes do unico
+  // <select> de periodo, ja com o ano no rotulo (ex: "Dez/2026"), porque na
+  // pratica um mes nunca se repete em dois anos diferentes na mesma tela
+  // -- mas se um dia se repetir (calendario olhando mais de 12 meses pra
+  // frente), o ano no rotulo e no value evita ambiguidade. Atualize aqui
+  // quando o calendario avancar de temporada.
+  const MESES_CAL=[
+    {ano:'2026',mes:'12',label:'Dezembro'},
+    {ano:'2027',mes:'01',label:'Janeiro'},
+    {ano:'2027',mes:'02',label:'Fevereiro'},
+    {ano:'2027',mes:'03',label:'Março'},
+    {ano:'2027',mes:'04',label:'Abril'},
+    {ano:'2027',mes:'05',label:'Maio'},
+    {ano:'2027',mes:'06',label:'Junho'},
+    {ano:'2027',mes:'07',label:'Julho'},
+    {ano:'2027',mes:'08',label:'Agosto'},
+    {ano:'2027',mes:'10',label:'Outubro'},
+  ];
+  const MESES_ABREV={'01':'Jan','02':'Fev','03':'Mar','04':'Abr','05':'Mai','06':'Jun','07':'Jul','08':'Ago','09':'Set','10':'Out','11':'Nov','12':'Dez'};
+  if(selPeriodo) selPeriodo.innerHTML='<option value="todos">Mês (todos)</option>'+MESES_CAL.map(m=>`<option value="${m.ano}-${m.mes}">${MESES_ABREV[m.mes]}/${m.ano}</option>`).join('');
+
+  // padrao: mes atual (de hoje), para nao sobrecarregar a rolagem. Se nao
+  // houver prova cadastrada nesse mes, cai para "Todos" (mostra tudo, dos
+  // dois anos que estiverem no calendario).
   let fMesAtual=String(hoje.getMonth()+1).padStart(2,'0');
-  let fMes=[...mesChips].some(c=>c.dataset.ano===fAno && c.dataset.mes===fMesAtual) ? fMesAtual : 'todos';
+  let fAnoAtual=String(hoje.getFullYear());
+  let fPeriodo=MESES_CAL.some(m=>m.ano===fAnoAtual && m.mes===fMesAtual) ? (fAnoAtual+'-'+fMesAtual) : 'todos';
+
+  function periodoPartes(){
+    if(fPeriodo==='todos') return {ano:null,mes:null};
+    const partes=fPeriodo.split('-');
+    return {ano:partes[0],mes:partes[1]};
+  }
 
   // popular filtros de distancia e cidade a partir das provas cadastradas
   (function(){
     const dists=new Set(), cidades=new Set();
     eventos.forEach(e=>{ (e.distancias||[]).forEach(d=>dists.add(d)); if(e.cidade) cidades.add(e.cidade); });
     const ordDist=[...dists].sort((a,b)=>(parseFloat(a)||99)-(parseFloat(b)||99));
-    if(selDist) selDist.innerHTML='<option value="">Todas as distâncias</option>'+ordDist.map(d=>`<option>${d}</option>`).join('');
-    if(selCidade) selCidade.innerHTML='<option value="">Todas as cidades</option>'+[...cidades].sort((a,b)=>a.localeCompare(b)).map(c=>`<option>${c}</option>`).join('');
+    if(selDist) selDist.innerHTML='<option value="">Distância</option>'+ordDist.map(d=>`<option>${d}</option>`).join('');
+    if(selCidade) selCidade.innerHTML='<option value="">Cidade</option>'+[...cidades].sort((a,b)=>a.localeCompare(b)).map(c=>`<option>${c}</option>`).join('');
   })();
 
   // mostra so os chips de mes do ano selecionado (mais o chip "Todas"),
   // e mantem os estados "on" de ano/mes em sincronia com fAno/fMes.
   function syncChips(){
-    anoChips.forEach(c=>c.classList.toggle('on', c.dataset.ano===fAno));
-    mesChips.forEach(c=>{
-      const doAno=c.dataset.ano==='todos' || c.dataset.ano===fAno;
-      c.style.display=doAno?'':'none';
-      c.classList.toggle('on', c.dataset.mes===fMes);
-    });
-    if(eyebrowAno) eyebrowAno.textContent=fAno;
+    if(selPeriodo) selPeriodo.value=fPeriodo;
+    if(eyebrowAno){
+      const {ano}=periodoPartes();
+      if(ano){
+        eyebrowAno.textContent=ano;
+      } else {
+        const anos=[...new Set(MESES_CAL.map(m=>m.ano))].sort();
+        eyebrowAno.textContent=anos.join('–');
+      }
+    }
   }
   syncChips();
 
@@ -543,9 +559,10 @@
     const q=((busca&&busca.value)||'').trim().toLowerCase();
     const d=(selDist&&selDist.value)||'';
     const c=(selCidade&&selCidade.value)||'';
+    const {ano:fAno,mes:fMes}=periodoPartes();
     const lista=eventos.filter(e=>{
-      if(String(e.ano)!==fAno) return false;
-      if(fMes!=='todos' && e.mes!==fMes) return false;
+      if(fAno && String(e.ano)!==fAno) return false;
+      if(fMes && e.mes!==fMes) return false;
       if(d && !(e.distancias||[]).includes(d)) return false;
       if(c && e.cidade!==c) return false;
       if(q){
@@ -558,20 +575,10 @@
   }
   aplicar();
 
-  mesChips.forEach(chipEl=>{
-    chipEl.addEventListener('click',()=>{
-      fMes=chipEl.dataset.mes;
-      syncChips();
-      aplicar();
-    });
-  });
-  anoChips.forEach(chipEl=>{
-    chipEl.addEventListener('click',()=>{
-      fAno=chipEl.dataset.ano;
-      fMes='todos'; // ao trocar de ano, mostra o ano inteiro; o visitante escolhe o mes
-      syncChips();
-      aplicar();
-    });
+  if(selPeriodo) selPeriodo.addEventListener('change',()=>{
+    fPeriodo=selPeriodo.value;
+    syncChips();
+    aplicar();
   });
   if(busca) busca.addEventListener('input', aplicar);
   if(selDist) selDist.addEventListener('change', aplicar);

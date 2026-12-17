@@ -1,0 +1,3732 @@
+{
+  "night-run-natal-jaragua": {
+    "nome": "Night Run – Natal Jaraguá",
+    "cidade": "Jaraguá do Sul, SC",
+    "edicoes": [
+      {
+        "edicao": "2ª edição",
+        "ano": 2026,
+        "dataExtenso": "12 de dezembro de 2026",
+        "concluintes": 825,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "concluintes": 669,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Hellison Elton do Nascimento",
+                "tempo": "16min26s"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Ana Claudia de Moura",
+                "tempo": "19min58s"
+              }
+            ]
+          },
+          {
+            "distancia": "2,5 km",
+            "concluintes": 156
+          }
+        ],
+        "fonteNome": "Km Eventos e ACORJS (organização da prova)",
+        "fonteUrl": "https://eventos.km.esp.br/kmsports/evento/2-night-run-natal-jaragua",
+        "noticiaId": "night-run-natal-jaragua-2026-resultados"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-grupo-04.jpg"
+  },
+  "alles-park-night-run-pomerode": {
+    "nome": "Alles Park Night Run",
+    "cidade": "Pomerode, SC",
+    "edicoes": [
+      {
+        "edicao": "3ª edição",
+        "ano": 2026,
+        "dataExtenso": "12 de dezembro de 2026",
+        "concluintes": 1528,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "concluintes": 1022,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Jair Haskel"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Hannek Dias"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "concluintes": 506,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Marinilso Mendes"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Simoni Gabriel"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "FTA Sports (organização da prova)",
+        "fonteUrl": "https://www.pomerode.sc.gov.br/cidadao/pagina/calendario-de-eventos",
+        "noticiaId": "alles-park-night-run-pomerode-2026-resultados"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-rua-costas-09.jpg"
+  },
+  "maratona-de-joinville": {
+    "nome": "Maratona de Joinville",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "edicao": "1ª edição",
+        "ano": 2026,
+        "dataExtenso": "1 de novembro de 2026",
+        "concluintes": 853,
+        "distancias": [
+          {
+            "distancia": "42 km",
+            "concluintes": 163,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Pedro Arthur Vargas",
+                "tempo": "2h52min56"
+              },
+              {
+                "pos": 2,
+                "nome": "João Victor Galdino Candido",
+                "tempo": "3h01min00"
+              },
+              {
+                "pos": 3,
+                "nome": "Guilhermino Zapelini Junior",
+                "tempo": "3h01min02"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Caroline Marques Barros Viebrantz",
+                "tempo": "3h26min49"
+              },
+              {
+                "pos": 2,
+                "nome": "Veronica Maria Kuzma",
+                "tempo": "3h52min49"
+              },
+              {
+                "pos": 3,
+                "nome": "Danieli Soares Borges",
+                "tempo": "3h56min54"
+              }
+            ]
+          },
+          {
+            "distancia": "Revezamento 21 km (duplas) e 10 km (quartetos)",
+            "concluintes": 690,
+            "nota": "690 corredores em 209 equipes (duplas e quartetos); prova em equipe, sem pódio individual divulgado."
+          }
+        ],
+        "fonteNome": "PaceFly (apuração do Ranking PaceFly, a partir do resultado oficial por cronometragem km.esp.br)",
+        "noticiaId": "joinville-recorde-corridas-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-movimento-grupo-11.jpg"
+  },
+  "crevisc-em-movimento": {
+    "nome": "Crevisc em Movimento",
+    "cidade": "Guaramirim, SC",
+    "edicoes": [
+      {
+        "edicao": "6ª edição",
+        "ano": 2026,
+        "dataExtenso": "8 de novembro de 2026",
+        "concluintes": 422,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Wagner Juan Inacio",
+                "tempo": "16min14"
+              },
+              {
+                "pos": 2,
+                "nome": "Wagner Carvalho Cardozo Borges",
+                "tempo": "16min46"
+              },
+              {
+                "pos": 3,
+                "nome": "Nicolas Dias",
+                "tempo": "17min21"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Roseli Kuschinski",
+                "tempo": "20min01"
+              },
+              {
+                "pos": 2,
+                "nome": "Mainara Cabral Barichello",
+                "tempo": "20min34"
+              },
+              {
+                "pos": 3,
+                "nome": "Jeniffer Carolaine Zenke",
+                "tempo": "21min55"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Rafaela Pereira Benevenuto"
+              }
+            ],
+            "nota": "Vencedor geral do masculino não divulgado na fonte consultada."
+          }
+        ],
+        "fonteNome": "Cronometragem eletrônica oficial da prova (apuração do Ranking PaceFly)"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-multidao-06.jpg"
+  },
+  "corrida-matriz-sao-judas-tadeu": {
+    "nome": "Corrida da Matriz São Judas Tadeu",
+    "cidade": "Jaraguá do Sul, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "8 de novembro de 2026",
+        "concluintes": 725,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Isac Teles dos Santos",
+                "tempo": "17min33"
+              },
+              {
+                "pos": 2,
+                "nome": "Joclei Benoni da Conceição Junior",
+                "tempo": "17min37"
+              },
+              {
+                "pos": 3,
+                "nome": "Willian Demikovski",
+                "tempo": "17min50"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Viviane Uber Kreiss",
+                "tempo": "21min52"
+              },
+              {
+                "pos": 2,
+                "nome": "Drieli Passig da Silva",
+                "tempo": "22min34"
+              },
+              {
+                "pos": 3,
+                "nome": "Sara Letícia de Ávila",
+                "tempo": "23min08"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "podiumMasc": [
+              {
+                "pos": 3,
+                "nome": "Herbert Schröder Neto"
+              }
+            ],
+            "nota": "Só o 3º colocado geral (Herbert Schröder Neto) foi divulgado na fonte consultada; 1º e 2º não informados."
+          }
+        ],
+        "fonteNome": "Cronometragem eletrônica oficial da prova (apuração do Ranking PaceFly)"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-aerea-maratona-05.jpg"
+  },
+  "meia-maratona-piracity": {
+    "nome": "Meia Maratona de Piracity",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "edicao": "10ª edição",
+        "ano": 2026,
+        "dataExtenso": "8 de novembro de 2026",
+        "concluintes": 750,
+        "distancias": [
+          {
+            "distancia": "21 km",
+            "concluintes": 195,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Vitor Hugo Wielewski",
+                "tempo": "1h17min22"
+              },
+              {
+                "pos": 2,
+                "nome": "Diego Maneira",
+                "tempo": "1h21min17"
+              },
+              {
+                "pos": 3,
+                "nome": "João Victor Galdino",
+                "tempo": "1h22min56"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Rachel Gomes",
+                "tempo": "1h37min43"
+              },
+              {
+                "pos": 2,
+                "nome": "Roseli dos Santos",
+                "tempo": "1h37min50"
+              },
+              {
+                "pos": 3,
+                "nome": "Josiany Moreira",
+                "tempo": "1h41min11"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Vitor Estivalet de Souza"
+              }
+            ],
+            "nota": "Só o 1º colocado geral do masculino foi divulgado; feminino não informado na fonte consultada."
+          },
+          {
+            "distancia": "5 km",
+            "concluintes": 386,
+            "nota": "Distância mais procurada do dia (386 concluintes); pódio não divulgado na fonte consultada."
+          }
+        ],
+        "fonteNome": "Cronometragem eletrônica oficial da prova (apuração do Ranking PaceFly); 2º lugar geral dos 21 km confirmado de forma independente por reportagem do CV Notícias (cvnoticias.com.br)"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-asfalto-03.jpg"
+  },
+  "corrida-speed-life-run": {
+    "nome": "Corrida Speed Life Run",
+    "cidade": "Barra Velha, SC",
+    "edicoes": [
+      {
+        "edicao": "2ª edição",
+        "ano": 2026,
+        "dataExtenso": "29 de novembro de 2026",
+        "concluintes": 960,
+        "distancias": [
+          {
+            "distancia": "10 km",
+            "concluintes": 248,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Luciano Manfio",
+                "tempo": "35min39s"
+              },
+              {
+                "pos": 2,
+                "nome": "Oscar Alejandro Cordoba",
+                "tempo": "36min44s"
+              },
+              {
+                "pos": 3,
+                "nome": "Jorge Nestor Pereira",
+                "tempo": "36min59s"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Tatiana Gomes",
+                "tempo": "39min30s"
+              },
+              {
+                "pos": 2,
+                "nome": "Pamela Policarpo",
+                "tempo": "44min57s"
+              },
+              {
+                "pos": 3,
+                "nome": "Erica Koaski",
+                "tempo": "46min00s"
+              }
+            ]
+          },
+          {
+            "distancia": "5 km",
+            "concluintes": 712,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Guilherme Machado Lopes",
+                "tempo": "18min18s"
+              },
+              {
+                "pos": 2,
+                "nome": "Luiz Fernando Chaves de Oliveira",
+                "tempo": "18min35s"
+              },
+              {
+                "pos": 3,
+                "nome": "Edilson Ferreira de Araujo Neto",
+                "tempo": "18min36s"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Bruna Macedo Teixeira",
+                "tempo": "22min35s"
+              },
+              {
+                "pos": 2,
+                "nome": "Maria da Glória Marinho Melo Ferreira",
+                "tempo": "22min50s"
+              },
+              {
+                "pos": 3,
+                "nome": "Patrícia de Oliveira",
+                "tempo": "23min51s"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Resultados oficiais divulgados pela organização da 2ª Corrida Speed Life Run"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-grupo-04.jpg"
+  },
+  "circuito-marias-run": {
+    "nome": "Circuito Maria's Run",
+    "cidade": "Guaramirim, SC",
+    "edicoes": [
+      {
+        "edicao": "1ª edição",
+        "ano": 2026,
+        "dataExtenso": "24 de outubro de 2026",
+        "concluintes": 346,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Adilson Alves Dolbertth",
+                "tempo": "16min42s"
+              },
+              {
+                "pos": 2,
+                "nome": "Wagner Carvalho Cardozo Borges",
+                "tempo": "17min14s"
+              },
+              {
+                "pos": 3,
+                "nome": "Anselmo Maximiliano Ferreira da Costa",
+                "tempo": "17min25s"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Simone Nascimento",
+                "tempo": "19min06s"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Felipe Gugel",
+                "tempo": "37min13s"
+              },
+              {
+                "pos": 2,
+                "nome": "Ronei José Ferreira",
+                "tempo": "38min25s"
+              },
+              {
+                "pos": 3,
+                "nome": "Eder Santana",
+                "tempo": "38min58s"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Rafaela Pereira Benevenuto",
+                "tempo": "42min18s"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "1ª Corrida da Rede Feminina de Combate ao Câncer de Guaramirim; apuração do Ranking PaceFly"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-asfalto-03.jpg"
+  },
+  "gutbrau-oktober-run": {
+    "nome": "Gutbrau Oktober Run",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "18 de outubro de 2026",
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Gabriel Schmitz Ferreira",
+                "tempo": "17min26"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Karine Grassi",
+                "tempo": "21min37"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "João Vitor dos Santos de Andrade",
+                "tempo": "38min"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Deane Rodrigues dos Santos",
+                "tempo": "48min46"
+              }
+            ]
+          },
+          {
+            "distancia": "15 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Jeuglacir A. de Oliveira",
+                "tempo": "58min30"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Rachel Gomes",
+                "tempo": "1h11min20"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Resultado oficial por cronometragem eletrônica (apuração do Ranking PaceFly)"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-grupo-04.jpg"
+  },
+  "corrida-bombeiros-voluntarios-sao-francisco-do-sul": {
+    "nome": "Corrida dos Bombeiros Voluntários",
+    "cidade": "São Francisco do Sul, SC",
+    "edicoes": [
+      {
+        "edicao": "2ª edição",
+        "ano": 2026,
+        "dataExtenso": "18 de outubro de 2026",
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Wagner Carvalho Cardozo Borges",
+                "tempo": "17min"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Nathaly Santos de Jesus",
+                "tempo": "20min18"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Resultado oficial por cronometragem eletrônica (apuração do Ranking PaceFly)"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-aerea-maratona-05.jpg"
+  },
+  "maratona-internacional-de-pomerode": {
+    "nome": "Maratona Internacional de Pomerode",
+    "cidade": "Pomerode, SC",
+    "edicoes": [
+      {
+        "edicao": "19ª edição",
+        "ano": 2026,
+        "dataExtenso": "17 e 18 de outubro de 2026",
+        "concluintes": 8500,
+        "concluintesAproximado": true,
+        "distancias": [
+          {
+            "distancia": "42 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Guilherme Henrique Bueno Czuy",
+                "tempo": "2h35min41"
+              },
+              {
+                "pos": 2,
+                "nome": "Márcio Pasqualini",
+                "tempo": "2h36min04"
+              },
+              {
+                "pos": 3,
+                "nome": "Leandro Bordignon",
+                "tempo": "2h41min00"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Juliana de Souza",
+                "tempo": "3h10min32"
+              },
+              {
+                "pos": 2,
+                "nome": "Daiana Sachett Marinho",
+                "tempo": "3h11min38"
+              },
+              {
+                "pos": 3,
+                "nome": "Lilian Pereira Olimpio",
+                "tempo": "3h16min51"
+              }
+            ]
+          },
+          {
+            "distancia": "21 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Patrick Gularte",
+                "tempo": "1h11min02"
+              },
+              {
+                "pos": 2,
+                "nome": "Jair Haskel",
+                "tempo": "1h11min45"
+              },
+              {
+                "pos": 3,
+                "nome": "Everton da Silva Barbosa",
+                "tempo": "1h13min18"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Nayara Santana de Oliveira Borges",
+                "tempo": "1h21min32"
+              },
+              {
+                "pos": 2,
+                "nome": "Carla de Almeida",
+                "tempo": "1h24min02"
+              },
+              {
+                "pos": 3,
+                "nome": "Julia Mainardes Souza",
+                "tempo": "1h29min56"
+              }
+            ]
+          },
+          {
+            "distancia": "6 km",
+            "nota": "Pódio e número de concluintes do percurso de 6 km não divulgados na fonte consultada."
+          }
+        ],
+        "fonteNome": "Classificação geral por tempo bruto, publicada pela organização da prova",
+        "notaGeral": "Cerca de 8,5 mil atletas no total das três distâncias (6, 21 e 42 km); classificação pelo tempo bruto (do tiro de largada à chegada), padrão desta prova certificada, que pode variar levemente do tempo líquido individual de cada atleta."
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-rua-costas-09.jpg"
+  },
+  "ho-ho-run": {
+    "nome": "Ho Ho Run",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "6 de dezembro de 2026",
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Luciano Manfio",
+                "tempo": "15:44"
+              },
+              {
+                "pos": 2,
+                "nome": "Arnaldo Franklin da Silva Rosedo",
+                "tempo": "16:32"
+              },
+              {
+                "pos": 3,
+                "nome": "Vitor Estivalet de Souza",
+                "tempo": "16:57"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Keidyane Mary",
+                "tempo": "19:13"
+              },
+              {
+                "pos": 2,
+                "nome": "Rafah Galdino",
+                "tempo": "19:24"
+              },
+              {
+                "pos": 3,
+                "nome": "Bruna Macedo",
+                "tempo": "20:01"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Pódio oficial, cronometragem eletrônica (apuração do Ranking PaceFly)"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-grupo-04.jpg"
+  },
+  "corrida-proma": {
+    "nome": "Corrida Proma",
+    "cidade": "Jaraguá do Sul, SC",
+    "edicoes": [
+      {
+        "edicao": "5ª edição",
+        "ano": 2026,
+        "dataExtenso": "6 de dezembro de 2026",
+        "distancias": [
+          {
+            "distancia": "10 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Tiago Cleberson da Silva Antunes",
+                "tempo": "32:58"
+              },
+              {
+                "pos": 2,
+                "nome": "Hailander da Silva",
+                "tempo": "35:17"
+              },
+              {
+                "pos": 3,
+                "nome": "Lucas Rafael Plonkoski",
+                "tempo": "35:55"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Rafaela Pereira Benevenuto",
+                "tempo": "41:05"
+              },
+              {
+                "pos": 2,
+                "nome": "Ayumi Momoi",
+                "tempo": "44:02"
+              },
+              {
+                "pos": 3,
+                "nome": "Silvana Aparecida Cagnini Fideles",
+                "tempo": "44:26"
+              }
+            ]
+          },
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Wagner Carvalho Cardozo Borges",
+                "tempo": "16:15"
+              },
+              {
+                "pos": 2,
+                "nome": "Fabrício de Sousa Dultra",
+                "tempo": "16:22"
+              },
+              {
+                "pos": 3,
+                "nome": "Anselmo Maximiliano Ferreira da Costa",
+                "tempo": "16:38"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Mainara Cabral Barichello",
+                "tempo": "20:09"
+              },
+              {
+                "pos": 2,
+                "nome": "Shirlley Kreutzfeld",
+                "tempo": "20:37"
+              },
+              {
+                "pos": 3,
+                "nome": "Tiéli Vieira da Rosa",
+                "tempo": "20:38"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Pódio oficial, cronometragem eletrônica (apuração do Ranking PaceFly)"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-ponte-multidao-10.jpg"
+  },
+  "corrida-matriz-oxford": {
+    "nome": "Corrida da Matriz Oxford",
+    "cidade": "São Bento do Sul, SC",
+    "edicoes": [
+      {
+        "edicao": "2ª edição",
+        "ano": 2026,
+        "dataExtenso": "24 de outubro de 2026",
+        "concluintes": 584,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Henrique de Morais Tavares da Silva",
+                "tempo": "15:34"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Giovanna Carvalho",
+                "tempo": "19:34"
+              }
+            ],
+            "nota": "Giovanna Carvalho terminou em 31ª colocação geral, à frente de 249 homens."
+          }
+        ],
+        "fonteNome": "Resultado oficial por cronometragem eletrônica (apuração do Ranking PaceFly)"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-multidao-06.jpg"
+  },
+  "meia-maratona-quiriri": {
+    "nome": "Meia Maratona Quiriri",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "14 de junho de 2026",
+        "concluintes": 1281,
+        "distancias": [
+          {
+            "distancia": "6 km",
+            "concluintes": 545,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Ruberlei Rodrigues de Andrade",
+                "tempo": "21:37"
+              },
+              {
+                "pos": 2,
+                "nome": "Willian Ferreira Silva",
+                "tempo": "21:59"
+              },
+              {
+                "pos": 3,
+                "nome": "Richard Glauco José Pereira",
+                "tempo": "21:56"
+              },
+              {
+                "pos": 4,
+                "nome": "Nicolas Alvaro Francelino de Souza",
+                "tempo": "22:08"
+              },
+              {
+                "pos": 5,
+                "nome": "Rodrigo Alves Drum",
+                "tempo": "22:25"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Bruna Macedo",
+                "tempo": "26:05"
+              },
+              {
+                "pos": 2,
+                "nome": "Bianca Vieira Miranda",
+                "tempo": "26:48"
+              },
+              {
+                "pos": 3,
+                "nome": "Daiane Cristina Moreira Alexandre",
+                "tempo": "26:55"
+              },
+              {
+                "pos": 4,
+                "nome": "Fernanda de Sousa Furtado",
+                "tempo": "27:18"
+              },
+              {
+                "pos": 5,
+                "nome": "Evelin Carvalho Vieira",
+                "tempo": "27:57"
+              }
+            ]
+          },
+          {
+            "distancia": "12 km",
+            "concluintes": 405,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Jose Ivo Leite Pimentel",
+                "tempo": "45:11"
+              },
+              {
+                "pos": 2,
+                "nome": "Jose Leonardo",
+                "tempo": "45:39"
+              },
+              {
+                "pos": 3,
+                "nome": "Jean Amaral Lourenco",
+                "tempo": "45:50"
+              },
+              {
+                "pos": 4,
+                "nome": "Alessandro Gomes",
+                "tempo": "46:57"
+              },
+              {
+                "pos": 5,
+                "nome": "Josue de Oliveira Rosa",
+                "tempo": "47:00"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Erica Koaski",
+                "tempo": "56:44"
+              },
+              {
+                "pos": 2,
+                "nome": "Julia Goulart",
+                "tempo": "56:59"
+              },
+              {
+                "pos": 3,
+                "nome": "Crislayne Reinert",
+                "tempo": "57:16"
+              },
+              {
+                "pos": 4,
+                "nome": "Jaqueline Cristina Ramos Martins",
+                "tempo": "59:08"
+              },
+              {
+                "pos": 5,
+                "nome": "Monica Carvalho Petry",
+                "tempo": "1:00:01"
+              }
+            ]
+          },
+          {
+            "distancia": "21 km",
+            "concluintes": 331,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Everton da Silva Barbosa",
+                "tempo": "1:16:19"
+              },
+              {
+                "pos": 2,
+                "nome": "Arnaldo Franklin da Silva Rosendo",
+                "tempo": "1:23:10"
+              },
+              {
+                "pos": 3,
+                "nome": "Robiomar Claudio Ferreira",
+                "tempo": "1:26:15"
+              },
+              {
+                "pos": 4,
+                "nome": "Bruno Chrystian Romblesperger",
+                "tempo": "1:26:50"
+              },
+              {
+                "pos": 5,
+                "nome": "Jonas dos Santos",
+                "tempo": "1:27:13"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Rafaela Pereira Benevenuto",
+                "tempo": "1:34:11"
+              },
+              {
+                "pos": 2,
+                "nome": "Luciana Beatriz Freitas da Rocha",
+                "tempo": "1:41:42"
+              },
+              {
+                "pos": 3,
+                "nome": "Priscila Pivovar",
+                "tempo": "1:43:15"
+              },
+              {
+                "pos": 4,
+                "nome": "Josiany Pricila Batista Moreira",
+                "tempo": "1:44:54"
+              },
+              {
+                "pos": 5,
+                "nome": "Maria Alice Monteiro",
+                "tempo": "1:45:31"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/meia-maratona-quiriri-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-grupo-04.jpg"
+  },
+  "corrida-do-8-bpm": {
+    "nome": "Corrida do 8º BPM",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "edicao": "12ª edição",
+        "ano": 2026,
+        "dataExtenso": "21 de junho de 2026",
+        "concluintes": 953,
+        "notaGeral": "A prova teve também a modalidade 5 km Fardado, mas não foi localizado pódio geral divulgado separadamente para ela nesta apuração.",
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "concluintes": 545,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Vitor Estivalet de Souza",
+                "tempo": "17:18"
+              },
+              {
+                "pos": 2,
+                "nome": "Nicolas Alvaro Francelino de Souza",
+                "tempo": "17:32"
+              },
+              {
+                "pos": 3,
+                "nome": "Dinezio Gabriel de Oliveira",
+                "tempo": "17:36"
+              },
+              {
+                "pos": 4,
+                "nome": "Rodrigo Alves Drum",
+                "tempo": "17:38"
+              },
+              {
+                "pos": 5,
+                "nome": "Josue de Oliveira Rosa",
+                "tempo": "17:58"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Eunice de Moura dos Santos",
+                "tempo": "20:50"
+              },
+              {
+                "pos": 2,
+                "nome": "Deane Rodrigues dos Santos",
+                "tempo": "22:24"
+              },
+              {
+                "pos": 3,
+                "nome": "Ediani Menegasso Polini",
+                "tempo": "22:50"
+              },
+              {
+                "pos": 4,
+                "nome": "Andrea Silva do Amaral",
+                "tempo": "23:03"
+              },
+              {
+                "pos": 5,
+                "nome": "Daiane Fernandes Amorim",
+                "tempo": "23:30"
+              }
+            ]
+          },
+          {
+            "distancia": "16 km",
+            "concluintes": 408,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Lucas Brandalise",
+                "tempo": "54:25"
+              },
+              {
+                "pos": 2,
+                "nome": "Lucas Vinicius Martins",
+                "tempo": "54:36"
+              },
+              {
+                "pos": 3,
+                "nome": "Cristiano Jose Tedski",
+                "tempo": "54:21"
+              },
+              {
+                "pos": 4,
+                "nome": "Jurandyr Couto Junior",
+                "tempo": "55:31"
+              },
+              {
+                "pos": 5,
+                "nome": "Vitor Hugo Wielewski",
+                "tempo": "56:38"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Ana Laura Rios Domingues",
+                "tempo": "1:01:11"
+              },
+              {
+                "pos": 2,
+                "nome": "Beatriz Neres Orzechowski",
+                "tempo": "1:02:14"
+              },
+              {
+                "pos": 3,
+                "nome": "Juliana de Souza",
+                "tempo": "1:04:31"
+              },
+              {
+                "pos": 4,
+                "nome": "Marilene de Jesus Ferreira",
+                "tempo": "1:05:27"
+              },
+              {
+                "pos": 5,
+                "nome": "Rafaela Pereira Benevenuto",
+                "tempo": "1:06:32"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/10-milhas-de-joinville-12-corrida-8-bpm-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-aerea-maratona-05.jpg"
+  },
+  "jaragua-night-race": {
+    "nome": "Jaraguá Night Race",
+    "cidade": "Jaraguá do Sul, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "27 de junho de 2026",
+        "concluintes": 935,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "concluintes": 707,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Leonardo Fernando de Lima",
+                "tempo": "17:14"
+              },
+              {
+                "pos": 2,
+                "nome": "Joelsio Pereira",
+                "tempo": "17:21"
+              },
+              {
+                "pos": 3,
+                "nome": "Ronei Jose Ferreira",
+                "tempo": "17:38"
+              },
+              {
+                "pos": 4,
+                "nome": "Juan Dias",
+                "tempo": "17:42"
+              },
+              {
+                "pos": 5,
+                "nome": "Conrad Julian Dias",
+                "tempo": "18:06"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Rafaela Pereira Benevenuto",
+                "tempo": "19:37"
+              },
+              {
+                "pos": 2,
+                "nome": "Tieli Vieira da Rosa",
+                "tempo": "21:45"
+              },
+              {
+                "pos": 3,
+                "nome": "Jessica Montoski",
+                "tempo": "23:14"
+              },
+              {
+                "pos": 4,
+                "nome": "Daiane Schroeder",
+                "tempo": "23:22"
+              },
+              {
+                "pos": 5,
+                "nome": "Camila Buttendorf Hoff",
+                "tempo": "23:27"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "concluintes": 228,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Herberth Schroder Neto",
+                "tempo": "35:31"
+              },
+              {
+                "pos": 2,
+                "nome": "Jorge Nestor Pereira",
+                "tempo": "36:49"
+              },
+              {
+                "pos": 3,
+                "nome": "Maicon Scheuer",
+                "tempo": "37:30"
+              },
+              {
+                "pos": 4,
+                "nome": "Lucas Willian Kiatkosky da Silva",
+                "tempo": "37:53"
+              },
+              {
+                "pos": 5,
+                "nome": "Mateus Lima da Silva",
+                "tempo": "38:54"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Joelma Santos de França",
+                "tempo": "45:40"
+              },
+              {
+                "pos": 2,
+                "nome": "Cristiane Mello Costa",
+                "tempo": "45:49"
+              },
+              {
+                "pos": 3,
+                "nome": "Joice Silveira Buzzi",
+                "tempo": "46:12"
+              },
+              {
+                "pos": 4,
+                "nome": "Taina Gutz",
+                "tempo": "47:16"
+              },
+              {
+                "pos": 5,
+                "nome": "Fernanda Lopes Devenzzi",
+                "tempo": "47:34"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/jaragua-night-race-edicao-especial-150-anos-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-movimento-grupo-11.jpg"
+  },
+  "corrida-hupi": {
+    "nome": "Corrida HUPI",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "5 de julho de 2026",
+        "concluintes": 662,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "concluintes": 465,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Leonardo de Carvalho dos Santos",
+                "tempo": "17:26"
+              },
+              {
+                "pos": 2,
+                "nome": "Richard Glauco José Pereira",
+                "tempo": "18:27"
+              },
+              {
+                "pos": 3,
+                "nome": "Helbert de Oliveira Sousa Lima",
+                "tempo": "18:34"
+              },
+              {
+                "pos": 4,
+                "nome": "Gustavo Felipe de Azevedo Vieira",
+                "tempo": "18:40"
+              },
+              {
+                "pos": 5,
+                "nome": "Anderson Fabio Martins",
+                "tempo": "18:54"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Gabriela Fontes Franca",
+                "tempo": "21:03"
+              },
+              {
+                "pos": 2,
+                "nome": "Mariana Coelho Strutzel",
+                "tempo": "22:07"
+              },
+              {
+                "pos": 3,
+                "nome": "Evelin Carvalho Vieira",
+                "tempo": "23:04"
+              },
+              {
+                "pos": 4,
+                "nome": "Euziane Lambaret Ruiz",
+                "tempo": "23:35"
+              },
+              {
+                "pos": 5,
+                "nome": "Jaqueline Lopes Ceolim",
+                "tempo": "23:55"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "concluintes": 197,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Lucas Simões de Oliveira",
+                "tempo": "31:15"
+              },
+              {
+                "pos": 2,
+                "nome": "Gustavo Henrique Ramos",
+                "tempo": "34:16"
+              },
+              {
+                "pos": 3,
+                "nome": "Dionathan Liszyk",
+                "tempo": "35:16"
+              },
+              {
+                "pos": 4,
+                "nome": "Leonardo Metzger",
+                "tempo": "36:09"
+              },
+              {
+                "pos": 5,
+                "nome": "Rafael Branco",
+                "tempo": "36:42"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Beatriz Neres Orzechowski",
+                "tempo": "37:07"
+              },
+              {
+                "pos": 2,
+                "nome": "Elaine Pauly",
+                "tempo": "44:23"
+              },
+              {
+                "pos": 3,
+                "nome": "Gabriela Azambuja Mendes",
+                "tempo": "45:37"
+              },
+              {
+                "pos": 4,
+                "nome": "Maria Aparecida Massaneiro Bueno",
+                "tempo": "46:34"
+              },
+              {
+                "pos": 5,
+                "nome": "Juliana Aparecida Soares Dalpra",
+                "tempo": "46:51"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/corrida-de-rua-hupi-etapa-joinville-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-asfalto-01.jpg"
+  },
+  "massaranduba-night-run": {
+    "nome": "Massaranduba Night Run",
+    "cidade": "Massaranduba, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "11 de julho de 2026",
+        "concluintes": 145,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Anselmo Maximiliano Ferreira da Costa",
+                "tempo": "17:55"
+              },
+              {
+                "pos": 2,
+                "nome": "Vanderlei Roque Toffoli",
+                "tempo": "20:16"
+              },
+              {
+                "pos": 3,
+                "nome": "Dd Salvador dos Santos Doming",
+                "tempo": "20:44"
+              },
+              {
+                "pos": 4,
+                "nome": "Maycon Alexsander Cisz Coelho",
+                "tempo": "20:53"
+              },
+              {
+                "pos": 5,
+                "nome": "Maikon Sarti Maciel",
+                "tempo": "21:03"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Rafaela Pereira Benevenuto",
+                "tempo": "20:51"
+              },
+              {
+                "pos": 2,
+                "nome": "Ayumi Momoi",
+                "tempo": "22:01"
+              },
+              {
+                "pos": 3,
+                "nome": "Pamela Taise Fagundes Amaro",
+                "tempo": "24:08"
+              },
+              {
+                "pos": 4,
+                "nome": "Adriana Simone Koepsel",
+                "tempo": "24:51"
+              },
+              {
+                "pos": 5,
+                "nome": "Luciana Fagundes Lazarin",
+                "tempo": "25:09"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Jorge Nestor Pereira",
+                "tempo": "38:59"
+              },
+              {
+                "pos": 2,
+                "nome": "Renato de Souza",
+                "tempo": "40:37"
+              },
+              {
+                "pos": 3,
+                "nome": "Cassiano Luis Baader",
+                "tempo": "41:37"
+              },
+              {
+                "pos": 4,
+                "nome": "Elelson Mota Moraes",
+                "tempo": "41:37"
+              },
+              {
+                "pos": 5,
+                "nome": "Edemilson Nitz",
+                "tempo": "44:44"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Luana Domaszak",
+                "tempo": "49:00"
+              },
+              {
+                "pos": 2,
+                "nome": "Barbara Ebert",
+                "tempo": "50:30"
+              },
+              {
+                "pos": 3,
+                "nome": "Monica Krischanski",
+                "tempo": "53:00"
+              },
+              {
+                "pos": 4,
+                "nome": "Sonia Maria Vieira de Quadros",
+                "tempo": "53:53"
+              },
+              {
+                "pos": 5,
+                "nome": "Sara Michele Schumann",
+                "tempo": "54:41"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida (resultado oficial)",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/massaranduba-night-run-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-rua-costas-09.jpg"
+  },
+  "live-run-xp-joinville": {
+    "nome": "Live! Run XP",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "12 de julho de 2026",
+        "concluintes": 866,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "concluintes": 626,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Henzo Luccas Santos Olivera",
+                "tempo": "16:16"
+              },
+              {
+                "pos": 2,
+                "nome": "Vitor Estivalet de Souza",
+                "tempo": "16:58"
+              },
+              {
+                "pos": 3,
+                "nome": "Alex Borsch dos Santos",
+                "tempo": "17:07"
+              },
+              {
+                "pos": 4,
+                "nome": "Djames de Frein",
+                "tempo": "17:48"
+              },
+              {
+                "pos": 5,
+                "nome": "Joclei Benoni da Conceicao Junior",
+                "tempo": "17:56"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Priscila Joly dos Santos",
+                "tempo": "19:02"
+              },
+              {
+                "pos": 2,
+                "nome": "Bianca Vieira Miranda",
+                "tempo": "21:08"
+              },
+              {
+                "pos": 3,
+                "nome": "Ana Letícia Ferreira",
+                "tempo": "21:08"
+              },
+              {
+                "pos": 4,
+                "nome": "Julia Goulart",
+                "tempo": "21:19"
+              },
+              {
+                "pos": 5,
+                "nome": "Laura Widmann",
+                "tempo": "21:32"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Lucas Brandalise",
+                "tempo": "33:58"
+              },
+              {
+                "pos": 2,
+                "nome": "Joao Furmankiewicz",
+                "tempo": "35:31"
+              },
+              {
+                "pos": 3,
+                "nome": "Gabriel de Sa Schmidt",
+                "tempo": "37:15"
+              },
+              {
+                "pos": 4,
+                "nome": "Joel Rodrigues",
+                "tempo": "37:43"
+              },
+              {
+                "pos": 5,
+                "nome": "Alexandre Hermogenes",
+                "tempo": "39:23"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Beatriz Neres Orzechowski",
+                "tempo": "37:11"
+              },
+              {
+                "pos": 2,
+                "nome": "Rafaela Pereira Benevenuto",
+                "tempo": "39:42"
+              },
+              {
+                "pos": 3,
+                "nome": "Sofia Silveira",
+                "tempo": "42:11"
+              },
+              {
+                "pos": 4,
+                "nome": "Andressa Carolina Godoy Polli",
+                "tempo": "42:17"
+              },
+              {
+                "pos": 5,
+                "nome": "Eunice de Moura dos Santos",
+                "tempo": "42:58"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida (resultado oficial)",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/live-run-xp-joinville-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-movimento-grupo-11.jpg"
+  },
+  "corrida-do-colono": {
+    "nome": "Corrida do Colono",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "edicao": "1ª edição",
+        "ano": 2026,
+        "dataExtenso": "18 de julho de 2026",
+        "concluintes": 802,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Wagner Carvalho Cardozo Borges",
+                "tempo": "18:22"
+              },
+              {
+                "pos": 2,
+                "nome": "Arnaldo Franklin da Silva Rosendo",
+                "tempo": "18:38"
+              },
+              {
+                "pos": 3,
+                "nome": "Vitor Girardi",
+                "tempo": "18:49"
+              },
+              {
+                "pos": 4,
+                "nome": "Jean Amaral Lourenco",
+                "tempo": "19:10"
+              },
+              {
+                "pos": 5,
+                "nome": "Dinezio Gabriel de Oliveira",
+                "tempo": "19:30"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Rafaela Pereira Benevenuto",
+                "tempo": "21:41"
+              },
+              {
+                "pos": 2,
+                "nome": "Thamara Alessandra Busarello",
+                "tempo": "22:12"
+              },
+              {
+                "pos": 3,
+                "nome": "Ana Leticia Ferreira Vilela",
+                "tempo": "23:45"
+              },
+              {
+                "pos": 4,
+                "nome": "Gisleine Regina Stuckel",
+                "tempo": "24:14"
+              },
+              {
+                "pos": 5,
+                "nome": "Katia Cristina Cardoso",
+                "tempo": "24:27"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/1-corrida-do-colono-sociedade-rio-da-prata-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-grupo-04.jpg"
+  },
+  "circuito-angeloni": {
+    "nome": "Circuito Angeloni",
+    "cidade": "Jaraguá do Sul, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "19 de julho de 2026",
+        "concluintes": 407,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Vitor Bueno de Oliveira",
+                "tempo": "15:10"
+              },
+              {
+                "pos": 2,
+                "nome": "Lucas Simões de Oliveira",
+                "tempo": "15:10"
+              },
+              {
+                "pos": 3,
+                "nome": "Eduardo Pereira Maia",
+                "tempo": "15:49"
+              },
+              {
+                "pos": 4,
+                "nome": "Junior Trindade",
+                "tempo": "15:59"
+              },
+              {
+                "pos": 5,
+                "nome": "Willian Muraro da Silva",
+                "tempo": "16:09"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Simone Ponte Ferraz",
+                "tempo": "17:28"
+              },
+              {
+                "pos": 2,
+                "nome": "Nayara Santana de Oliveira Borges",
+                "tempo": "17:55"
+              },
+              {
+                "pos": 3,
+                "nome": "Lêda Maira Batista",
+                "tempo": "18:53"
+              },
+              {
+                "pos": 4,
+                "nome": "Maria da Aparecida Fernandes",
+                "tempo": "19:00"
+              },
+              {
+                "pos": 5,
+                "nome": "Mainara Cabral Barichello",
+                "tempo": "20:54"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Pablo Bertotti da Rosa",
+                "tempo": "32:51"
+              },
+              {
+                "pos": 2,
+                "nome": "Antonio Marcos Teixeira Carneiro",
+                "tempo": "33:39"
+              },
+              {
+                "pos": 3,
+                "nome": "Gabriel Cidral",
+                "tempo": "34:48"
+              },
+              {
+                "pos": 4,
+                "nome": "Welinton Felipe da Silva",
+                "tempo": "35:13"
+              },
+              {
+                "pos": 5,
+                "nome": "Eduardo Adona da Silva",
+                "tempo": "35:15"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Carla de Almeida",
+                "tempo": "38:20"
+              },
+              {
+                "pos": 2,
+                "nome": "Rafaela Pereira Benevenuto",
+                "tempo": "39:43"
+              },
+              {
+                "pos": 3,
+                "nome": "Suzete Antonieta Lizote Terres",
+                "tempo": "41:10"
+              },
+              {
+                "pos": 4,
+                "nome": "Marcia Carlos Andre",
+                "tempo": "43:52"
+              },
+              {
+                "pos": 5,
+                "nome": "Cintia Teixeira Preve",
+                "tempo": "45:03"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida (resultado oficial)",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/circuito-angeloni-jaragua-do-sul-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-multidao-06.jpg"
+  },
+  "runfest-cidade-das-aguas": {
+    "nome": "RunFest Cidade das Águas",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "19 de julho de 2026",
+        "concluintes": 326,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "concluintes": 247,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Richard Glauco José Pereira",
+                "tempo": "18:13"
+              },
+              {
+                "pos": 2,
+                "nome": "Hueliton Matheus Pffo",
+                "tempo": "18:15"
+              },
+              {
+                "pos": 3,
+                "nome": "Weverton Luiz Lopes",
+                "tempo": "18:23"
+              },
+              {
+                "pos": 4,
+                "nome": "Werner Augusto.s",
+                "tempo": "18:14"
+              },
+              {
+                "pos": 5,
+                "nome": "Rafael Santos dos Santos",
+                "tempo": "18:24"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Andrea Silva do Amaral",
+                "tempo": "21:58"
+              },
+              {
+                "pos": 2,
+                "nome": "Sharlene Maria dos Santos",
+                "tempo": "23:26"
+              },
+              {
+                "pos": 3,
+                "nome": "Debora Quintiliano Pinheiro",
+                "tempo": "24:18"
+              },
+              {
+                "pos": 4,
+                "nome": "Camila Machado",
+                "tempo": "24:27"
+              },
+              {
+                "pos": 5,
+                "nome": "Barbara Brito",
+                "tempo": "24:22"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Vitor Estivalet de Souza",
+                "tempo": "34:53"
+              },
+              {
+                "pos": 2,
+                "nome": "Romildo Goncalves",
+                "tempo": "36:44"
+              },
+              {
+                "pos": 3,
+                "nome": "Joel Rodrigues",
+                "tempo": "37:04"
+              },
+              {
+                "pos": 4,
+                "nome": "Bento Gomes de Goveia",
+                "tempo": "38:06"
+              },
+              {
+                "pos": 5,
+                "nome": "Johnny Antonio dos Santos",
+                "tempo": "38:26"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Graciele dos Reis",
+                "tempo": "41:21"
+              },
+              {
+                "pos": 2,
+                "nome": "Julia Cristina Broilo Xavier",
+                "tempo": "43:34"
+              },
+              {
+                "pos": 3,
+                "nome": "Mileidi Andriele Ferreira Ll",
+                "tempo": "44:45"
+              },
+              {
+                "pos": 4,
+                "nome": "Thayna Caldas Silva",
+                "tempo": "45:08"
+              },
+              {
+                "pos": 5,
+                "nome": "Evelin Carvalho Vieira",
+                "tempo": "45:21"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida (resultado oficial)",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/runfest-cidade-das-aguas-joinville-sc-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-asfalto-03.jpg"
+  },
+  "menegotti-run-together": {
+    "nome": "Menegotti Run Together",
+    "cidade": "Jaraguá do Sul, SC",
+    "edicoes": [
+      {
+        "edicao": "2ª edição",
+        "ano": 2026,
+        "dataExtenso": "2 de agosto de 2026",
+        "concluintes": 1151,
+        "distancias": [
+          {
+            "distancia": "3 km",
+            "podiumMasc": [
+              {
+                "pos": 4,
+                "nome": "Ademir Alcantara da Silva",
+                "tempo": "6:46"
+              },
+              {
+                "pos": 5,
+                "nome": "Caio Henrique Wirth Paz",
+                "tempo": "6:49"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Silvana Aparecida Cagnini Fideles",
+                "tempo": "7:49"
+              },
+              {
+                "pos": 2,
+                "nome": "Kamila Melo Mendonça",
+                "tempo": "8:33"
+              },
+              {
+                "pos": 3,
+                "nome": "Vanessa Rodrigues",
+                "tempo": "8:35"
+              },
+              {
+                "pos": 4,
+                "nome": "Sarha Beatriz Hernachi",
+                "tempo": "8:46"
+              },
+              {
+                "pos": 5,
+                "nome": "Elysane Bielecki Feltrin",
+                "tempo": "9:18"
+              }
+            ],
+            "nota": "No masculino, os três primeiros colocados não foram localizados nas fontes consultadas; a lista pública disponível começa no 4º lugar."
+          },
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Diego Aparecido Municardi",
+                "tempo": "17:16"
+              },
+              {
+                "pos": 2,
+                "nome": "Nicolas Dias",
+                "tempo": "17:44"
+              },
+              {
+                "pos": 3,
+                "nome": "Mateus Lima",
+                "tempo": "18:07"
+              },
+              {
+                "pos": 4,
+                "nome": "Joclei Junior",
+                "tempo": "18:20"
+              },
+              {
+                "pos": 5,
+                "nome": "Israel Elias Bonfim dos Santos",
+                "tempo": "18:24"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Franciele Schmid",
+                "tempo": "20:11"
+              },
+              {
+                "pos": 2,
+                "nome": "Aritusa Mendes de Farias Peggau",
+                "tempo": "21:30"
+              },
+              {
+                "pos": 3,
+                "nome": "Shirley Kreutzfeld",
+                "tempo": "21:50"
+              },
+              {
+                "pos": 4,
+                "nome": "Dandara Ribas",
+                "tempo": "21:54"
+              },
+              {
+                "pos": 5,
+                "nome": "Francieli Schotten Simchak",
+                "tempo": "22:27"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Herbert Schroder Neto",
+                "tempo": "35:57"
+              },
+              {
+                "pos": 2,
+                "nome": "Jorge Nestor Pereira",
+                "tempo": "36:18"
+              },
+              {
+                "pos": 3,
+                "nome": "Vanderlei Pereira",
+                "tempo": "36:25"
+              },
+              {
+                "pos": 4,
+                "nome": "Leomar Vaz Ferreira",
+                "tempo": "37:49"
+              },
+              {
+                "pos": 5,
+                "nome": "Helbert de Oliveira Sousa Lima",
+                "tempo": "37:53"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Ayumi Momoi",
+                "tempo": "44:29"
+              },
+              {
+                "pos": 2,
+                "nome": "Joice Silveira Buzzi",
+                "tempo": "44:34"
+              },
+              {
+                "pos": 3,
+                "nome": "Layane Cecilia Malisseski Ribeiro",
+                "tempo": "44:52"
+              },
+              {
+                "pos": 4,
+                "nome": "Ana Cristina Tiborski Fernandes",
+                "tempo": "45:32"
+              },
+              {
+                "pos": 5,
+                "nome": "Andreia Cristina Jacobi",
+                "tempo": "45:59"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida, fonte oficial OpenResults/Super Crono",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/2-menegotti-run-together-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-movimento-grupo-11.jpg"
+  },
+  "circuito-unimed-joinville": {
+    "nome": "Circuito de Corridas Unimed",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "2 de agosto de 2026",
+        "concluintes": 1009,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "concluintes": 745,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Vitor Estivalet de Souza",
+                "tempo": "16:51"
+              },
+              {
+                "pos": 2,
+                "nome": "Vitor Girardi",
+                "tempo": "17:00"
+              },
+              {
+                "pos": 3,
+                "nome": "Rafael Santos dos Santos",
+                "tempo": "19:01"
+              },
+              {
+                "pos": 4,
+                "nome": "Dinezio Gabriel de Oliveira",
+                "tempo": "17:22"
+              },
+              {
+                "pos": 5,
+                "nome": "Sidnei dos Santos Costa Junior",
+                "tempo": "17:54"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Gisleine Regina Stuckel",
+                "tempo": "20:39"
+              },
+              {
+                "pos": 2,
+                "nome": "Gabriela Azambuja Mendes",
+                "tempo": "23:13"
+              },
+              {
+                "pos": 3,
+                "nome": "Fernanda de Sousa Furtado",
+                "tempo": "21:26"
+              },
+              {
+                "pos": 4,
+                "nome": "Izabel Moreira Magalhães",
+                "tempo": "21:48"
+              },
+              {
+                "pos": 5,
+                "nome": "Caroline Teixeira Russi",
+                "tempo": "22:07"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "concluintes": 238,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Marco Aurelio Mazutti",
+                "tempo": "35:52"
+              },
+              {
+                "pos": 2,
+                "nome": "Eduardo Luis Merizio",
+                "tempo": "37:09"
+              },
+              {
+                "pos": 3,
+                "nome": "Vinicius Siqueira Seifert",
+                "tempo": "37:18"
+              },
+              {
+                "pos": 4,
+                "nome": "Dom Atleta",
+                "tempo": "37:25"
+              },
+              {
+                "pos": 5,
+                "nome": "Willians Maicon Carvalho Costa",
+                "tempo": "37:50"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Mirian Eich Theisen",
+                "tempo": "45:25"
+              },
+              {
+                "pos": 2,
+                "nome": "Rachel Gomes",
+                "tempo": "46:00"
+              },
+              {
+                "pos": 3,
+                "nome": "Maria Aparecida Schmitz Borges",
+                "tempo": "47:37"
+              },
+              {
+                "pos": 4,
+                "nome": "Debora Orgecoski dos Reis",
+                "tempo": "47:58"
+              },
+              {
+                "pos": 5,
+                "nome": "Paula Saggin",
+                "tempo": "47:41"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida (resultado oficial)",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/circuito-unimed-joinville-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-asfalto-01.jpg"
+  },
+  "corrida-tigre-85-anos": {
+    "nome": "Corrida Tigre 85 Anos",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "16 de agosto de 2026",
+        "concluintes": 498,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "concluintes": 394,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Vitor Estivalet de Souza",
+                "tempo": "18:23"
+              },
+              {
+                "pos": 2,
+                "nome": "Richard Glauco José Pereira",
+                "tempo": "18:44"
+              },
+              {
+                "pos": 3,
+                "nome": "Vinicius de Souza Delfino",
+                "tempo": "18:57"
+              },
+              {
+                "pos": 4,
+                "nome": "Luiz Fernando Chaves de Oliveira",
+                "tempo": "19:19"
+              },
+              {
+                "pos": 5,
+                "nome": "Felipe Cardoso Costa",
+                "tempo": "19:37"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Sharlene dos Santos",
+                "tempo": "23:45"
+              },
+              {
+                "pos": 2,
+                "nome": "Katia Cristina Cardoso",
+                "tempo": "23:55"
+              },
+              {
+                "pos": 3,
+                "nome": "Babi Barbara Ferreira da Silva",
+                "tempo": "24:30"
+              },
+              {
+                "pos": 4,
+                "nome": "Debora Quintiliano Pinheiro",
+                "tempo": "25:09"
+              },
+              {
+                "pos": 5,
+                "nome": "Vera Lucia Cordeiro",
+                "tempo": "25:30"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "concluintes": 104,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Gabriel Schmitz Ferreira",
+                "tempo": "35:45"
+              },
+              {
+                "pos": 2,
+                "nome": "Jose Leonardo",
+                "tempo": "36:50"
+              },
+              {
+                "pos": 3,
+                "nome": "Bento Gomes de Goveia",
+                "tempo": "37:14"
+              },
+              {
+                "pos": 4,
+                "nome": "Romildo Goncalves",
+                "tempo": "38:10"
+              },
+              {
+                "pos": 5,
+                "nome": "Reginaldo de Souza",
+                "tempo": "38:19"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Mari Faust",
+                "tempo": "45:50"
+              },
+              {
+                "pos": 2,
+                "nome": "Maria Aparecida Massaneiro Bueno",
+                "tempo": "46:51"
+              },
+              {
+                "pos": 3,
+                "nome": "Thayna Caldas Silva",
+                "tempo": "47:04"
+              },
+              {
+                "pos": 4,
+                "nome": "Edineia Vendramini Vidal",
+                "tempo": "48:11"
+              },
+              {
+                "pos": 5,
+                "nome": "Rosimari Possamai Kukla",
+                "tempo": "48:18"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/corrida-tigre-85-anos-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-aerea-rua-02.jpg"
+  },
+  "circuito-banco-do-brasil": {
+    "nome": "Circuito Banco do Brasil",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "23 de agosto de 2026",
+        "concluintes": 881,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "concluintes": 722,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Vitor Girardi",
+                "tempo": "17:19"
+              },
+              {
+                "pos": 2,
+                "nome": "Kaue Floriano",
+                "tempo": "18:23"
+              },
+              {
+                "pos": 3,
+                "nome": "Lucas Gomes",
+                "tempo": "18:37"
+              },
+              {
+                "pos": 4,
+                "nome": "Jeverson Machado",
+                "tempo": "18:42"
+              },
+              {
+                "pos": 5,
+                "nome": "Anderson Fabio Martins",
+                "tempo": "19:01"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Julia Cristina Broilo Xavier",
+                "tempo": "20:19"
+              },
+              {
+                "pos": 2,
+                "nome": "Bruna Rodrigues",
+                "tempo": "21:23"
+              },
+              {
+                "pos": 3,
+                "nome": "Aritusa Peggau",
+                "tempo": "21:45"
+              },
+              {
+                "pos": 4,
+                "nome": "Izabel Moreira Magalhães",
+                "tempo": "22:26"
+              },
+              {
+                "pos": 5,
+                "nome": "Josiane Dalva da Silva",
+                "tempo": "23:11"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "concluintes": 157,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Vitor Estivalet",
+                "tempo": "35:39"
+              },
+              {
+                "pos": 2,
+                "nome": "Joel Rodrigues",
+                "tempo": "37:09"
+              },
+              {
+                "pos": 3,
+                "nome": "Rogerio Horn Martins Junior",
+                "tempo": "39:16"
+              },
+              {
+                "pos": 4,
+                "nome": "Jonas Claudino Marcelino",
+                "tempo": "39:31"
+              },
+              {
+                "pos": 5,
+                "nome": "Felipe Araújo Carvalho",
+                "tempo": "40:41"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Julia Borges Schaldach",
+                "tempo": "44:14"
+              },
+              {
+                "pos": 2,
+                "nome": "Mirian Theisen",
+                "tempo": "46:07"
+              },
+              {
+                "pos": 3,
+                "nome": "Candice Rodrigues",
+                "tempo": "49:41"
+              },
+              {
+                "pos": 4,
+                "nome": "Fernanda Jahn",
+                "tempo": "50:15"
+              },
+              {
+                "pos": 5,
+                "nome": "Lesani Zerwes Becker",
+                "tempo": "51:16"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/circuito-banco-do-brasil-2026-joinville"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-grupo-04.jpg"
+  },
+  "corrida-senhor-bom-jesus": {
+    "nome": "Corrida com o Senhor Bom Jesus",
+    "cidade": "Guaramirim, SC",
+    "edicoes": [
+      {
+        "edicao": "2ª edição",
+        "ano": 2026,
+        "dataExtenso": "23 de agosto de 2026",
+        "concluintes": 857,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "concluintes": 655,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Lucas Brandalise",
+                "tempo": "15:31"
+              },
+              {
+                "pos": 2,
+                "nome": "Benedito de Souza Carvalho Neto",
+                "tempo": "15:37"
+              },
+              {
+                "pos": 3,
+                "nome": "Jurandyr Couto Junior",
+                "tempo": "16:02"
+              },
+              {
+                "pos": 4,
+                "nome": "Adilson Alves Dolberth",
+                "tempo": "16:11"
+              },
+              {
+                "pos": 5,
+                "nome": "Junior Guimaraes",
+                "tempo": "16:11"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Fabricia Stedille",
+                "tempo": "18:04"
+              },
+              {
+                "pos": 2,
+                "nome": "Simone Nascimento",
+                "tempo": "18:24"
+              },
+              {
+                "pos": 3,
+                "nome": "Lêda Maira Batista",
+                "tempo": "19:49"
+              },
+              {
+                "pos": 4,
+                "nome": "Roseli Kuschinski",
+                "tempo": "20:16"
+              },
+              {
+                "pos": 5,
+                "nome": "Andrea Esteves Fagundes",
+                "tempo": "20:18"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "concluintes": 196,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Lucas Simões de Oliveira",
+                "tempo": "34:04"
+              },
+              {
+                "pos": 2,
+                "nome": "Lucas Andrade",
+                "tempo": "34:15"
+              },
+              {
+                "pos": 3,
+                "nome": "Hailander da Silva",
+                "tempo": "34:39"
+              },
+              {
+                "pos": 4,
+                "nome": "Fabricio de Sousa Dultra",
+                "tempo": "35:03"
+              },
+              {
+                "pos": 5,
+                "nome": "Jorge Nestor Pereira",
+                "tempo": "35:34"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Rafaela Pereira Benevenuto",
+                "tempo": "40:44"
+              },
+              {
+                "pos": 2,
+                "nome": "Rafah Barbara",
+                "tempo": "43:42"
+              },
+              {
+                "pos": 3,
+                "nome": "Silvana Aparecida Cagnini Fideles",
+                "tempo": "44:27"
+              },
+              {
+                "pos": 4,
+                "nome": "Joice Silveira Buzzi",
+                "tempo": "44:50"
+              },
+              {
+                "pos": 5,
+                "nome": "Ana Cristina Tiborski Fernandes",
+                "tempo": "45:06"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida (resultado oficial, via ChipRun)",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/2-corrida-com-o-senhor-bom-jesus-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-asfalto-03.jpg"
+  },
+  "circuito-unimed-jaragua-do-sul": {
+    "nome": "Circuito de Corridas Unimed",
+    "cidade": "Jaraguá do Sul, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "30 de agosto de 2026",
+        "concluintes": 506,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Caio Henrique de Oliveira",
+                "tempo": "17:30"
+              },
+              {
+                "pos": 2,
+                "nome": "Ademir Alcantara da Silva",
+                "tempo": "18:11"
+              },
+              {
+                "pos": 3,
+                "nome": "Gelson Oliveira Carvalho",
+                "tempo": "18:44"
+              },
+              {
+                "pos": 4,
+                "nome": "Lucas Pierdona",
+                "tempo": "18:50"
+              },
+              {
+                "pos": 5,
+                "nome": "Cleiton Eduardo Ramos",
+                "tempo": "19:09"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Lucimari Perin Miretzki",
+                "tempo": "20:00"
+              },
+              {
+                "pos": 2,
+                "nome": "Maira Carolina Cherritte Silva",
+                "tempo": "20:50"
+              },
+              {
+                "pos": 3,
+                "nome": "Silvana Aparecida Cagnini Fideles",
+                "tempo": "21:35"
+              },
+              {
+                "pos": 4,
+                "nome": "Gardania Priscila Pansera",
+                "tempo": "21:38"
+              },
+              {
+                "pos": 5,
+                "nome": "Katia Rayniak Ronchi",
+                "tempo": "23:02"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Hailander da Silva",
+                "tempo": "35:35"
+              },
+              {
+                "pos": 2,
+                "nome": "Lenon Rodrigues de Jesus",
+                "tempo": "36:53"
+              },
+              {
+                "pos": 3,
+                "nome": "Leomar Vaz Ferreira",
+                "tempo": "36:59"
+              },
+              {
+                "pos": 4,
+                "nome": "Rodrigo Schwalbe",
+                "tempo": "38:42"
+              },
+              {
+                "pos": 5,
+                "nome": "Jean Carlos de Lima",
+                "tempo": "38:47"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Aldenia Marinho",
+                "tempo": "43:10"
+              },
+              {
+                "pos": 2,
+                "nome": "Camila Buttendorf Hoff",
+                "tempo": "46:03"
+              },
+              {
+                "pos": 3,
+                "nome": "Luana Domaszak",
+                "tempo": "47:18"
+              },
+              {
+                "pos": 4,
+                "nome": "Ludmila Ferreira Ramos Motter",
+                "tempo": "48:13"
+              },
+              {
+                "pos": 5,
+                "nome": "Kethlen Rodrigues Goncalves",
+                "tempo": "49:08"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida (resultado oficial)",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/circuito-unimed-jaragua-do-sul-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-grupo-04.jpg"
+  },
+  "barra-run": {
+    "nome": "Barra Run",
+    "cidade": "Barra Velha, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "13 de setembro de 2026",
+        "concluintes": 502,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Luciano Manfio",
+                "tempo": "16:44"
+              },
+              {
+                "pos": 2,
+                "nome": "Lucas Porciuncula Oliveira",
+                "tempo": "18:15"
+              },
+              {
+                "pos": 3,
+                "nome": "Rafael Soares Cardoso",
+                "tempo": "18:21"
+              },
+              {
+                "pos": 4,
+                "nome": "Erison Silva de Souza",
+                "tempo": "19:01"
+              },
+              {
+                "pos": 5,
+                "nome": "Gabriel Borges",
+                "tempo": "19:15"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Bianca Vieira Miranda",
+                "tempo": "21:26"
+              },
+              {
+                "pos": 2,
+                "nome": "Vanessa Rodrigues P.dos Santos",
+                "tempo": "23:34"
+              },
+              {
+                "pos": 3,
+                "nome": "Andressa Soares Cardoso Ferreira",
+                "tempo": "23:41"
+              },
+              {
+                "pos": 4,
+                "nome": "Mari Ligia Meyer",
+                "tempo": "23:46"
+              },
+              {
+                "pos": 5,
+                "nome": "Suellen Cristina Andre",
+                "tempo": "23:48"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Wagner Carvalho Cardozo Borges",
+                "tempo": "35:50"
+              },
+              {
+                "pos": 2,
+                "nome": "Lenicio de Paula Vieira",
+                "tempo": "36:46"
+              },
+              {
+                "pos": 3,
+                "nome": "Flavio Veber",
+                "tempo": "38:00"
+              },
+              {
+                "pos": 4,
+                "nome": "Eduardo Leal Neto",
+                "tempo": "38:20"
+              },
+              {
+                "pos": 5,
+                "nome": "Bruno Cachone",
+                "tempo": "39:16"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Fernanda Leal Grade",
+                "tempo": "49:07"
+              },
+              {
+                "pos": 2,
+                "nome": "Solange de Fatima Schwirkowski",
+                "tempo": "49:49"
+              },
+              {
+                "pos": 3,
+                "nome": "Rosimari Possamai Kukla",
+                "tempo": "50:19"
+              },
+              {
+                "pos": 4,
+                "nome": "Caroline Barros",
+                "tempo": "51:51"
+              },
+              {
+                "pos": 5,
+                "nome": "Patrine Negherbon",
+                "tempo": "51:57"
+              }
+            ]
+          },
+          {
+            "distancia": "16 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Ale Oscar Alejandro Cordoba",
+                "tempo": "1:05:42"
+              },
+              {
+                "pos": 2,
+                "nome": "Arnaldo Franklin da Silva Rosendo",
+                "tempo": "1:05:53"
+              },
+              {
+                "pos": 3,
+                "nome": "Nicolas Souza",
+                "tempo": "1:06:46"
+              },
+              {
+                "pos": 4,
+                "nome": "Joel Rodrigues",
+                "tempo": "1:07:59"
+              },
+              {
+                "pos": 5,
+                "nome": "Luiz Fernando de Freitas",
+                "tempo": "1:09:20"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Crislayne Reinert",
+                "tempo": "1:22:07"
+              },
+              {
+                "pos": 2,
+                "nome": "Cleide Martins",
+                "tempo": "1:23:26"
+              },
+              {
+                "pos": 3,
+                "nome": "Rachel Gomes",
+                "tempo": "1:24:33"
+              },
+              {
+                "pos": 4,
+                "nome": "Sueli Tristao da Costa",
+                "tempo": "1:27:31"
+              },
+              {
+                "pos": 5,
+                "nome": "Simeia Zampoli de Paula",
+                "tempo": "1:27:54"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida (resultado oficial, via Mais Sport)",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/barra-run-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-ponte-multidao-10.jpg"
+  },
+  "desafio-drogaria-catarinense": {
+    "nome": "Desafio Drogaria Catarinense",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "edicao": "4ª edição",
+        "ano": 2026,
+        "dataExtenso": "19 de setembro de 2026",
+        "concluintes": 1186,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "concluintes": 995,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Lucas Vinicius Martins",
+                "tempo": "16:46"
+              },
+              {
+                "pos": 2,
+                "nome": "Joao Paulo Vieira",
+                "tempo": "16:52"
+              },
+              {
+                "pos": 3,
+                "nome": "Leonardo de Carvalho dos Santos",
+                "tempo": "17:01"
+              },
+              {
+                "pos": 4,
+                "nome": "Danilson Postal",
+                "tempo": "17:07"
+              },
+              {
+                "pos": 5,
+                "nome": "Nicolas Alvaro Francelino de Souza",
+                "tempo": "17:08"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Juliana de Souza",
+                "tempo": "19:12"
+              },
+              {
+                "pos": 2,
+                "nome": "Thamara Alessandra Busarello",
+                "tempo": "19:55"
+              },
+              {
+                "pos": 3,
+                "nome": "Bruna dos Reis Macedo Teixeira",
+                "tempo": "21:07"
+              },
+              {
+                "pos": 4,
+                "nome": "Gisleine Regina Stuckel",
+                "tempo": "21:13"
+              },
+              {
+                "pos": 5,
+                "nome": "Julia Goulart",
+                "tempo": "21:17"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "concluintes": 191,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Lucas Brandalise",
+                "tempo": "33:17"
+              },
+              {
+                "pos": 2,
+                "nome": "Luciano Manfio",
+                "tempo": "34:30"
+              },
+              {
+                "pos": 3,
+                "nome": "Gabriel Cidral Correia",
+                "tempo": "35:42"
+              },
+              {
+                "pos": 4,
+                "nome": "Dinezio Gabriel de Oliveira",
+                "tempo": "36:33"
+              },
+              {
+                "pos": 5,
+                "nome": "Djames de Frein",
+                "tempo": "37:14"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Beatriz Neres",
+                "tempo": "38:48"
+              },
+              {
+                "pos": 2,
+                "nome": "Rafaela Pereira Benevenuto",
+                "tempo": "41:12"
+              },
+              {
+                "pos": 3,
+                "nome": "Jaqueline Cristina Ramos Martins",
+                "tempo": "44:21"
+              },
+              {
+                "pos": 4,
+                "nome": "Roseli dos Santos",
+                "tempo": "44:30"
+              },
+              {
+                "pos": 5,
+                "nome": "Rafaela Barbara da Silva",
+                "tempo": "45:04"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/4-desafio-drogaria-catarinense-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-aerea-colorida-07.jpg"
+  },
+  "live-run-xp-jaragua-do-sul": {
+    "nome": "Live! Run XP",
+    "cidade": "Jaraguá do Sul, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "27 de setembro de 2026",
+        "concluintes": 1041,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Lucas Vinicius Martins",
+                "tempo": "16:44"
+              },
+              {
+                "pos": 2,
+                "nome": "Joelsio Pereira",
+                "tempo": "16:57"
+              },
+              {
+                "pos": 3,
+                "nome": "Vitor Jose Souza e Souza",
+                "tempo": "16:58"
+              },
+              {
+                "pos": 4,
+                "nome": "Joclei Benoni da Conceicao Junior",
+                "tempo": "16:59"
+              },
+              {
+                "pos": 5,
+                "nome": "Diego Aparecido Municardi",
+                "tempo": "17:05"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Simone Ponte Ferraz",
+                "tempo": "17:04"
+              },
+              {
+                "pos": 2,
+                "nome": "Carla Caterina Zimmermann",
+                "tempo": "17:15"
+              },
+              {
+                "pos": 3,
+                "nome": "Lêda Maira Batista",
+                "tempo": "19:48"
+              },
+              {
+                "pos": 4,
+                "nome": "Maria Fernanda Silva Resende",
+                "tempo": "20:23"
+              },
+              {
+                "pos": 5,
+                "nome": "Mainara Cabral Barichello",
+                "tempo": "20:40"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Lucas Simões de Oliveira",
+                "tempo": "32:32"
+              },
+              {
+                "pos": 2,
+                "nome": "Lucas Brandalise",
+                "tempo": "32:58"
+              },
+              {
+                "pos": 3,
+                "nome": "Thales Guimarães",
+                "tempo": "33:54"
+              },
+              {
+                "pos": 4,
+                "nome": "Wagner Carvalho",
+                "tempo": "34:52"
+              },
+              {
+                "pos": 5,
+                "nome": "Rafael Corrêa",
+                "tempo": "35:08"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Priscila Joly",
+                "tempo": "39:08"
+              },
+              {
+                "pos": 2,
+                "nome": "Rafaela Pereira Benevenuto",
+                "tempo": "40:30"
+              },
+              {
+                "pos": 3,
+                "nome": "Isabella de Bona",
+                "tempo": "40:55"
+              },
+              {
+                "pos": 4,
+                "nome": "Silvana Aparecida Cagnini",
+                "tempo": "44:00"
+              },
+              {
+                "pos": 5,
+                "nome": "Sthefany Ayumi Momoi",
+                "tempo": "44:05"
+              }
+            ],
+            "nota": "Há uma divergência na fonte entre a posição geral por sexo e a marcação de faixa etária (FGRL) para a 4ª e a 5ª colocadas do geral feminino; a ordem abaixo segue a posição geral da classificação lida."
+          }
+        ],
+        "fonteNome": "Cupons de Corrida (resultado oficial)",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/live-run-xp-jaragua-do-sul-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-aerea-grupo-08.jpg"
+  },
+  "sports-run": {
+    "nome": "Sports + Run",
+    "cidade": "Jaraguá do Sul, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "11 de outubro de 2026",
+        "concluintes": 674,
+        "distancias": [
+          {
+            "distancia": "3 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Ronald de Carvalho Correa",
+                "tempo": "11:34"
+              },
+              {
+                "pos": 2,
+                "nome": "Kaynan Henrique da Silva Ropelato",
+                "tempo": "11:49"
+              },
+              {
+                "pos": 3,
+                "nome": "Gabriel Barbosa de Lima Pitter Varela",
+                "tempo": "12:10"
+              },
+              {
+                "pos": 4,
+                "nome": "Andre Luiz Voltolini",
+                "tempo": "12:48"
+              },
+              {
+                "pos": 5,
+                "nome": "Nilvane Lopes Santos",
+                "tempo": "13:29"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Silvana Aparecida Cagnini Fideles",
+                "tempo": "12:58"
+              },
+              {
+                "pos": 2,
+                "nome": "Gardania Priscila Pansera",
+                "tempo": "13:47"
+              },
+              {
+                "pos": 3,
+                "nome": "Mayara Araujo",
+                "tempo": "15:19"
+              },
+              {
+                "pos": 4,
+                "nome": "Carine Micheli Neckel de Souza",
+                "tempo": "15:27"
+              },
+              {
+                "pos": 5,
+                "nome": "Elysane Bielecki Feltrin",
+                "tempo": "15:55"
+              }
+            ]
+          },
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Isac Teles dos Santos",
+                "tempo": "17:55"
+              },
+              {
+                "pos": 2,
+                "nome": "Sidnei Zelinski",
+                "tempo": "17:58"
+              },
+              {
+                "pos": 3,
+                "nome": "Kaiobi Leonardo de Oliveira Neves",
+                "tempo": "18:01"
+              },
+              {
+                "pos": 4,
+                "nome": "Jamir de Souza",
+                "tempo": "18:06"
+              },
+              {
+                "pos": 5,
+                "nome": "Eder Santana",
+                "tempo": "18:08"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Roseli Kuschinski",
+                "tempo": "20:29"
+              },
+              {
+                "pos": 2,
+                "nome": "Sthefany Ayumi Momoi",
+                "tempo": "20:41"
+              },
+              {
+                "pos": 3,
+                "nome": "Aritusa Mendes de Farias Peggau",
+                "tempo": "21:31"
+              },
+              {
+                "pos": 4,
+                "nome": "Drieli Passig da Silva",
+                "tempo": "21:59"
+              },
+              {
+                "pos": 5,
+                "nome": "Dandara Ribas",
+                "tempo": "22:47"
+              }
+            ]
+          },
+          {
+            "distancia": "10 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Hailander da Silva",
+                "tempo": "35:49"
+              },
+              {
+                "pos": 2,
+                "nome": "Herbert Schroder Neto",
+                "tempo": "35:49"
+              },
+              {
+                "pos": 3,
+                "nome": "Tiago Luis de Souza",
+                "tempo": "36:44"
+              },
+              {
+                "pos": 4,
+                "nome": "Rodrigo Rudnik",
+                "tempo": "36:40"
+              },
+              {
+                "pos": 5,
+                "nome": "Adriano Santos Silva",
+                "tempo": "37:57"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Rafaela Benevenutto",
+                "tempo": "42:10"
+              },
+              {
+                "pos": 2,
+                "nome": "Silmara Abreu",
+                "tempo": "49:26"
+              },
+              {
+                "pos": 3,
+                "nome": "Jaqueline Knopf",
+                "tempo": "49:14"
+              },
+              {
+                "pos": 4,
+                "nome": "Gisele Carla Pereira dos Santos",
+                "tempo": "51:05"
+              },
+              {
+                "pos": 5,
+                "nome": "Josie Roberta Klemann",
+                "tempo": "51:21"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Cupons de Corrida (resultado oficial)",
+        "fonteUrl": "https://cuponsdecorrida.com/resultados/sports-run-2026"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-multidao-06.jpg"
+  },
+  "corrida-bombeiros-voluntarios-joinville": {
+    "nome": "Corrida Bombeiros Voluntários",
+    "cidade": "Joinville, SC",
+    "edicoes": [
+      {
+        "edicao": "6ª edição",
+        "ano": 2026,
+        "dataExtenso": "15 de novembro de 2026",
+        "concluintes": 1974,
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "concluintes": 1563,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Vitor Estivalet de Souza",
+                "tempo": "00:16:54"
+              },
+              {
+                "pos": 2,
+                "nome": "Vitor Jr. Marques",
+                "tempo": "00:16:57"
+              },
+              {
+                "pos": 3,
+                "nome": "William Ferrera da Silva",
+                "tempo": "00:16:56"
+              },
+              {
+                "pos": 4,
+                "nome": "Marco Aurelio Mazutti",
+                "tempo": "00:17:22"
+              },
+              {
+                "pos": 5,
+                "nome": "João Vitor dos Santos de Andrade",
+                "tempo": "00:17:33"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Mariana Coelho Strutzel",
+                "tempo": "00:20:50"
+              },
+              {
+                "pos": 2,
+                "nome": "Julia Cristina Broilo Xavier",
+                "tempo": "00:20:57"
+              },
+              {
+                "pos": 3,
+                "nome": "Karina de Sá Rodrigues",
+                "tempo": "00:21:02"
+              },
+              {
+                "pos": 4,
+                "nome": "Andrea Silva do Amaral",
+                "tempo": "00:21:19"
+              },
+              {
+                "pos": 5,
+                "nome": "Marta Cena de Souza De Leão",
+                "tempo": "00:21:30"
+              }
+            ]
+          },
+          {
+            "distancia": "9 km",
+            "concluintes": 411,
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Luciano Manfio",
+                "tempo": "00:30:19"
+              },
+              {
+                "pos": 2,
+                "nome": "Joel Rodrigues",
+                "tempo": "00:31:34"
+              },
+              {
+                "pos": 3,
+                "nome": "Leonardo Henrique Gasperi",
+                "tempo": "00:32:22"
+              },
+              {
+                "pos": 4,
+                "nome": "Eduardo Luís Merizio",
+                "tempo": "00:32:25"
+              },
+              {
+                "pos": 5,
+                "nome": "Lucas Vinicius Martins",
+                "tempo": "00:32:27"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Josiany Pricila Batista Moreira",
+                "tempo": "00:40:16"
+              },
+              {
+                "pos": 2,
+                "nome": "Rachel Gomes",
+                "tempo": "00:40:25"
+              },
+              {
+                "pos": 3,
+                "nome": "Gisleine Regina Stuckel",
+                "tempo": "00:40:50"
+              },
+              {
+                "pos": 4,
+                "nome": "Bruna Yasmin Da Silveira",
+                "tempo": "00:41:00"
+              },
+              {
+                "pos": 5,
+                "nome": "Mari Faust",
+                "tempo": "00:41:22"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "Corpo de Bombeiros Voluntários de Joinville (CBVJ), a partir da cronometragem KM Eventos",
+        "fonteUrl": "https://www.cbvj.org.br/blog/sexta-edicao-da-corrida-de-rua-bate-novo-recorde-de-inscritos/"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-pes-asfalto-01.jpg"
+  },
+  "corrida-ailos-civia-sao-bento-do-sul": {
+    "nome": "Corrida Ailos Civia pela Cooperação",
+    "cidade": "São Bento do Sul, SC",
+    "edicoes": [
+      {
+        "ano": 2026,
+        "dataExtenso": "13 de dezembro de 2026",
+        "concluintes": 529,
+        "notaGeral": "Classificação parcial: faltam a 5ª colocada do geral feminino e os tempos brutos de parte do top 5, não localizados nas fontes consultadas até 16/12/2026.",
+        "distancias": [
+          {
+            "distancia": "5 km",
+            "podiumMasc": [
+              {
+                "pos": 1,
+                "nome": "Joao Vitor Rodachinski",
+                "tempo": "17:08"
+              },
+              {
+                "pos": 2,
+                "nome": "Pedro Arthur Vargas",
+                "tempo": "17:40"
+              },
+              {
+                "pos": 3,
+                "nome": "Vinicius Weber",
+                "tempo": "17:58"
+              },
+              {
+                "pos": 4,
+                "nome": "Diego Buchinger",
+                "tempo": "17:58 (líquido)"
+              },
+              {
+                "pos": 5,
+                "nome": "Estevao Gabriel Sevignani",
+                "tempo": "18:39 (líquido)"
+              }
+            ],
+            "podiumFem": [
+              {
+                "pos": 1,
+                "nome": "Jenifer Laube",
+                "tempo": "20:55"
+              },
+              {
+                "pos": 2,
+                "nome": "Ana Carolina Bail Morais",
+                "tempo": "21:24"
+              },
+              {
+                "pos": 3,
+                "nome": "Taina Kollross",
+                "tempo": "21:48"
+              },
+              {
+                "pos": 4,
+                "nome": "Regiane Piontkewicz",
+                "tempo": "21:43 (líquido)"
+              }
+            ]
+          }
+        ],
+        "fonteNome": "ChipRun, via OpenResults (resultado oficial)",
+        "fonteUrl": "https://openresults.run/evento/2026-corrida-ailos-civia-pela-cooperacao-edicao-sao-bento-do-sul/"
+      }
+    ],
+    "imagem": "imagens/eventos/_banco-fotos-historico/corrida-aerea-colorida-07.jpg"
+  }
+}

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- LGPD + Consent Mode v2: consentimento do Google Analytics comeca negado
+     e so passa a concedido apos o aceite (cookies). Roda ANTES da tag do GA
+     injetada pelo Netlify. Nao adicionar a tag do GA aqui. -->
+<script>/* PaceFly Consent Mode v2 */window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});(function(){try{if(localStorage.getItem('pf_cookie_consent')==='accepted'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}})();gtag('set',{'send_page_view':false});</script>
+<script src="assets/consent.js" defer></script>
+<title>Histórico da prova | PaceFly</title>
+<meta name="description" content="Resultados e edições anteriores desta prova: concluintes e campeões por distância.">
+<!-- Canonical definido dinamicamente por pfCanonical() dentro de pfSEO (assets/data.js), com o id correto na URL (?id=...). Nao hardcode um canonical estatico aqui, pelo mesmo motivo de evento.html. -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PaceFly">
+<meta property="og:title" content="Histórico da prova | PaceFly">
+<meta property="og:description" content="Resultados e edições anteriores desta prova: concluintes e campeões por distância.">
+<meta property="og:url" content="https://pacefly.com.br/historico-prova.html">
+<meta property="og:image" content="https://pacefly.com.br/imagens/eventos/_padrao/imagem.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Histórico da prova | PaceFly">
+<meta name="twitter:description" content="Resultados e edições anteriores desta prova: concluintes e campeões por distância.">
+<meta name="twitter:image" content="https://pacefly.com.br/imagens/eventos/_padrao/imagem.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html#top" class="brand"><img src="assets/PaceFly_Logo_Oficial.png" alt="PaceFly - Você voando nas pistas"></a>
+    <nav class="menu" id="menu">
+      <a href="index.html#calendario">Calendário</a>
+      <a href="index.html#dicas">Dicas</a>
+      <a href="index.html#noticias">Notícias</a>
+      <a href="rankings.html" class="nav-rk">Ranking<span class="nav-rk-dot"></span></a>
+      <a href="historico.html">Histórico</a>
+      <a href="index.html#assessoria">Assessoria</a>
+      <a href="index.html#assessoria" class="btn btn-azul">Quero começar</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="histConteudo"></main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="foot-logo"><img src="assets/PaceFly_Logo_Oficial.png" alt="PaceFly"></span>
+        <p class="desc">Movimento, confiança e comunidade. O ponto de encontro dos corredores de Joinville e do norte de Santa Catarina.</p>
+      </div>
+      <div>
+        <h4>Conteúdo</h4>
+        <ul>
+          <li><a href="index.html#calendario">Calendário</a></li>
+          <li><a href="index.html#dicas">Dicas</a></li>
+          <li><a href="index.html#noticias">Notícias</a></li>
+          <li><a href="historico.html">Histórico de provas</a></li>
+          <li><a href="index.html#assessoria">Assessoria</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>PaceFly</h4>
+        <ul>
+          <li><a href="index.html#top">Sobre nós</a></li>
+          <li><a href="index.html#assessoria">Assessoria</a></li>
+          <li><a href="mailto:contato@pacefly.com.br">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="mailto:contato@pacefly.com.br">contato@pacefly.com.br</a></li>
+          <li><span>Joinville, SC</span></li>
+        </ul>
+        <div class="social">
+          <a href="index.html#top" aria-label="Instagram">IG</a>
+          <a href="index.html#top" aria-label="Strava">St</a>
+          <a href="index.html#top" aria-label="YouTube">Yt</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 PaceFly. Todos os direitos reservados.</span>
+      <span>pacefly.com.br</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/data.js?v=20261212-1"></script>
+<script>
+  const burger=document.getElementById('burger'), menu=document.getElementById('menu');
+  burger.addEventListener('click',()=>menu.classList.toggle('open'));
+
+  const I={
+    doc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h8l4 4V20a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1Z"/><path d="M13.5 3.7V8h4.3M8 12.5h8M8 16h5"/></svg>',
+    info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8v.2"/></svg>',
+    pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.2 7-11a7 7 0 0 0-14 0c0 5.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>',
+    flag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4M6 4h11l-2 3.5L17 11H6"/></svg>',
+    calmini:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 9h16M8 3v4M16 3v4"/></svg>',
+    trofeu:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Z"/><path d="M8 5H5a3 3 0 0 0 3 5M16 5h3a3 3 0 0 1-3 5"/><path d="M12 13v3m-3 4h6m-3 0v-4"/></svg>',
+    alerta:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 2.5 20h19L12 3.5Z"/><path d="M12 10v4.2M12 17.3v.2"/></svg>'
+  };
+
+  const heroDefault="https://pacefly.com.br/imagens/eventos/_padrao/imagem.jpg";
+
+  let jaMediu=false;
+  function medir(rotulo,url){ if(jaMediu) return; jaMediu=true; pfPageView(rotulo,url); }
+
+  function naoEncontrado(){
+    document.getElementById('histConteudo').innerHTML=`<section class="wrap" style="padding:90px 0;text-align:center"><h1>Histórico não encontrado</h1><p style="color:var(--cinza-cl);margin:14px 0 26px">Não temos ainda um histórico cadastrado para esta prova.</p><a class="btn btn-azul" href="historico.html">Ver todas as provas com histórico</a></section>`;
+    medir(document.title, location.href);
+  }
+
+  async function render(){
+    const id=new URLSearchParams(location.search).get('id');
+    const [historicoMapa, evs]=await Promise.all([
+      fetch('assets/historico.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():{};}).catch(function(){return {};}),
+      pfLista('eventos', window.PACEFLY_EVENTOS||[]).catch(function(){return [];})
+    ]);
+    const hist=id?historicoMapa[id]:null;
+    const alvo=document.getElementById('histConteudo');
+    if(!hist || !hist.edicoes || !hist.edicoes.length){
+      naoEncontrado();
+      return;
+    }
+
+    const edicoes=hist.edicoes.slice().sort(function(a,b){return (b.ano||0)-(a.ano||0);});
+    const maisRecente=edicoes[0];
+    const cidadeCurta=(hist.cidade||'').replace(/,\s*SC$/i,'');
+    const histUrl='https://pacefly.com.br/historico-prova.html?id='+encodeURIComponent(id);
+    const heroImagem=hist.imagem||heroDefault;
+
+    // Prova ao vivo no calendário com o mesmo historicoId, se houver, para o link de ida e volta.
+    const provaAtual=evs.find(function(e){return e.historicoId===id;});
+
+    const seoTitulo=hist.nome+' em '+cidadeCurta+': resultados e edições anteriores | PaceFly';
+    const seoDescricao='Confira concluintes e campeões das edições já realizadas de '+hist.nome+' em '+cidadeCurta+', com '+edicoes.length+' edição'+(edicoes.length>1?'ões':'')+' registrada'+(edicoes.length>1?'s':'')+' no site.';
+    window.pfSEO({
+      title: seoTitulo,
+      description: seoDescricao,
+      url: histUrl,
+      image: heroImagem,
+      type: 'article'
+    });
+    medir('Histórico | '+hist.nome, histUrl);
+
+    function podioLinhas(lista){
+      if(!lista || !lista.length) return '<p class="empty-note">Não divulgado publicamente.</p>';
+      return lista.map(function(p){
+        const cls='m'+Math.min(p.pos,5);
+        return `<div class="podio-row"><span class="medal ${cls}">${p.pos}</span><span class="nome">${p.nome}</span><span class="tempo">${p.tempo||''}</span></div>`;
+      }).join('');
+    }
+
+    const cardsEdicoes=edicoes.map(function(ed){
+      const distRows=(ed.distancias||[]).map(function(d){
+        const notaDist=d.nota?`<div class="aviso">${I.info}<span>${d.nota}</span></div>`:'';
+        const concluintesDist=d.concluintes?' · '+d.concluintes+' concluintes':'';
+        const temPodio=(d.podiumMasc&&d.podiumMasc.length)||(d.podiumFem&&d.podiumFem.length);
+        const colunas=temPodio?`
+                <div class="podio-cols">
+                  <div class="podio">
+                    <h4>Masculino</h4>
+                    ${podioLinhas(d.podiumMasc)}
+                  </div>
+                  <div class="podio">
+                    <h4>Feminino</h4>
+                    ${podioLinhas(d.podiumFem)}
+                  </div>
+                </div>`:'';
+        return `
+              <div class="res-dist">
+                <h3>${d.distancia}${concluintesDist}</h3>
+                ${colunas}
+                ${notaDist}
+              </div>`;
+      }).join('');
+
+      const concluintesTxt=ed.concluintes?(ed.concluintesAproximado?'cerca de ':'')+ed.concluintes:'';
+      const notaGeral=ed.notaGeral?`<div class="aviso">${I.info}<span>${ed.notaGeral}</span></div>`:'';
+      const extraoficialNota=ed.extraoficial?`<div class="aviso">${I.alerta}<span>${ed.extraoficialNota||'Classificação extraoficial, sujeita a ajuste pela organização.'}</span></div>`:'';
+      const fonte=ed.fonteUrl?`<p class="side-obs" style="margin-top:12px">Fonte: ${ed.fonteUrl?`<a href="${ed.fonteUrl}" target="_blank" rel="noopener">${ed.fonteNome||'página oficial da prova'}</a>`:(ed.fonteNome||'')}</p>`:(ed.fonteNome?`<p class="side-obs" style="margin-top:12px">Fonte: ${ed.fonteNome}</p>`:'');
+      const noticiaLink=ed.noticiaId?`<div style="margin-top:14px"><a class="btn btn-ghost" href="noticia.html?id=${encodeURIComponent(ed.noticiaId)}">Ler a notícia completa desta edição</a></div>`:'';
+
+      return `
+            <div class="ev-card">
+              <h2>${I.trofeu} ${ed.edicao||('Edição '+ed.ano)}</h2>
+              <div class="info-rows">
+                <div class="info-row"><span class="k">Data</span><span class="v">${ed.dataExtenso||ed.ano}</span></div>
+                ${concluintesTxt?`<div class="info-row"><span class="k">Concluintes</span><span class="v">${concluintesTxt}</span></div>`:''}
+              </div>
+              ${extraoficialNota}
+              ${notaGeral}
+              <div style="margin-top:22px">
+                ${distRows}
+              </div>
+              ${fonte}
+              ${noticiaLink}
+            </div>`;
+    }).join('');
+
+    const linkProvaAtual=provaAtual?`<a class="btn btn-azul" href="prova/${provaAtual.id}">Ver a próxima edição no calendário</a>`:'';
+
+    alvo.innerHTML=`
+      <section class="ev-hero">
+        <div class="ev-hero-bg"><img ${pfImg('eventos',id,heroImagem)} alt=""></div>
+        <div class="wrap ev-hero-inner">
+          <div class="breadcrumb"><a href="index.html#top">Início</a> › <a href="historico.html">Histórico de provas</a> › <span>${hist.nome}</span></div>
+          <div class="ev-badges">
+            <span class="ev-badge">${hist.cidade||''}</span>
+            <span class="ev-badge">${edicoes.length} edição${edicoes.length>1?'ões':''} registrada${edicoes.length>1?'s':''}</span>
+          </div>
+          <h1>${hist.nome} em ${cidadeCurta}</h1>
+          <div class="ev-hero-cta">
+            ${linkProvaAtual}
+            <a class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.35)" href="historico.html">Ver outras provas com histórico</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="ev-body">
+        <div class="wrap ev-grid">
+          <div class="ev-main">
+            ${cardsEdicoes}
+          </div>
+          <aside class="ev-side">
+            <div class="side-card">
+              <div class="status-line status-aberta-txt">Resultados</div>
+              <div class="valor" style="font-size:1.15rem">${maisRecente.dataExtenso||maisRecente.ano}</div>
+              <div class="side-mini">
+                <div class="row">${I.pin}<div><b>${hist.cidade||''}</b><span>Cidade</span></div></div>
+                <div class="row">${I.flag}<div><b>${edicoes.length}</b><span>Edição${edicoes.length>1?'ões':''} registrada${edicoes.length>1?'s':''}</span></div></div>
+              </div>
+              ${provaAtual?`<a class="btn btn-azul" href="prova/${provaAtual.id}">Ver próxima edição</a>`:''}
+              <p class="side-obs">Dados de concluintes e campeões reunidos a partir da divulgação oficial de cada prova. Confira sempre a fonte indicada em cada edição.</p>
+            </div>
+          </aside>
+        </div>
+      </div>`;
+  }
+  render().catch(function(){ naoEncontrado(); });
+</script>
+<script src="assets/ui.js"></script>
+</body>
+</html>

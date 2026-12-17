@@ -80,12 +80,26 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdro
 /* Calendario */
 #calendario{background:var(--off)}
 .cal-filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.cal-filtros-sel{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.cal-filtros-sel select{padding:12px 15px;border:1.5px solid var(--linha);border-radius:11px;font-family:inherit;font-size:.92rem;color:var(--preto);background:#fff;cursor:pointer;flex:1;min-width:140px;transition:.15s}
+.cal-filtros-sel select:focus{outline:none;border-color:var(--azul);box-shadow:0 0 0 3px rgba(0,87,184,.12)}
 .cal-busca{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
 .cal-busca input,.cal-busca select{padding:12px 15px;border:1.5px solid var(--linha);border-radius:11px;font-family:inherit;font-size:.92rem;color:var(--preto);background:#fff;transition:.15s}
 .cal-busca input{flex:1;min-width:240px}
 .cal-busca select{cursor:pointer;min-width:170px}
 .cal-busca input:focus,.cal-busca select:focus{outline:none;border-color:var(--azul);box-shadow:0 0 0 3px rgba(0,87,184,.12)}
-@media(max-width:560px){.cal-busca input,.cal-busca select{width:100%;flex:none;min-width:0}}
+@media(max-width:560px){
+  .cal-busca input,.cal-busca select{width:100%;flex:none;min-width:0}
+  .cal-filtros-sel{flex-wrap:nowrap;gap:6px}
+  .cal-filtros-sel select{min-width:0;padding:10px 6px;font-size:.72rem;text-align:left;border-radius:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  /* Ano e distância têm poucos caracteres possíveis (ex: "2027", "10 km"),
+     por isso podem ficar mais estreitos. Mês varia mais (de "Maio" a
+     "Fevereiro") e fica no meio. Cidade é quem tem os nomes mais longos
+     (ex: "São Francisco do Sul, SC"), por isso recebe a maior fatia. */
+  .cal-filtros-sel #calPeriodo{flex:1}
+  .cal-filtros-sel #calDist{flex:0.85}
+  .cal-filtros-sel #calCidade{flex:1.5}
+}
 .chip{padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--linha);font-weight:600;font-size:.85rem;cursor:pointer;color:var(--cinza);transition:.15s;font-family:inherit}
 .chip:hover{border-color:var(--azul);color:var(--azul)}
 .chip.on{background:var(--azul);color:#fff;border-color:var(--azul)}
@@ -240,6 +254,7 @@ footer ul a:hover{color:var(--amarelo)}
 .podio-row{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:11px;background:var(--off);margin-bottom:8px}
 .medal{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.85rem;color:#fff}
 .m1{background:#e0a900}.m2{background:#9aa4ae}.m3{background:#b06a34}
+.medal.m4,.medal.m5{background:#c7ccd1}
 .podio-row .nome{flex:1;font-weight:600;color:var(--preto);font-size:.92rem}
 .podio-row .tempo{font-variant-numeric:tabular-nums;font-weight:700;color:var(--azul);font-size:.92rem}
 .hist-table{width:100%;border-collapse:collapse;font-size:.92rem}

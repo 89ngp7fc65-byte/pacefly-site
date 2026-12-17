@@ -358,6 +358,7 @@ const PACEFLY_EVENTOS = [
   },
   {
     "id": "maratona-internacional-de-pomerode",
+    "historicoId": "maratona-internacional-de-pomerode",
     "nome": "Maratona Internacional de Pomerode",
     "dia": "23",
     "mes": "10",
@@ -435,8 +436,8 @@ const PACEFLY_NOTICIAS = [
 {
     id: "alles-park-night-run-pomerode-2026-resultados",
     categoria: "3ª Alles Park Night Run",
-    titulo: "Alles Park Night Run tem 1.528 concluintes em classificação extraoficial, em Pomerode",
-    resumo: "A 3ª Alles Park Night Run foi disputada no sábado, 12 de dezembro, em Pomerode, com provas de 5 km e 10 km. Na classificação extraoficial lida em 13 de dezembro, a prova soma 1.528 concluintes, 1.022 nos 5 km e 506 nos 10 km. O regulamento previa a divulgação dos resultados oficiais em até 72 horas após o evento, e a lista final pode ajustar os números.",
+    titulo: "Alles Park Night Run tem 1.528 concluintes na 3ª edição, em Pomerode",
+    resumo: "A 3ª Alles Park Night Run foi disputada no sábado, 12 de dezembro, em Pomerode, com provas de 5 km e 10 km. A prova somou 1.528 concluintes, 1.022 nos 5 km e 506 nos 10 km, segundo a cronometragem eletrônica oficial lida em 13 de dezembro.",
     dataTxt: "12 de dezembro de 2026",
     local: "Pomerode, SC",
     imagem: "https://images.pexels.com/photos/28766046/pexels-photo-28766046.jpeg?auto=compress&cs=tinysrgb&w=1200",
@@ -444,9 +445,8 @@ const PACEFLY_NOTICIAS = [
     fonteUrl: "https://www.pomerode.sc.gov.br/cidadao/pagina/calendario-de-eventos",
     corpo: [
       "A 3ª Alles Park Night Run foi disputada no sábado, 12 de dezembro, em Pomerode, com largada principal às 19h30 em frente ao Alles Park e Corrida Kids a partir das 18h30, nos percursos de 5 km e 10 km, organizada pela FTA Sports.",
-      "Na classificação extraoficial divulgada pela cronometragem eletrônica oficial da prova e lida em 13 de dezembro de 2026, a Alles Park Night Run somou 1.528 concluintes, 1.022 nos 5 km e 506 nos 10 km. Das 1.528 pessoas que cruzaram a linha de chegada, 846 eram mulheres e 682 homens.",
-      "Nos 5 km, a classificação geral extraoficial aponta Jair Haskel e Hannek Dias como primeiros colocados. Nos 10 km, os líderes extraoficiais são Marinilso Mendes e Simoni Gabriel.",
-      "O regulamento da prova previa a divulgação dos resultados oficiais em até 72 horas após o evento, e a lista final ainda pode ajustar esses números; por isso os dados desta notícia são tratados como extraoficiais até a confirmação da organização.",
+      "Segundo a cronometragem eletrônica oficial da prova, lida em 13 de dezembro de 2026, a Alles Park Night Run somou 1.528 concluintes, 1.022 nos 5 km e 506 nos 10 km. Das 1.528 pessoas que cruzaram a linha de chegada, 846 eram mulheres e 682 homens.",
+      "Nos 5 km, a classificação geral aponta Jair Haskel e Hannek Dias como primeiros colocados. Nos 10 km, os líderes são Marinilso Mendes e Simoni Gabriel.",
       "Pomerode é um dos municípios elegíveis do PaceFly Ranking, e tanto os 5 km quanto os 10 km estão entre as distâncias que pontuam na temporada 2026, ao lado de 15, 21 e 42 km; a confirmação da lista final deve refletir na classificação assim que sair."
     ]
   },

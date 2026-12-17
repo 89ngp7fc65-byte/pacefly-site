@@ -1,0 +1,49 @@
+Banco de fotos — Histórico de Provas (pacefly.com.br)
+
+O que é esta pasta
+-------------------
+Fotos genéricas de corrida de rua (sempre cenas de PROVA: largada, pelotão, pernas/pés
+em movimento, vista aérea de rua cheia de corredores), usadas como imagem de capa dos
+cards da página de Histórico de Provas (historico.html) e da página de cada prova
+(historico-prova.html), sempre que a prova ainda não tem foto própria salva em
+site\imagens\eventos\<id-da-prova>\imagem.jpg.
+
+Critério de escolha (siga isso ao trocar ou adicionar fotos)
+--------------------------------------------------------------
+1. Sempre corrida de rua EM PROVA (largada, pelotão correndo, pés/pernas em movimento
+   numa rua ou prova, vista aérea de multidão correndo). Nunca treino solo, academia,
+   alongamento, hidratação, comida ou ilustração de lesão — isso é assunto de outro
+   banco (o de conteúdo de Instagram, em D:\Backup PaceFly\_banco_de_fotos).
+2. Sempre na horizontal (paisagem). Nunca foto vertical — os cards do site são
+   sempre mais largos que altos.
+3. De preferência, sem rosto em destaque: dê preferência a fotos de pernas/pés, fotos
+   aéreas de multidão (rosto pequeno demais para identificar) ou corredores vistos de
+   costas/em movimento (borrão). Evite fotos com um rosto próximo, nítido e olhando
+   para a câmera — mesmo que seja de um desconhecido, a ideia é que a foto sirva pra
+   qualquer prova, sem parecer retrato de alguém específico.
+4. Sem marca de patrocinador específico muito evidente no banner/arco de largada
+   (evite fotos onde dá pra ler claramente o nome de uma prova ou marca de outro
+   lugar — pode confundir, já que a mesma foto é reaproveitada em provas diferentes
+   da PaceFly).
+
+Como funciona a escolha automática
+------------------------------------
+O arquivo site\assets\historico.json tem um campo "imagem" em cada prova, apontando
+para um arquivo desta pasta (ex.: "imagens/eventos/_banco-fotos-historico/corrida-pes-asfalto-01.jpg").
+A escolha de qual foto vai em qual prova é feita uma vez (de forma determinística, sem
+repetir a mesma foto em duas provas vizinhas na lista), não é sorteada a cada
+visita da página.
+
+Como atualizar
+----------------
+1. Para trocar o conjunto de fotos: apague ou adicione arquivos .jpg aqui (mantenha
+   os critérios acima) e peça para o Claude rodar de novo a distribuição das fotos
+   pelas provas em historico.json.
+2. Para dar uma foto própria e específica a UMA prova (photo real da prova, do
+   gestor ou dos participantes): isso não mexe nesta pasta — continua sendo em
+   site\imagens\eventos\<id-da-prova>\imagem.jpg, exatamente como já funciona para
+   dicas e notícias. Essa foto própria tem prioridade sobre a foto genérica daqui.
+
+Fotos atuais (12/2026): 11 fotos, baixadas do Unsplash (uso livre, sem marca
+d'água, sem necessidade de atribuição), redimensionadas para no máximo 1200px de
+largura para manter o site rápido.

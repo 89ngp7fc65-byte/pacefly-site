@@ -1,0 +1,10 @@
+Foto padrao usada no banner de qualquer prova que ainda nao tem foto
+propria (pasta site/imagens/eventos/<id>/imagem.jpg vazia), tanto na
+pagina da prova quanto no preview de compartilhamento (WhatsApp,
+Facebook) e no card de busca do Google.
+
+Para trocar, salve aqui como: imagem.jpg (1200x800 px) e peca para
+o Claude rodar scripts/gerar_paginas_evento.bat de novo (precisa
+regerar as paginas estaticas das provas para o preview de
+compartilhamento pegar a troca; so trocar o arquivo nao e
+suficiente para isso, diferente da foto propria de cada prova).
