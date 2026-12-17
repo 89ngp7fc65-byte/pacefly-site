@@ -18,8 +18,32 @@
   var CHAVE = 'pf_cookie_consent';
   var LINK_POLITICA = 'privacidade.html';
 
-  function ler() { try { return localStorage.getItem(CHAVE); } catch (e) { return null; } }
-  function gravar(v) { try { localStorage.setItem(CHAVE, v); } catch (e) {} }
+  /* ler()/gravar(): tenta localStorage primeiro; se o navegador bloquear
+     (modo privado, config. de privacidade, extensao de bloqueio etc. —
+     nesse caso localStorage.setItem lanca erro, silenciosamente ignorado
+     antes), cai para um cookie proprio. Sem esse reforco, a escolha do
+     visitante as vezes nao era salva de jeito nenhum e o banner voltava a
+     aparecer a cada navegacao (toda vez que ele clicava num link do rodape
+     ou na logo), mesmo ja tendo clicado em Aceitar/Recusar antes. */
+  function lerCookie() {
+    var m = document.cookie.match(new RegExp('(?:^|; )' + CHAVE + '=([^;]*)'));
+    return m ? decodeURIComponent(m[1]) : null;
+  }
+  function gravarCookie(v) {
+    try {
+      var exp = new Date();
+      exp.setFullYear(exp.getFullYear() + 1);
+      document.cookie = CHAVE + '=' + encodeURIComponent(v) + '; expires=' + exp.toUTCString() + '; path=/; SameSite=Lax';
+    } catch (e) {}
+  }
+  function ler() {
+    try { var v = localStorage.getItem(CHAVE); if (v) { return v; } } catch (e) {}
+    return lerCookie();
+  }
+  function gravar(v) {
+    try { localStorage.setItem(CHAVE, v); } catch (e) {}
+    gravarCookie(v);
+  }
 
   function apagarCookiesGA() {
     var nomes = ['_ga', '_ga_' + GA_ID.replace('G-', ''), '_gid', '_gat'];
