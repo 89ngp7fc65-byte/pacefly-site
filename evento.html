@@ -132,6 +132,7 @@
     const alvo=document.getElementById('evConteudo');
     if(!ev){
       alvo.innerHTML=`<section class="wrap" style="padding:90px 0;text-align:center"><h1>Evento não encontrado</h1><p style="color:var(--cinza-cl);margin:14px 0 26px">O evento que você procura pode ter saído do calendário.</p><a class="btn btn-azul" href="index.html#calendario">Voltar ao calendário</a></section>`;
+      pfNoIndex();
       medir(document.title, location.href);
       return;
     }
@@ -179,8 +180,8 @@
        assets/historico.json com PELO MENOS DUAS edições registradas (a
        partir da segunda prova existente com o histórico cadastrado;
        com uma edição só, ainda não há "histórico" a mostrar). O link
-       aponta direto para a prova equivalente em historico-prova.html,
-       nunca para a página inicial do histórico. */
+       aponta direto para a página permanente da prova em /historico/<id>
+       (desde 19/12/2026), nunca para a página inicial do histórico. */
     const histEntrada=ev.historicoId?(historicoMapa[ev.historicoId]||null):null;
     const historicoCard=(histEntrada && histEntrada.edicoes && histEntrada.edicoes.length>=2) ? (function(){
       const edOrdenadas=histEntrada.edicoes.slice().sort(function(a,b){return (b.ano||0)-(a.ano||0);});
@@ -200,7 +201,7 @@
                 <div class="info-row"><span class="k">${ultima.edicao||('Edição '+ultima.ano)}</span><span class="v">${ultima.concluintes?ultima.concluintes+' concluintes':''}</span></div>
               </div>
               ${resumoVencedores?`<div class="camp-wrap"><span class="camp-titulo">Campeões</span>${resumoVencedores}</div>`:''}
-              <div style="margin-top:16px"><a class="btn btn-ghost" href="historico-prova.html?id=${encodeURIComponent(ev.historicoId)}">Ver histórico completo da prova</a></div>
+              <div style="margin-top:16px"><a class="btn btn-ghost" href="/historico/${encodeURIComponent(ev.historicoId)}">Ver histórico completo da prova</a></div>
             </div>`;
     })() : '';
 

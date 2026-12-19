@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  <!-- GERADO AUTOMATICAMENTE por scripts/gerar_sitemap.py em 2026-12-16.
+  <!-- GERADO AUTOMATICAMENTE por scripts/gerar_sitemap.py em 2026-12-19.
        Nao edite a mao: rode o gerar_sitemap.bat depois de mexer
        nos arrays de assets/data.js. -->
 
@@ -21,7 +21,7 @@
     <priority>0.9</priority>
   </url>
 
-  <!-- HISTORICO DE PROVAS (hub; paginas historico-prova.html?id=X ainda nao tem URL propria, mesmo esquema de evento.html antes de 12/12/2026) -->
+  <!-- HISTORICO DE PROVAS (hub; cada prova tem URL propria /historico/<id> desde 19/12/2026, ver secao no fim) -->
   <url>
     <loc>https://pacefly.com.br/historico.html</loc>
     <lastmod>2026-12-16</lastmod>
@@ -90,5 +90,42 @@
   <url><loc>https://pacefly.com.br/prova/maratona-internacional-de-floripa-2027</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://pacefly.com.br/prova/maratona-internacional-de-pomerode</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://pacefly.com.br/prova/3a-corrida-da-guarda-municipal-2027</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+
+  <!-- HISTORICO POR PROVA (gerado de assets/historico.json, URL /historico/<id>) -->
+  <url><loc>https://pacefly.com.br/historico/night-run-natal-jaragua</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/alles-park-night-run-pomerode</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/maratona-de-joinville</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/crevisc-em-movimento</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/corrida-matriz-sao-judas-tadeu</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/meia-maratona-piracity</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/corrida-speed-life-run</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/circuito-marias-run</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/gutbrau-oktober-run</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/corrida-bombeiros-voluntarios-sao-francisco-do-sul</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/maratona-internacional-de-pomerode</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/ho-ho-run</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/corrida-proma</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/corrida-matriz-oxford</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/meia-maratona-quiriri</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/corrida-do-8-bpm</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/jaragua-night-race</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/corrida-hupi</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/massaranduba-night-run</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/live-run-xp-joinville</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/corrida-do-colono</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/circuito-angeloni</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/runfest-cidade-das-aguas</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/menegotti-run-together</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/circuito-unimed-joinville</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/corrida-tigre-85-anos</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/circuito-banco-do-brasil</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/corrida-senhor-bom-jesus</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/circuito-unimed-jaragua-do-sul</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/barra-run</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/desafio-drogaria-catarinense</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/live-run-xp-jaragua-do-sul</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/sports-run</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/corrida-bombeiros-voluntarios-joinville</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pacefly.com.br/historico/corrida-ailos-civia-sao-bento-do-sul</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 
 </urlset>

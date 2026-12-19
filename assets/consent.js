@@ -11,7 +11,13 @@
    localStorage['pf_cookie_consent'] = 'accepted' | 'rejected'.
    Enquanto nao houver escolha (ou se for recusada), o consentimento
    fica negado: o GA4 so recebe sinais anonimos sem cookie (ping de
-   modelagem do Consent Mode), nunca usa _ga/_ga_V8G0SJSVRF.
+   modelagem do Consent Mode), nunca usa _ga/_ga_V8G0SJSVRF. Num site do
+   porte da PaceFly esses sinais nao aparecem nos relatorios (a modelagem
+   do GA4 exige volume minimo diario), por isso o GA4 subconta a audiencia:
+   o numero real vem do contador sem cookies (fim deste arquivo) e do
+   Search Console.
+
+   Aceitar NAO recarrega a pagina desde 19/12/2026 (ver aceitar()).
 */
 (function () {
   var GA_ID = 'G-V8G0SJSVRF';
@@ -76,14 +82,45 @@
     } catch (e) {}
   }
 
+  /* Ultimo page_view desta carga de pagina, se ja saiu (com consentimento
+     negado, ou seja, como sinal sem cookie). Paginas com send_page_view:false
+     (evento, prova, historico, noticia, dica) mandam o page_view manualmente
+     via pfPageView quando o conteudo termina de montar; as demais mandam o
+     automatico do gtag('config') injetado pelo Netlify. Devolve os
+     parametros a reenviar, ou null se a pagina ainda nao contou a visita
+     (nesse caso o pfPageView vai sair depois, ja com consentimento). */
+  function pageViewParaReenviar() {
+    var dl = window.dataLayer || [];
+    var autoDesligado = false, ultimoManual = null;
+    for (var i = 0; i < dl.length; i++) {
+      var a = dl[i];
+      if (!a) { continue; }
+      if (a[0] === 'set' && a[1] && a[1].send_page_view === false) { autoDesligado = true; }
+      if (a[0] === 'event' && a[1] === 'page_view') { ultimoManual = a[2] || {}; }
+    }
+    if (autoDesligado) { return ultimoManual; }
+    return { page_title: document.title, page_location: location.href };
+  }
+
   function aceitar() {
     gravar('accepted');
     concederConsentimento();
     esconder();
-    /* Recarrega a pagina: o script do <head> ja le o consentimento salvo e
-       concede o Consent Mode antes da tag do GA (injetada pelo Netlify)
-       inicializar nessa nova carga. So acontece uma vez, no clique em Aceitar. */
-    location.reload();
+    /* Desde 19/12/2026 nao recarrega mais a pagina. O Consent Mode foi feito
+       para isso: depois do gtag('consent','update',granted) o GA passa a
+       gravar cookies nesta mesma pagina. So falta contar a visita atual com
+       consentimento, reenviando o page_view com a origem original da visita
+       (document.referrer e a URL com UTM), que se perderia num reload. */
+    try {
+      var pv = pageViewParaReenviar();
+      if (pv && typeof gtag === 'function') {
+        var params = {};
+        for (var k in pv) { if (Object.prototype.hasOwnProperty.call(pv, k)) { params[k] = pv[k]; } }
+        params.page_location = params.page_location || location.href;
+        if (document.referrer) { params.page_referrer = document.referrer; }
+        gtag('event', 'page_view', params);
+      }
+    } catch (e) {}
   }
 
   function recusar() {
@@ -119,8 +156,8 @@
     el.setAttribute('aria-label', 'Aviso de cookies');
     el.innerHTML =
       '<div class="pf-ck-in">' +
-      '<p>Usamos cookies do Google Analytics para medir a audiência e melhorar o site. ' +
-      'Você escolhe: o Analytics só é ativado se você aceitar. ' +
+      '<p>Usamos cookies do Google Analytics para entender como o site é usado. ' +
+      'Você escolhe: esses cookies só são gravados se você aceitar. ' +
       'Saiba mais na <a href="' + LINK_POLITICA + '">Política de Privacidade</a>.</p>' +
       '<div class="pf-ck-bts">' +
       '<button id="pf-ck-nao" type="button">Recusar</button>' +
@@ -152,7 +189,33 @@
 
   window.pfCookies = { reabrir: montarBanner, aceitar: aceitar, recusar: recusar };
 
+  /* ---- Contador de visitas sem cookies (Cloudflare Web Analytics) ----
+     Desde 19/12/2026. Independe do banner: nao grava cookie nem
+     localStorage e nao cria identificador do visitante, so conta visitas e
+     paginas de forma agregada (base legal: legitimo interesse, declarado na
+     privacidade.html). Por isso carrega para todo mundo e mostra a audiencia
+     real, enquanto o GA4 so enxerga quem aceita os cookies.
+     Token: painel da Cloudflare > Web Analytics > site pacefly.com.br >
+     "Manage site" > trecho JS, valor de "token". Vazio = contador desligado.
+     So roda no dominio publicado (testes no localhost nao contam visita). */
+  var CF_BEACON_TOKEN = '';
+
+  function carregarContador() {
+    try {
+      if (!CF_BEACON_TOKEN) { return; }
+      var host = location.hostname;
+      if (host !== 'pacefly.com.br' && !/\.pacefly\.com\.br$/.test(host)) { return; }
+      if (document.querySelector('script[data-cf-beacon]')) { return; }
+      var s = document.createElement('script');
+      s.defer = true;
+      s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+      s.setAttribute('data-cf-beacon', JSON.stringify({ token: CF_BEACON_TOKEN }));
+      document.head.appendChild(s);
+    } catch (e) {}
+  }
+
   function iniciar() {
+    carregarContador();
     linkRodape();
     if (ler() === null) { montarBanner(); }
   }

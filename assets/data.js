@@ -873,6 +873,23 @@ function pfPageView(rotulo, url) {
   } catch (e) {}
 }
 
+/* pfNoIndex(): marca a pagina atual como "noindex" para buscadores.
+   Usada nos estados de "conteudo nao encontrado" (evento, dica, noticia,
+   historico de prova): a pagina responde 200 (e um site estatico, nao da
+   pra devolver um 404 de verdade so com JS), mas sem isso o conteudo que
+   sobra e so um titulo + link, o que o Google As vezes classifica como
+   "Soft 404" e deixa a pagina indexada por engano. Adicionado em
+   17/12/2026 apos relatorio do Search Console (31 paginas em Soft 404). */
+function pfNoIndex() {
+  try {
+    if (document.querySelector('meta[name="robots"]')) { return; }
+    var m = document.createElement('meta');
+    m.name = 'robots';
+    m.content = 'noindex';
+    document.head.appendChild(m);
+  } catch (e) {}
+}
+
 if (typeof window !== "undefined") {
   window.pfTexto = pfTexto;
   window.pfAplicar = pfAplicar;
@@ -886,4 +903,5 @@ if (typeof window !== "undefined") {
   window.pfSEO = pfSEO;
   window.pfJSONLD = pfJSONLD;
   window.pfPageView = pfPageView;
+  window.pfNoIndex = pfNoIndex;
 }

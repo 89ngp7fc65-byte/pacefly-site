@@ -116,6 +116,7 @@
 
   function naoEncontrado(){
     document.getElementById('histConteudo').innerHTML=`<section class="wrap" style="padding:90px 0;text-align:center"><h1>Histórico não encontrado</h1><p style="color:var(--cinza-cl);margin:14px 0 26px">Não temos ainda um histórico cadastrado para esta prova.</p><a class="btn btn-azul" href="historico.html">Ver todas as provas com histórico</a></section>`;
+    pfNoIndex();
     medir(document.title, location.href);
   }
 
@@ -135,14 +136,22 @@
     const edicoes=hist.edicoes.slice().sort(function(a,b){return (b.ano||0)-(a.ano||0);});
     const maisRecente=edicoes[0];
     const cidadeCurta=(hist.cidade||'').replace(/,\s*SC$/i,'');
-    const histUrl='https://pacefly.com.br/historico-prova.html?id='+encodeURIComponent(id);
+    // URL definitiva desde 19/12/2026: /historico/<id> (pagina estatica gerada por
+    // scripts/gerar_paginas_historico.py). Mesmo esquema de evento.html -> /prova/<id>.
+    const histUrl='https://pacefly.com.br/historico/'+encodeURIComponent(id);
     const heroImagem=hist.imagem||heroDefault;
 
     // Prova ao vivo no calendário com o mesmo historicoId, se houver, para o link de ida e volta.
     const provaAtual=evs.find(function(e){return e.historicoId===id;});
 
-    const seoTitulo=hist.nome+' em '+cidadeCurta+': resultados e edições anteriores | PaceFly';
-    const seoDescricao='Confira concluintes e campeões das edições já realizadas de '+hist.nome+' em '+cidadeCurta+', com '+edicoes.length+' edição'+(edicoes.length>1?'ões':'')+' registrada'+(edicoes.length>1?'s':'')+' no site.';
+    // Mesma formula de scripts/gerar_paginas_historico.py (titulo_seo/descricao_seo):
+    // se mudar uma, mude a outra.
+    const anoRecente=maisRecente.ano||'';
+    const tokensCidade=cidadeCurta.toLowerCase().split(/\s+/).filter(function(t){return t && ['do','da','de','dos','das','sul','são','sao'].indexOf(t)<0;});
+    const cidadeNoNome=tokensCidade.length===0 || tokensCidade.every(function(t){return hist.nome.toLowerCase().indexOf(t)>=0;});
+    const nomeComCidade=cidadeNoNome?hist.nome:(hist.nome+' '+cidadeCurta);
+    const seoTitulo=nomeComCidade+': resultados '+anoRecente+' e próxima edição | PaceFly';
+    const seoDescricao='Campeões e concluintes da '+hist.nome+' '+anoRecente+' em '+cidadeCurta+(edicoes.length>1?', com '+edicoes.length+' edições registradas':'')+'. Veja também quando é a próxima edição.';
     window.pfSEO({
       title: seoTitulo,
       description: seoDescricao,
@@ -207,7 +216,7 @@
             </div>`;
     }).join('');
 
-    const linkProvaAtual=provaAtual?`<a class="btn btn-azul" href="prova/${provaAtual.id}">Ver a próxima edição no calendário</a>`:'';
+    const linkProvaAtual=provaAtual?`<a class="btn btn-azul" href="/prova/${provaAtual.id}">Ver a próxima edição no calendário</a>`:`<a class="btn btn-azul" href="/index.html#calendario">Ver calendário de provas</a>`;
 
     alvo.innerHTML=`
       <section class="ev-hero">
@@ -239,7 +248,7 @@
                 <div class="row">${I.pin}<div><b>${hist.cidade||''}</b><span>Cidade</span></div></div>
                 <div class="row">${I.flag}<div><b>${edicoes.length}</b><span>Edição${edicoes.length>1?'ões':''} registrada${edicoes.length>1?'s':''}</span></div></div>
               </div>
-              ${provaAtual?`<a class="btn btn-azul" href="prova/${provaAtual.id}">Ver próxima edição</a>`:''}
+              ${provaAtual?`<a class="btn btn-azul" href="/prova/${provaAtual.id}">Ver próxima edição</a>`:`<p class="side-obs" style="margin-top:14px"><b>Próxima edição:</b> a data ainda não foi divulgada pela organização. Assim que sair, ela entra no calendário da PaceFly.</p><a class="btn btn-azul" href="/index.html#calendario">Ver calendário de provas</a><a class="btn btn-ghost" style="margin-top:8px" href="https://www.instagram.com/paceflyrunning" target="_blank" rel="noopener">Siga @paceflyrunning</a>`}
               <p class="side-obs">Dados de concluintes e campeões reunidos a partir da divulgação oficial de cada prova. Confira sempre a fonte indicada em cada edição.</p>
             </div>
           </aside>

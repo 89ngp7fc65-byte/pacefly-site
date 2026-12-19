@@ -156,7 +156,7 @@
       cidadesVisiveis.push(cidade);
       const linhas=provas.map(function(it){
         return `
-        <a class="hist-linha" href="historico-prova.html?id=${encodeURIComponent(it.id)}">
+        <a class="hist-linha" href="/historico/${encodeURIComponent(it.id)}">
           <span class="hist-linha-nome">${it.nome}</span>
           <span class="hist-linha-dist">${distOrdenadas(it.distancias).join(' · ')}</span>
           <span class="hist-linha-seta">&rarr;</span>

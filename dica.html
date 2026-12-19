@@ -108,6 +108,7 @@
     const alvo=document.getElementById('dicaConteudo');
     if(!d){
       alvo.innerHTML=`<section class="wrap" style="padding:90px 0;text-align:center"><h1>Dica não encontrada</h1><p style="color:var(--cinza-cl);margin:14px 0 26px">Este conteúdo pode ter sido movido.</p><a class="btn btn-azul" href="index.html#dicas">Ver todas as dicas</a></section>`;
+      pfNoIndex();
       medir(document.title, location.href);
       return;
     }

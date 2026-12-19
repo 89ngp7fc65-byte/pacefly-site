@@ -1,3 +1,40 @@
+# >>> BLOCO GERADO por scripts/gerar_paginas_historico.py (nao editar a mao: rode o .bat) >>>
+# Atualizado em 2026-12-19. Ordem importa: o Netlify usa a primeira regra que casar.
+# Todas com 301! (forcado), senao um arquivo existente no caminho impede o redirect.
+
+# Provas que sairam do calendario -> pagina permanente de historico (scripts/mapa_eventos_historico.json)
+/prova/2a-night-run-natal-jaragua    /historico/night-run-natal-jaragua    301!
+/prova/3a-alles-park-night-run-pomerode    /historico/alles-park-night-run-pomerode    301!
+/prova/barra-run-barra-velha    /historico/barra-run    301!
+/prova/circuito-banco-do-brasil-joinville    /historico/circuito-banco-do-brasil    301!
+/prova/circuito-unimed-jaragua-do-sul    /historico/circuito-unimed-jaragua-do-sul    301!
+/prova/corrida-ailos-civia-sao-bento-do-sul-2026    /historico/corrida-ailos-civia-sao-bento-do-sul    301!
+/prova/corrida-bombeiros-joinville    /historico/corrida-bombeiros-voluntarios-joinville    301!
+/prova/corrida-bombeiros-sao-francisco-do-sul    /historico/corrida-bombeiros-voluntarios-sao-francisco-do-sul    301!
+/prova/corrida-matriz-oxford-sao-bento    /historico/corrida-matriz-oxford    301!
+/prova/corrida-proma-jaragua-do-sul    /historico/corrida-proma    301!
+/prova/corrida-senhor-bom-jesus-guaramirim    /historico/corrida-senhor-bom-jesus    301!
+/prova/corrida-speed-life-run-barra-velha    /historico/corrida-speed-life-run    301!
+/prova/gutbrau-oktober-run-joinville    /historico/gutbrau-oktober-run    301!
+/prova/ho-ho-run-joinville    /historico/ho-ho-run    301!
+/prova/live-run-xp-joinville    /historico/live-run-xp-joinville    301!
+/prova/maratona-internacional-pomerode    /prova/maratona-internacional-de-pomerode    301!
+/prova/maratona-joinville-42k    /historico/maratona-de-joinville    301!
+/prova/maratona-joinville-6k    /historico/maratona-de-joinville    301!
+/prova/meia-maratona-piracity-joinville    /historico/meia-maratona-piracity    301!
+/prova/sports-run-jaragua-do-sul    /historico/sports-run    301!
+
+# Provas que sairam do calendario sem historico cadastrado -> lista geral de historico
+/prova/2a-corrida-de-natal-de-brusque    /historico.html    301!
+/prova/corrida-de-natal-coas-park-porto-uniao-2026    /historico.html    301!
+
+# Enderecos antigos com ?id= -> URL definitiva (o Netlify so casa parametro por placeholder)
+/historico-prova.html    id=:id    /historico/:id    301!
+/historico-prova         id=:id    /historico/:id    301!
+/evento.html             id=:id    /prova/:id        301!
+/evento                  id=:id    /prova/:id        301!
+# <<< FIM DO BLOCO GERADO <<<
+
 # Netlify - regras de redirecionamento
 # ---------------------------------------------------------------
 # RANKING LIBERADO EM 30/08/2026.
