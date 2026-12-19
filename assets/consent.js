@@ -198,7 +198,7 @@
      Token: painel da Cloudflare > Web Analytics > site pacefly.com.br >
      "Manage site" > trecho JS, valor de "token". Vazio = contador desligado.
      So roda no dominio publicado (testes no localhost nao contam visita). */
-  var CF_BEACON_TOKEN = '';
+  var CF_BEACON_TOKEN = '25526ca131364e30aabca180c8df222d'; // site pacefly.com.br, conta Cloudflare do gestor (19/12/2026); token publico por natureza
 
   function carregarContador() {
     try {
@@ -207,7 +207,7 @@
       if (host !== 'pacefly.com.br' && !/\.pacefly\.com\.br$/.test(host)) { return; }
       if (document.querySelector('script[data-cf-beacon]')) { return; }
       var s = document.createElement('script');
-      s.defer = true;
+      s.type = 'module'; // igual ao trecho oficial da Cloudflare (module ja e adiado)
       s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
       s.setAttribute('data-cf-beacon', JSON.stringify({ token: CF_BEACON_TOKEN }));
       document.head.appendChild(s);

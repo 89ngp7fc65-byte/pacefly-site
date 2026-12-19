@@ -628,3 +628,35 @@ body.anim .hero.lit h1 span::after{transform:scaleX(1)}
   .hist-linha-dist{display:none}
   .hist-busca{padding:14px 20px;font-size:.92rem}
 }
+
+/* ---- Cabecalho com 8 itens de menu (19/12/2026) ----
+   O item "Historico" entrou no menu em 16/12/2026 e, com o logo no tamanho
+   do topo da pagina (96px), os 8 itens deixaram de caber numa linha:
+   "Ranking", "Em numeros" e "Quero comecar" quebravam em duas linhas ate
+   rolar a pagina (header.scrolled encolhe o logo para 60px e ai cabia).
+   Medido a 1366px: container 1160px, logo 235px, menu precisava de ~986px.
+   Correcao em tres faixas, sem mudar o logo do topo nas telas grandes:
+   - >= 1301px: so menos espaco entre os itens e nada quebra linha;
+   - 1121 a 1300px: logo do topo em 72px e menu um pouco mais compacto
+     (precisa de 1008px medidos; o container e 92% da janela);
+   - 901 a 1120px: nao cabe de jeito nenhum, usa o menu hamburguer, com as
+     mesmas regras do menu mobile (bloco max-width:900px acima).
+   As faixas deixam ~15-20px de folga (testado em quadros de 900 a 1366px):
+   no limite exato a linha quebraria com uma diferenca minima de fonte.
+   Se entrar mais um item no menu, refaca a medicao. */
+@media(min-width:901px){
+  .menu{gap:2px}
+  .menu a{padding:9px 11px;white-space:nowrap}
+}
+@media(min-width:1121px) and (max-width:1300px){
+  .brand img{height:72px}
+  .menu a{padding:8px 8px;font-size:.88rem}
+}
+@media(min-width:901px) and (max-width:1120px){
+  body.menu-open{overflow:hidden}
+  .menu{position:fixed;inset:96px 0 auto 0;flex-direction:column;background:#fff;border-bottom:1px solid var(--linha);display:none;gap:4px;padding:14px 16px 20px;box-shadow:0 18px 40px rgba(16,21,22,.12);animation:menuDrop .22s ease;max-height:calc(100vh - 96px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+  .menu.open{display:flex}
+  .menu a{width:100%;padding:14px 16px;font-size:1.02rem;border-radius:12px;white-space:normal}
+  .menu .btn{margin-top:8px;justify-content:center}
+  .burger{display:flex}
+}
