@@ -52,24 +52,6 @@
 
 const PACEFLY_EVENTOS = [
   {
-    "id": "4a-corrida-de-natal-de-apiuna",
-    "nome": "4ª Corrida de Natal",
-    "dia": "20",
-    "mes": "12",
-    "mesTxt": "DEZ",
-    "ano": 2026,
-    "dataExtenso": "20 de dezembro de 2026",
-    "cidade": "Apiúna, SC",
-    "largada": "Às 6h30",
-    "edicao": "4ª edição",
-    "distancias": ["10 km", "5 km", "Caminhada 3 km"],
-    "descricao": "Quarta edição da Corrida de Natal de Apiúna, com largada às 6h30. Percursos de 10 km e 5 km, além de caminhada de 3 km.",
-    "oficialUrl": "https://www.ticketsports.com.br/e/4%C2%AA+CORRIDA+DE+NATAL+DE+API%C3%9ANA-88216",
-    "prazoInscricaoDia": "06",
-    "prazoInscricaoMes": "12",
-    "prazoInscricaoAno": 2026
-  },
-  {
     "id": "corrida-da-virada-acorde-blumenau",
     "nome": "6ª Corrida da Virada ACORDE",
     "dia": "31",
@@ -416,38 +398,39 @@ const PACEFLY_NOTICIAS = [
     ]
   },
 {
-    id: "night-run-natal-jaragua-2026-resultados",
-    categoria: "2ª Night Run Natal Jaraguá",
-    titulo: "Night Run Natal Jaraguá reúne 825 concluintes em Jaraguá do Sul, com maioria feminina",
-    resumo: "A 2ª Night Run Natal Jaraguá, disputada em Jaraguá do Sul no sábado, 12 de dezembro, fechou com 825 concluintes e maioria de mulheres no pelotão. Nos 5 km, os títulos ficaram com Hellison Elton do Nascimento e Ana Claudia de Moura.",
-    dataTxt: "12 de dezembro de 2026",
-    local: "Jaraguá do Sul, SC",
-    imagem: "https://images.pexels.com/photos/17789396/pexels-photo-17789396.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "Km Eventos e ACORJS (organização da prova)",
-    fonteUrl: "https://eventos.km.esp.br/kmsports/evento/2-night-run-natal-jaragua",
+    id: "corrida-de-natal-apiuna-2026-pedido-de-casamento",
+    categoria: "4ª Corrida de Natal de Apiúna",
+    titulo: "Pedido de casamento no pódio dos 10 km marca a Corrida de Natal de Apiúna",
+    resumo: "A 4ª Corrida de Natal de Apiúna, disputada em 20 de dezembro de 2026, teve uma atleta que terminou em 4º lugar geral feminino nos 10 km e recebeu um pedido de casamento durante o evento. Segundo o Vale Regional, o casal se conheceu por meio da corrida há cerca de um ano.",
+    dataTxt: "20 de dezembro de 2026",
+    local: "Apiúna, SC",
+    imagem: "https://images.pexels.com/photos/28766046/pexels-photo-28766046.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    fonteNome: "Vale Regional",
+    fonteUrl: "",
     corpo: [
-      "A 2ª Night Run Natal Jaraguá foi disputada no sábado, 12 de dezembro, em Jaraguá do Sul, e fechou a noite com 825 concluintes, segundo o resultado oficial publicado pela organização. A prova teve duas distâncias, 5 km e 2,5 km, em clima de Natal e com largada noturna, formato que virou marca registrada das corridas de dezembro no norte de Santa Catarina.",
-      "A maior parte do pelotão correu os 5 km, com 669 concluintes, enquanto os 2,5 km somaram 156 chegadas. O dado que mais chama atenção é a composição do pelotão: 493 mulheres cruzaram a linha de chegada, cerca de 60% do total de concluintes.",
-      "Nos 5 km, a vitória masculina ficou com Hellison Elton do Nascimento, que completou o percurso em 16min26s. Entre as mulheres, a campeã foi Ana Claudia de Moura, com 19min58s. São tempos fortes para uma prova noturna de fim de temporada, disputada em dezembro, quando boa parte dos corredores já está em ritmo de fechamento de ano.",
-      "Para quem acompanha o PaceFly Ranking, a prova conta: Jaraguá do Sul é um dos municípios elegíveis da temporada 2026, e os 5 km estão entre as distâncias que pontuam, ao lado de 10, 15, 21 e 42 km. Já os 2,5 km não pontuam, porque a distância fica fora dessa lista. Quem correu os 5 km em Jaraguá do Sul e já tinha outra prova elegível no ano entra ou sobe na classificação.",
-      "As corridas noturnas de Natal fecham o calendário regional de dezembro, e a Night Run Natal Jaraguá mostrou que o formato segue forte fora de Joinville também."
+      "A 4ª Corrida de Natal de Apiúna foi disputada no domingo, 20 de dezembro de 2026, com largada às 6h30 na Avenida Quintino Bocaiúva, no Centro, e teve resultado esportivo e história de comunidade no mesmo dia.",
+      "Uma das atletas dos 10 km terminou em 4º lugar geral feminino e, durante o evento, recebeu um pedido de casamento do companheiro. Segundo a entrevista publicada pelo Vale Regional, o casal se conheceu por meio da corrida há cerca de um ano.",
+      "A prova teve percursos de 5 km e 10 km, caminhada de 3 km e Corrida Kids, com organização técnica do Esquadrão Adventure Eventos Esportivos. O resultado oficial completo ainda depende da publicação pela organização, que o regulamento prevê em até 72 horas após a prova, por isso esta notícia não traz total de concluintes nem classificação.",
+      "Na cobertura pós prova, o Vale Regional também registrou que o vencedor geral masculino dos 10 km, de Blumenau, chegou à quarta vitória seguida na prova e disse pretender voltar em 2027. Essa informação vem da entrevista com o atleta e será conferida com a classificação oficial quando ela sair.",
+      "Apiúna encerra o calendário de dezembro do Vale do Itajaí com o retrato mais comum da corrida de rua regional: prova de cidade pequena, atletas da região no pódio e uma comunidade que se conhece pelo treino, pela largada e, neste caso, também pelo pedido feito durante o evento."
     ]
   },
 {
-    id: "alles-park-night-run-pomerode-2026-resultados",
-    categoria: "3ª Alles Park Night Run",
-    titulo: "Alles Park Night Run tem 1.528 concluintes na 3ª edição, em Pomerode",
-    resumo: "A 3ª Alles Park Night Run foi disputada no sábado, 12 de dezembro, em Pomerode, com provas de 5 km e 10 km. A prova somou 1.528 concluintes, 1.022 nos 5 km e 506 nos 10 km, segundo a cronometragem eletrônica oficial lida em 13 de dezembro.",
-    dataTxt: "12 de dezembro de 2026",
-    local: "Pomerode, SC",
-    imagem: "https://images.pexels.com/photos/28766046/pexels-photo-28766046.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "FTA Sports (organização da prova)",
-    fonteUrl: "https://www.pomerode.sc.gov.br/cidadao/pagina/calendario-de-eventos",
+    id: "night-run-natal-luz-florianopolis-2026-resultados",
+    categoria: "Night Run Natal Luz",
+    titulo: "Night Run Natal Luz reúne 2.402 concluintes na Beira-Mar Continental, em Florianópolis",
+    resumo: "A Night Run Natal Luz Koerich fechou a noite de sábado, 19 de dezembro de 2026, com 2.402 concluintes em Florianópolis: 1.931 nos 5 km e 471 nos 10 km, segundo o resultado oficial publicado pela organização da prova.",
+    dataTxt: "19 de dezembro de 2026",
+    local: "Florianópolis, SC",
+    imagem: "https://images.pexels.com/photos/17789396/pexels-photo-17789396.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    fonteNome: "Resultado oficial publicado pela organização da prova",
+    fonteUrl: "",
     corpo: [
-      "A 3ª Alles Park Night Run foi disputada no sábado, 12 de dezembro, em Pomerode, com largada principal às 19h30 em frente ao Alles Park e Corrida Kids a partir das 18h30, nos percursos de 5 km e 10 km, organizada pela FTA Sports.",
-      "Segundo a cronometragem eletrônica oficial da prova, lida em 13 de dezembro de 2026, a Alles Park Night Run somou 1.528 concluintes, 1.022 nos 5 km e 506 nos 10 km. Das 1.528 pessoas que cruzaram a linha de chegada, 846 eram mulheres e 682 homens.",
-      "Nos 5 km, a classificação geral aponta Jair Haskel e Hannek Dias como primeiros colocados. Nos 10 km, os líderes são Marinilso Mendes e Simoni Gabriel.",
-      "Pomerode é um dos municípios elegíveis do PaceFly Ranking, e tanto os 5 km quanto os 10 km estão entre as distâncias que pontuam na temporada 2026, ao lado de 15, 21 e 42 km; a confirmação da lista final deve refletir na classificação assim que sair."
+      "A Night Run Natal Luz Koerich foi disputada no sábado, 19 de dezembro de 2026, à noite, na Avenida Beira-Mar Continental, em Florianópolis, e reuniu 2.402 concluintes, segundo o resultado oficial publicado pela organização da prova e atualizado em 20 de dezembro.",
+      "Foram 1.931 concluintes no grupo dos 5 km e 471 no grupo dos 10 km, somando as categorias PCD de cada distância.",
+      "Nos 5 km, os melhores tempos foram 16min24s no masculino e 17min59s no feminino. Nos 10 km, 34min25s no masculino e 41min20s no feminino.",
+      "A prova é uma das últimas grandes noturnas do calendário catarinense de 2026 e mostra o tamanho que as corridas de fim de ano ganharam na capital, com mais de 2,4 mil pessoas concluindo em uma única noite.",
+      "Para quem acompanha o PaceFly Ranking: Florianópolis não está entre os municípios que pontuam, então esta prova não conta para a classificação, mas serve de referência de calendário e de ritmo para a região."
     ]
   },
 {
@@ -467,111 +450,94 @@ const PACEFLY_NOTICIAS = [
       "A prova é uma das mais tradicionais do calendário paulista em distância curta, com 50 edições completadas neste domingo e disputa de nível internacional, com atletas do Quênia e de Uganda no pódio ao lado de brasileiros."
     ]
   },
-{
-    id: "maratona-de-valencia-2026-resultados",
-    categoria: "Maratona de Valência 2026",
-    titulo: "Marina Richwin faz 2h30min54 em Valência e entra no top 4 histórico do Brasil",
-    resumo: "No domingo, 6 de dezembro, a brasileira Marina Richwin completou a Maratona de Valência, na Espanha, em 2h30min54, recorde pessoal e quarta melhor marca de uma brasileira na história da maratona em percursos válidos para recorde. O resultado colocou Marina na liderança do Ranking Brasileiro de 2026, à frente de Jéssica Ladeira, que fez 2h35min28 na mesma prova.",
-    dataTxt: "6 de dezembro de 2026",
-    local: "Valência, Espanha",
-    imagem: "https://images.pexels.com/photos/2402777/pexels-photo-2402777.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    fonteNome: "Contra Relógio",
-    fonteUrl: "https://contrarelogio.com.br/marina-richwin-faz-2h30min54-em-valencia-e-assume-a-lideranca-do-ranking-brasileiro/",
-    corpo: [
-      "No domingo, 6 de dezembro de 2026, a brasileira Marina Richwin completou a Maratona de Valência, na Espanha, em 2h30min54, melhor marca pessoal e um recorde pessoal 5min13s mais rápido que os 2h36min07 que ela tinha feito na mesma prova em 2025.",
-      "O tempo coloca Marina Richwin na quarta melhor marca da história de uma brasileira na maratona, em percursos elegíveis para recorde, atrás apenas de Adriana Aparecida da Silva (2h29min17, Tóquio, 2012), Carmem de Oliveira (2h29min34, Nagoia, 1996) e Márcia Narloch (2h29min59, Hamburgo, 2003).",
-      "O resultado também colocou Marina na liderança do Ranking Brasileiro de Maratona de 2026, à frente de Jéssica Ladeira, que fez 2h35min28 na mesma prova e também bateu seu recorde pessoal. As duas despontam na disputa pelas vagas femininas do Brasil para a maratona dos Jogos Pan-Americanos de Lima, marcada para 25 de julho de 2027.",
-      "A prova foi vencida pelo etíope Tesfaye Deriba, com 2h03min11s, e pela queniana Agnes Ngetich, com 2h15min31s na estreia dela na distância, disputada sob chuva, vento e frio."
-    ]
-  },
 ];
 
-/* DICAS_ULTIMA_ROTACAO: 2026-12-06
+/* DICAS_ULTIMA_ROTACAO: 2026-12-20
    As 6 dicas são trocadas por completo a cada 2 semanas.
    Ao rodar a rotação, atualize a data acima. */
 const PACEFLY_DICAS = [
   {
-    id: "treinar-durante-as-festas-de-fim-de-ano",
-    categoria: "Planejamento",
-    titulo: "Como manter o treino em dia durante as festas de fim de ano",
-    resumo: "Entre ceia, viagem e a agenda social mais cheia de dezembro, o treino costuma ser a primeira coisa a sair do lugar. Pequenos ajustes ajudam a chegar em janeiro sem perder o que foi construído ao longo do ano.",
+    id: "treino-de-verao-horario-e-ritmo",
+    categoria: "Saúde",
+    titulo: "Treino no calor de verão: escolha do horário e ajuste do ritmo",
+    resumo: "Com o verão começando, o calor passa a decidir a qualidade do treino. Trocar o horário e aceitar um ritmo mais lento nos dias quentes protege o corpo e mantém a constância.",
     imagem: "https://images.pexels.com/photos/2402777/pexels-photo-2402777.jpeg?auto=compress&cs=tinysrgb&w=1200",
     corpo: [
-      "Dezembro naturalmente aperta a agenda, e tentar manter o mesmo volume de treino de outros meses costuma gerar mais frustração do que resultado. Um treino mais curto, mas feito, vale bem mais do que esperar o dia perfeito para treinar com calma e acabar não treinando nada.",
-      "Treinar mais cedo pela manhã, antes dos compromissos da família e das festas começarem, costuma ser o horário que menos sofre mudança de última hora nessa época do ano, mesmo para quem não é dessa rotina no resto do ano.",
-      "Vale trocar o dia ou o horário do treino dentro da semana em vez de insistir sempre no mesmo horário fixo. Adaptar a rotina à agenda cheia de dezembro é diferente de abandonar o treino, e geralmente garante mais consistência no mês inteiro.",
-      "Depois de uma ceia ou almoço mais pesado, o corpo ainda está digerindo por algumas horas, então treinar bem em seguida tende a render pouco e pesar no estômago. Esperar um intervalo maior antes de calçar o tênis costuma funcionar melhor do que treinar com pressa logo depois de comer.",
-      "Não é um mês para cobrar desempenho de si mesmo: um dezembro mais leve, com menos treinos mas sem parar de vez, já cumpre o papel de manter a base para o ano que chega, com provas como a Corrida da Virada ACORDE, em Blumenau, e a 1ª Corrida do Fritz, já em janeiro, logo no horizonte."
+      "No verão, o mesmo ritmo de sempre custa mais esforço, porque o corpo gasta energia extra para se resfriar. Aceitar um ritmo um pouco mais lento nos dias quentes não é perder condicionamento, é respeitar a temperatura.",
+      "Os melhores horários costumam ser o início da manhã e o fim da tarde, quando o sol está mais baixo. Entre o fim da manhã e o meio da tarde, o calor e a radiação ficam mais fortes e o treino rende menos.",
+      "Em vez de se guiar só pelo relógio, vale se guiar pela sensação de esforço. Se o coração está mais acelerado do que o normal para o mesmo ritmo, é o calor cobrando a conta, e reduzir a velocidade é a resposta certa.",
+      "Percursos com sombra, perto de água ou com possibilidade de parar e se hidratar ajudam bastante. Correr em voltas curtas perto de casa também facilita encerrar o treino mais cedo se o corpo pedir.",
+      "Tontura, calafrio, pele muito quente e seca ou confusão são sinais de alerta de calor excessivo. Nesses casos, pare, procure sombra e hidrate-se, e busque atendimento se os sintomas não passarem."
     ]
   },
   {
-    id: "protecao-solar-para-treinar-no-verao",
-    categoria: "Equipamento",
-    titulo: "Proteção solar para treinar sem queimar no verão",
-    resumo: "Com o sol mais forte do verão e várias provas de dezembro acontecendo à noite, proteger a pele nos treinos de luz do dia vira parte do equipamento, não um detalhe opcional.",
-    imagem: "https://images.pexels.com/photos/2404056/pexels-photo-2404056.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    corpo: [
-      "Protetor solar resistente à água e ao suor, aplicado cerca de 30 minutos antes de sair de casa, dá tempo do produto fazer efeito antes do primeiro contato com o suor do treino, diferente de passar em cima da hora de calçar o tênis.",
-      "Em treinos mais longos, vale reaplicar o protetor a cada duas horas aproximadamente, principalmente em áreas mais expostas como nuca, orelhas e ombros, que costumam ficar de fora do cuidado do rosto.",
-      "Boné ou viseira, somados a um óculos escuro com proteção UV, reduzem a exposição direta do sol no rosto e nos olhos, e ajudam também a enxergar melhor em dias de sol forte, sem o incômodo de ficar semicerrando os olhos o treino inteiro.",
-      "Roupas leves e de cor clara refletem mais calor do que tecidos escuros, e alguns tecidos esportivos já vêm com proteção UV própria, uma opção a mais para quem treina boa parte do ano sob o sol direto da região.",
-      "Quem está treinando ou vai disputar uma das provas noturnas de dezembro, como a Ho Ho Run, a Night Run Jaraguá ou a Alles Park Night Run, tem menos exposição ao sol na prova em si, mas o cuidado continua valendo para os treinos de corrida feitos de dia."
-    ]
-  },
-  {
-    id: "hidratacao-com-isotonicos-no-calor-extremo",
-    categoria: "Nutrição",
-    titulo: "Quando vale trocar água por isotônico nos treinos de calor extremo",
-    resumo: "Em treinos mais longos sob o calor de dezembro, suar bastante também significa perder sódio e outros eletrólitos que a água pura não repõe. Saber quando vale a pena um isotônico ajuda a treinar com mais segurança.",
-    imagem: "https://images.pexels.com/photos/18408962/pexels-photo-18408962.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    corpo: [
-      "O suor carrega água, mas também sódio e outros eletrólitos, e quanto mais forte o calor e mais longo o treino, maior essa perda. Para treinos curtos, de até uma hora, a água pura costuma repor bem o que o corpo perde.",
-      "Já em treinos mais longos, acima de uma hora, ou em dias de calor mais intenso mesmo em distâncias menores, um isotônico ajuda a repor o sódio perdido no suor, o que a água sozinha não faz, e reduz o risco de cãibra por desequilíbrio de eletrólitos.",
-      "Sinais como cãibra recorrente, sensação de fraqueza fora do normal ou enjoo no meio do treino, mesmo bebendo bastante água, podem indicar que só água não está sendo suficiente para repor o que o calor está tirando do corpo.",
-      "Vale testar o isotônico nos treinos, nunca estrear um produto novo direto numa prova, para o corpo se acostumar ao sabor e à digestão da bebida sem surpresa no dia que importa.",
-      "Com o calor de dezembro e os treinos mais longos de quem está se preparando para as provas do início do ano, prestar atenção na hidratação deixa de ser só sobre beber água e passa a incluir também repor o que o suor leva embora."
-    ]
-  },
-  {
-    id: "seguranca-nas-corridas-noturnas-de-dezembro",
+    id: "correr-com-chuva-e-raios-no-verao",
     categoria: "Segurança",
-    titulo: "Segurança nos treinos e provas noturnas de dezembro",
-    resumo: "Dezembro reúne várias provas de corrida noturna na região, como a Ho Ho Run, a Night Run Jaraguá e a Alles Park Night Run. Treinar à noite também virou rotina para fugir do calor do dia, e alguns cuidados de visibilidade fazem diferença.",
+    titulo: "Correr no verão com chuva forte e raios: quando vale sair e quando vale esperar",
+    resumo: "As pancadas de chuva de verão são comuns na região e pegam muito corredor no meio do treino. Saber o que muda no piso e quando é melhor esperar evita escorregão e risco desnecessário.",
     imagem: "https://images.pexels.com/photos/17789396/pexels-photo-17789396.jpeg?auto=compress&cs=tinysrgb&w=1200",
     corpo: [
-      "Roupas ou acessórios com faixas refletivas ajudam motoristas a enxergar o corredor de longe, principalmente em ruas sem boa iluminação, e custam bem menos do que o risco de um treino sem nenhuma visibilidade extra à noite.",
-      "Escolher um percurso já conhecido e bem iluminado, de preferência correndo acompanhado, reduz o risco tanto de acidente de trânsito quanto de imprevisto no próprio percurso, algo mais difícil de notar à noite do que de dia.",
-      "Correr de frente para o trânsito, pelo acostamento ou calçada quando não houver, dá mais tempo de reação tanto para o corredor quanto para o motorista perceber um ao outro a tempo.",
-      "A sensação térmica mais amena da noite pode enganar: o esforço pode parecer mais leve, mas a visibilidade reduzida pega mais tempo de reação para evitar buracos, guias e outros obstáculos do percurso.",
-      "Com várias provas noturnas no calendário de dezembro, da Ho Ho Run em Joinville até a Alles Park Night Run em Pomerode, os treinos noturnos das próximas semanas são uma boa oportunidade de testar esses cuidados antes da largada oficial de cada uma."
+      "Chuva fraca e morna pode até tornar o treino mais agradável no verão. O que muda é o piso, que fica escorregadio, principalmente faixas pintadas, tampas de bueiro, folhas e pisos lisos de calçada.",
+      "Com o chão molhado, vale encurtar a passada e diminuir o ritmo nas curvas e nas descidas. Tênis com boa aderência na sola fazem diferença, e o tênis de provas rápidas costuma ser o menos indicado para esses dias.",
+      "Quando há trovoada ou raios por perto, o melhor é interromper o treino e buscar abrigo em local fechado. Evite árvores isoladas, campos abertos e áreas altas, que aumentam o risco durante tempestades.",
+      "Uma camada leve e respirável, de preferência impermeável, ajuda a manter o corpo seco sem superaquecer. Roupas de algodão encharcado pesam e aumentam a chance de assadura na pele.",
+      "Antes de sair, vale olhar a previsão e o radar de chuva. Se a janela de tempo bom é curta, adiar o treino algumas horas costuma ser mais inteligente do que arriscar ser surpreendido longe de casa."
     ]
   },
   {
-    id: "definir-metas-para-o-ano-novo-na-corrida",
+    id: "retomar-o-treino-depois-das-festas",
     categoria: "Planejamento",
-    titulo: "Definir metas de corrida para o ano novo sem exagerar",
-    resumo: "A virada do ano é um gatilho natural para metas novas, e correr não foge disso. Com o calendário de 2027 da região já bem adiantado no site da PaceFly, vale transformar a vontade de treinar mais numa meta específica e possível de acompanhar.",
+    titulo: "Como retomar o treino depois das festas sem se machucar",
+    resumo: "Depois de alguns dias de pausa ou de treino bem reduzido, a vontade de compensar logo na primeira semana é grande. Voltar com calma é o que mantém o corpo inteiro para as provas de janeiro.",
     imagem: "https://images.pexels.com/photos/5319384/pexels-photo-5319384.jpeg?auto=compress&cs=tinysrgb&w=1200",
     corpo: [
-      "Uma meta mais específica, como concluir os 21 km numa prova com data marcada, orienta o treino de um jeito que uma meta genérica, como \"correr mais em 2027\", não consegue. O calendário da região, já com provas como a 32ª Meia Maratona de Joinville em março, ajuda a escolher essa data de referência.",
-      "Para quem pretende aumentar a distância, o salto ideal é gradual: sair direto dos 5 km para os 21 km costuma gerar lesão por excesso de carga nova, enquanto um aumento mais devagar, de prova em prova, dá tempo do corpo se adaptar.",
-      "Acompanhar a meta por mais do que só a distância total ajuda a enxergar o progresso: ritmo médio, constância das semanas de treino e como o corpo responde ao esforço contam tanto quanto o número de quilômetros somados no mês.",
-      "O entusiasmo de início de ano é real, mas também é quando mais gente se machuca por treinar demais rápido demais. Vale incluir dias de descanso na meta desde o início, não como algo a cortar se sobrar tempo.",
-      "Com boa parte do calendário de 2027 do Norte de Santa Catarina já no site da PaceFly, dá para montar essa meta com antecedência, escolhendo a prova certa em vez de se inscrever de última hora quando o lote mais barato já passou."
+      "Depois de uma semana ou duas mais leves, o corpo perde pouco de condicionamento, mas as articulações e os tendões ainda precisam de tempo para voltar a tolerar a carga. Por isso a primeira semana deve ser mais curta do que você acha que aguenta.",
+      "Uma boa regra prática é voltar com cerca de dois terços do volume que você fazia antes da pausa e subir aos poucos ao longo de duas ou três semanas, em vez de tentar recuperar tudo de uma vez.",
+      "Os primeiros treinos podem ser em ritmo confortável, em que ainda dá para conversar. Treinos de velocidade e subidas fortes ficam melhor a partir da segunda semana, quando o corpo já se reacostumou ao impacto.",
+      "Sono, alimentação regular e hidratação ajudam a voltar bem depois de dias de rotina bagunçada. Retomar horários fixos de dormir e comer costuma melhorar o treino mais do que qualquer ajuste de planilha.",
+      "Se você já tem uma prova marcada em janeiro, como a Corrida de Verão em São Francisco do Sul ou a Corrida do Fritz, em Joinville, use as primeiras semanas para recuperar a base e deixe o esforço forte para perto da prova."
     ]
   },
   {
-    id: "evitar-lesoes-em-semanas-com-varias-provas",
-    categoria: "Saúde",
-    titulo: "Evitar lesão numa época com várias provas seguidas",
-    resumo: "Dezembro concentra várias provas na região em poucas semanas, e corredores mais animados acabam disputando mais de uma seguida. Sem descanso suficiente entre elas, o risco de lesão por acúmulo de fadiga aumenta.",
+    id: "roupa-e-tenis-para-correr-no-calor",
+    categoria: "Equipamento",
+    titulo: "Roupa, meia e tênis para correr no calor sem bolha nem assadura",
+    resumo: "No calor, o suor muda tudo no que você veste: tecido, meia e até a lubrificação da pele importam. Alguns ajustes simples evitam bolha, assadura e desconforto nos treinos longos.",
+    imagem: "https://images.pexels.com/photos/2404056/pexels-photo-2404056.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    corpo: [
+      "Tecidos esportivos leves, que secam rápido, ajudam o suor a evaporar e reduzem o atrito. Camisetas de algodão ficam pesadas e molhadas, o que aumenta o risco de assadura, principalmente em treinos acima de uma hora.",
+      "Meias próprias para corrida, sem costuras grossas e de tecido que não retém suor, são uma das melhores defesas contra bolha. Meia de algodão comum encharca e escorrega dentro do tênis, aumentando o atrito.",
+      "Em treinos longos, passar um lubrificante próprio para esporte em áreas de atrito, como axilas, virilha, parte interna das coxas e mamilos, evita assadura. Vale testar nos treinos, nunca estrear produto no dia da prova.",
+      "O tênis precisa ter espaço para o pé inchar um pouco no calor, sem apertar. Se os dedos encostam na frente ou o pé balança, vale rever o tamanho, pois é o desencontro entre pé e tênis que costuma gerar bolha.",
+      "Depois do treino, tire a roupa suada logo e seque bem os pés e as dobras da pele. Deixar umidade parada, principalmente no verão, é o caminho mais curto para assadura e micose."
+    ]
+  },
+  {
+    id: "alimentacao-leve-antes-do-treino-de-verao",
+    categoria: "Nutrição",
+    titulo: "O que comer antes de treinar no calor, sem pesar no estômago",
+    resumo: "No verão, o estômago costuma reclamar mais durante o treino. Escolher bem o que e quando comer antes de correr ajuda a ter energia sem desconforto.",
+    imagem: "https://images.pexels.com/photos/18408962/pexels-photo-18408962.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    corpo: [
+      "Em treinos de manhã cedo, uma refeição pequena e rica em carboidrato, como uma banana, uma fatia de pão com geleia ou uma tapioca simples, costuma ser suficiente e fácil de digerir. O ideal é comer cerca de 30 a 60 minutos antes.",
+      "Para treinos mais fortes ou mais longos, uma refeição um pouco maior, feita duas a três horas antes, dá mais energia. Prefira alimentos que você já conhece, com pouca gordura e pouca fibra, que demoram mais para digerir.",
+      "No calor, comidas muito gordurosas, frituras e excesso de fibra pesam e podem causar enjoo ou desconforto durante a corrida. O mesmo vale para beber muita quantidade de uma vez antes de sair.",
+      "Hidratar-se ao longo do dia, e não só na hora do treino, é o que faz diferença. Urina clara é um bom sinal de hidratação, e urina bem escura pede mais líquido antes mesmo de calçar o tênis.",
+      "Em treinos acima de uma hora, vale levar algo para repor energia no caminho, como gel ou fruta seca, e testar tudo nos treinos longos. Nenhuma estreia de alimento deve acontecer em dia de prova."
+    ]
+  },
+  {
+    id: "como-correr-uma-prova-de-verao-no-litoral",
+    categoria: "Planejamento",
+    titulo: "Prova de verão perto do mar: calor, vento e piso diferente",
+    resumo: "Provas de início de ano no litoral mudam as condições do treino: mais calor, umidade, vento e, às vezes, areia ou piso irregular. Um pouco de preparo faz a prova render mais.",
     imagem: "https://images.pexels.com/photos/28766046/pexels-photo-28766046.jpeg?auto=compress&cs=tinysrgb&w=1200",
     corpo: [
-      "O corpo não recupera totalmente de uma prova em poucos dias, mesmo que a sensação de cansaço pareça ter passado. Disputar uma segunda prova forte antes dessa recuperação completa soma fadiga em cima de fadiga, o que aumenta o risco de lesão.",
-      "Nem toda prova da sequência precisa ser disputada no limite: escolher uma como objetivo principal e encarar as demais num ritmo mais tranquilo, quase como treino, ajuda a aproveitar o calendário cheio sem pagar o preço do acúmulo de esforço.",
-      "Dor muscular comum tende a diminuir de um dia para o outro; dor que persiste, piora ou se concentra numa articulação específica, como joelho ou tornozelo, é sinal de atenção redobrada antes da próxima largada, não de \"malhar através da dor\".",
-      "Um pouco de fortalecimento e mobilidade nas semanas de mais provas ajuda a sustentar as articulações que mais sofrem o impacto repetido da corrida, um cuidado que costuma ficar de lado justamente quando a agenda está mais cheia.",
-      "Com Night Run Jaraguá, Corrida de Natal de Brusque e Alles Park Night Run todas no mesmo fim de semana (12/12), mais a Corrida Ailos Civia em São Bento do Sul (13/12), a Corrida de Natal de Apiúna (20/12) e a Corrida da Virada ACORDE (31/12), vale escolher com calma quais dessas valem o esforço máximo."
+      "Correr perto do mar costuma significar mais umidade e menos sombra, o que torna a sensação de calor maior do que o termômetro sugere. Por isso, vale ajustar a expectativa de tempo e começar a prova um pouco mais devagar do que o planejado.",
+      "O vento pode ajudar ou atrapalhar, e muda de direção no percurso. Em trechos com vento contra, correr atrás de outro corredor reduz o esforço, e em trechos com vento a favor dá para aproveitar sem acelerar demais.",
+      "Se o percurso tiver trecho de areia compactada ou calçadão com desnível, incluir pelo menos um treino em piso parecido ajuda as pernas e os tornozelos a se acostumarem. Trocar o piso de repente aumenta o risco de lesão.",
+      "Chegar com antecedência e conhecer a largada, os pontos de água e a chegada evita correria. Em provas de verão, o horário de largada costuma ser cedo justamente para fugir do sol mais forte.",
+      "Na região, a Corrida de Verão em São Francisco do Sul, marcada para 10 de janeiro, é um bom exemplo de prova de início de ano perto do mar. Confira distâncias, horário e inscrição direto no calendário do site."
     ]
   }
 ];
