@@ -9,13 +9,13 @@
 <script>/* PaceFly Consent Mode v2 */window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});(function(){try{if(localStorage.getItem('pf_cookie_consent')==='accepted'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}})();gtag('set',{'send_page_view':false});</script>
 <script src="/assets/consent.js" defer></script>
 <title>3ª Corrida de São José 2027 em Rio Negrinho: inscrição, percurso e kit | PaceFly</title>
-<meta name="description" content="31 de janeiro de 2027 em Rio Negrinho. Distâncias: 10 km, 5 km, 3 km. Inscreva-se e confira todos os detalhes na PaceFly.">
+<meta name="description" content="31 de janeiro de 2027 em Rio Negrinho. Distâncias: 10 km, 5 km, Caminhada 3 km. Inscreva-se e confira todos os detalhes na PaceFly.">
 <!-- Pagina estatica gerada por scripts/gerar_paginas_evento.py a partir de assets/data.js. Canonical fixo: esta e a URL definitiva desta prova. -->
 <link rel="canonical" href="https://pacefly.com.br/prova/corrida-de-sao-jose">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PaceFly">
 <meta property="og:title" content="3ª Corrida de São José 2027 em Rio Negrinho: inscrição, percurso e kit | PaceFly">
-<meta property="og:description" content="31 de janeiro de 2027 em Rio Negrinho. Distâncias: 10 km, 5 km, 3 km. Inscreva-se e confira todos os detalhes na PaceFly.">
+<meta property="og:description" content="31 de janeiro de 2027 em Rio Negrinho. Distâncias: 10 km, 5 km, Caminhada 3 km. Inscreva-se e confira todos os detalhes na PaceFly.">
 <meta property="og:url" content="https://pacefly.com.br/prova/corrida-de-sao-jose">
 <meta property="og:image" content="https://pacefly.com.br/imagens/eventos/_padrao/imagem.jpg">
 <meta property="og:image:width" content="1200">
@@ -23,13 +23,13 @@
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="3ª Corrida de São José 2027 em Rio Negrinho: inscrição, percurso e kit | PaceFly">
-<meta name="twitter:description" content="31 de janeiro de 2027 em Rio Negrinho. Distâncias: 10 km, 5 km, 3 km. Inscreva-se e confira todos os detalhes na PaceFly.">
+<meta name="twitter:description" content="31 de janeiro de 2027 em Rio Negrinho. Distâncias: 10 km, 5 km, Caminhada 3 km. Inscreva-se e confira todos os detalhes na PaceFly.">
 <meta name="twitter:image" content="https://pacefly.com.br/imagens/eventos/_padrao/imagem.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/styles.css">
-<script type="application/ld+json" id="pf-jsonld-static">{"@context": "https://schema.org", "@type": "SportsEvent", "name": "3ª Corrida de São José", "description": "Terceira edição da Corrida de São José, em Rio Negrinho, com largada no Seminário São José (Rua do Seminário, 245) e percursos de 10 km, 5 km e 3 km. Inscrições abertas na Ticket Sports; horário de largada, valores, lotes, retirada de kit e percurso ainda não divulgados pela organização.", "startDate": "2027-01-31", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Seminário São José, Rua do Seminário, 245; horário de largada a divulgar pela organização", "address": {"@type": "PostalAddress", "addressLocality": "Rio Negrinho, SC", "addressRegion": "SC", "addressCountry": "BR"}}, "image": ["https://pacefly.com.br/imagens/eventos/_padrao/imagem.jpg"], "url": "https://pacefly.com.br/prova/corrida-de-sao-jose", "offers": {"@type": "Offer", "url": "https://www.ticketsports.com.br/e/3a-corrida-de-sao-jose-88255", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json" id="pf-jsonld-static">{"@context": "https://schema.org", "@type": "SportsEvent", "name": "3ª Corrida de São José", "description": "Terceira edição da corrida que sai do Seminário São José, em Rio Negrinho. Reúne duas provas cronometradas e uma caminhada aberta a quem prefere ir no próprio ritmo.", "startDate": "2027-01-31", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Seminário São José, Rua do Seminário, 245, Centro, às 6h30 (10 km); às 6h40 (5 km)", "address": {"@type": "PostalAddress", "addressLocality": "Rio Negrinho, SC", "addressRegion": "SC", "addressCountry": "BR"}}, "image": ["https://pacefly.com.br/imagens/eventos/_padrao/imagem.jpg"], "url": "https://pacefly.com.br/prova/corrida-de-sao-jose", "organizer": {"@type": "Organization", "name": "CJR Academia e Eventos"}, "offers": {"@type": "Offer", "url": "https://www.ticketsports.com.br/e/3a-corrida-de-sao-jose-88255", "availability": "https://schema.org/InStock"}}</script>
 </head>
 <body>
 
@@ -175,6 +175,9 @@
     medir('Evento | '+ev.nome, evUrl);
     const distPills=ev.distancias.map(d=>`<span class="dist-pill">${d}</span>`).join('');
     const temLink=!!ev.oficialUrl;
+    // Lotes "até|nome|valores": o vencido some sozinho.
+    const hojeIso=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+    const pfLotes=encerrada?[]:(ev.lotes||[]).map(l=>l.split('|')).filter(l=>!l[0]||l[0]>=hojeIso);
 
     /* Histórico de edições anteriores: só aparece quando a prova tem um
        historicoId cadastrado em PACEFLY_EVENTOS (identidade estável da
@@ -271,7 +274,9 @@
                 ${ev.organizador?`<div class="info-row"><span class="k">Organização</span><span class="v">${ev.organizador}</span></div>`:''}
                 <div class="info-row"><span class="k">Edição</span><span class="v">${ev.edicao}</span></div>
                 <div class="info-row"><span class="k">Distâncias</span><span class="v">${ev.distancias.join(', ')}</span></div>
+                ${pfLotes.length?`<div class="info-row"><span class="k">Valores</span><span class="v">${pfLotes.map(l=>`${l[1]}${l[0]?' (até '+l[0].slice(8)+'/'+l[0].slice(5,7)+')':''}<br><span style="font-weight:500">${l[2]}</span>`).join('<br>')}<br><small style="font-weight:500">Valores da organização, sem a taxa do site de inscrição.</small></span></div>`:''}
                 ${ev.retiradaKit?`<div class="info-row"><span class="k">Retirada de kit</span><span class="v">${ev.retiradaKit}</span></div>`:''}
+                ${ev.regulamento?`<div class="info-row"><span class="k">Regulamento</span><span class="v"><a href="${ev.regulamento}" target="_blank" rel="noopener">Abrir regulamento</a></span></div>`:''}
               </div>
             </div>
 

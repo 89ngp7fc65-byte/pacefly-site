@@ -173,6 +173,9 @@
     medir('Evento | '+ev.nome, evUrl);
     const distPills=ev.distancias.map(d=>`<span class="dist-pill">${d}</span>`).join('');
     const temLink=!!ev.oficialUrl;
+    // Lotes "até|nome|valores": o vencido some sozinho.
+    const hojeIso=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+    const pfLotes=encerrada?[]:(ev.lotes||[]).map(l=>l.split('|')).filter(l=>!l[0]||l[0]>=hojeIso);
 
     /* Histórico de edições anteriores: só aparece quando a prova tem um
        historicoId cadastrado em PACEFLY_EVENTOS (identidade estável da
@@ -269,7 +272,9 @@
                 ${ev.organizador?`<div class="info-row"><span class="k">Organização</span><span class="v">${ev.organizador}</span></div>`:''}
                 <div class="info-row"><span class="k">Edição</span><span class="v">${ev.edicao}</span></div>
                 <div class="info-row"><span class="k">Distâncias</span><span class="v">${ev.distancias.join(', ')}</span></div>
+                ${pfLotes.length?`<div class="info-row"><span class="k">Valores</span><span class="v">${pfLotes.map(l=>`${l[1]}${l[0]?' (até '+l[0].slice(8)+'/'+l[0].slice(5,7)+')':''}<br><span style="font-weight:500">${l[2]}</span>`).join('<br>')}<br><small style="font-weight:500">Valores da organização, sem a taxa do site de inscrição.</small></span></div>`:''}
                 ${ev.retiradaKit?`<div class="info-row"><span class="k">Retirada de kit</span><span class="v">${ev.retiradaKit}</span></div>`:''}
+                ${ev.regulamento?`<div class="info-row"><span class="k">Regulamento</span><span class="v"><a href="${ev.regulamento}" target="_blank" rel="noopener">Abrir regulamento</a></span></div>`:''}
               </div>
             </div>
 

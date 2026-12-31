@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/styles.css">
-<script type="application/ld+json" id="pf-jsonld-static">{"@context": "https://schema.org", "@type": "SportsEvent", "name": "Corre, 89", "description": "Primeira edição da Corre, 89, organizada pela 42K Assessoria Esportiva, com largada no Mercado Municipal de Joinville às 6h para os percursos de 10 km e 5 km, e Corrida Kids a partir das 7h30. Valor varia por lote e por opção com ou sem camisa, com reajustes em etapas até fevereiro de 2027. Retirada de kit ainda não agendada; organização informa que os detalhes saem até 10 dias antes da prova. Percurso ainda sem mapa detalhado no regulamento; hidratação a cada 2,5 km e na chegada.", "startDate": "2027-02-28", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Mercado Municipal de Joinville, Avenida Dr. Paulo Medeiros, Centro, às 6h (Corrida Kids às 7h30)", "address": {"@type": "PostalAddress", "addressLocality": "Joinville, SC", "addressRegion": "SC", "addressCountry": "BR"}}, "image": ["https://pacefly.com.br/imagens/eventos/_padrao/imagem.jpg"], "url": "https://pacefly.com.br/prova/corrida-corre-89", "organizer": {"@type": "Organization", "name": "42K Assessoria Esportiva"}, "offers": {"@type": "Offer", "url": "https://site.ticketsports.com.br/Inscricao/categoria.aspx?__idEvento=88854&origem=novo-site&lang=en-US", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json" id="pf-jsonld-static">{"@context": "https://schema.org", "@type": "SportsEvent", "name": "Corre, 89", "description": "Primeira edição da Corre, 89, com largada no Mercado Municipal, na região central de Joinville. O mapa detalhado do percurso ainda não foi divulgado.", "startDate": "2027-02-28", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Mercado Municipal de Joinville, Avenida Dr. Paulo Medeiros, Centro, às 6h (10 km e 5 km); às 7h30 (Kids)", "address": {"@type": "PostalAddress", "addressLocality": "Joinville, SC", "addressRegion": "SC", "addressCountry": "BR"}}, "image": ["https://pacefly.com.br/imagens/eventos/_padrao/imagem.jpg"], "url": "https://pacefly.com.br/prova/corrida-corre-89", "organizer": {"@type": "Organization", "name": "42K Assessoria Esportiva"}, "offers": {"@type": "Offer", "url": "https://www.ticketsports.com.br/e/CORRE%2C+89-88854", "availability": "https://schema.org/InStock"}}</script>
 </head>
 <body>
 
@@ -175,6 +175,9 @@
     medir('Evento | '+ev.nome, evUrl);
     const distPills=ev.distancias.map(d=>`<span class="dist-pill">${d}</span>`).join('');
     const temLink=!!ev.oficialUrl;
+    // Lotes "até|nome|valores": o vencido some sozinho.
+    const hojeIso=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+    const pfLotes=encerrada?[]:(ev.lotes||[]).map(l=>l.split('|')).filter(l=>!l[0]||l[0]>=hojeIso);
 
     /* Histórico de edições anteriores: só aparece quando a prova tem um
        historicoId cadastrado em PACEFLY_EVENTOS (identidade estável da
@@ -271,7 +274,9 @@
                 ${ev.organizador?`<div class="info-row"><span class="k">Organização</span><span class="v">${ev.organizador}</span></div>`:''}
                 <div class="info-row"><span class="k">Edição</span><span class="v">${ev.edicao}</span></div>
                 <div class="info-row"><span class="k">Distâncias</span><span class="v">${ev.distancias.join(', ')}</span></div>
+                ${pfLotes.length?`<div class="info-row"><span class="k">Valores</span><span class="v">${pfLotes.map(l=>`${l[1]}${l[0]?' (até '+l[0].slice(8)+'/'+l[0].slice(5,7)+')':''}<br><span style="font-weight:500">${l[2]}</span>`).join('<br>')}<br><small style="font-weight:500">Valores da organização, sem a taxa do site de inscrição.</small></span></div>`:''}
                 ${ev.retiradaKit?`<div class="info-row"><span class="k">Retirada de kit</span><span class="v">${ev.retiradaKit}</span></div>`:''}
+                ${ev.regulamento?`<div class="info-row"><span class="k">Regulamento</span><span class="v"><a href="${ev.regulamento}" target="_blank" rel="noopener">Abrir regulamento</a></span></div>`:''}
               </div>
             </div>
 

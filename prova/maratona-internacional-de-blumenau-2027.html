@@ -9,13 +9,13 @@
 <script>/* PaceFly Consent Mode v2 */window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});(function(){try{if(localStorage.getItem('pf_cookie_consent')==='accepted'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}})();gtag('set',{'send_page_view':false});</script>
 <script src="/assets/consent.js" defer></script>
 <title>29ª Maratona Internacional de Blumenau 2027 em Blumenau: inscrição, percurso e kit | PaceFly</title>
-<meta name="description" content="4 de julho de 2027 em Blumenau. Distâncias: A confirmar. Inscreva-se e confira todos os detalhes na PaceFly.">
+<meta name="description" content="4 de julho de 2027 em Blumenau. Distâncias: 42 km, 21 km, 10 km, 5 km. Inscreva-se e confira todos os detalhes na PaceFly.">
 <!-- Pagina estatica gerada por scripts/gerar_paginas_evento.py a partir de assets/data.js. Canonical fixo: esta e a URL definitiva desta prova. -->
 <link rel="canonical" href="https://pacefly.com.br/prova/maratona-internacional-de-blumenau-2027">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PaceFly">
 <meta property="og:title" content="29ª Maratona Internacional de Blumenau 2027 em Blumenau: inscrição, percurso e kit | PaceFly">
-<meta property="og:description" content="4 de julho de 2027 em Blumenau. Distâncias: A confirmar. Inscreva-se e confira todos os detalhes na PaceFly.">
+<meta property="og:description" content="4 de julho de 2027 em Blumenau. Distâncias: 42 km, 21 km, 10 km, 5 km. Inscreva-se e confira todos os detalhes na PaceFly.">
 <meta property="og:url" content="https://pacefly.com.br/prova/maratona-internacional-de-blumenau-2027">
 <meta property="og:image" content="https://pacefly.com.br/imagens/eventos/_padrao/imagem.jpg">
 <meta property="og:image:width" content="1200">
@@ -23,13 +23,13 @@
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="29ª Maratona Internacional de Blumenau 2027 em Blumenau: inscrição, percurso e kit | PaceFly">
-<meta name="twitter:description" content="4 de julho de 2027 em Blumenau. Distâncias: A confirmar. Inscreva-se e confira todos os detalhes na PaceFly.">
+<meta name="twitter:description" content="4 de julho de 2027 em Blumenau. Distâncias: 42 km, 21 km, 10 km, 5 km. Inscreva-se e confira todos os detalhes na PaceFly.">
 <meta name="twitter:image" content="https://pacefly.com.br/imagens/eventos/_padrao/imagem.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/styles.css">
-<script type="application/ld+json" id="pf-jsonld-static">{"@context": "https://schema.org", "@type": "SportsEvent", "name": "29ª Maratona Internacional de Blumenau", "description": "29ª edição da Maratona Internacional de Blumenau, tradicional prova do Vale do Itajaí. As distâncias de 2027, a organização e as inscrições ainda não foram divulgadas.", "startDate": "2027-07-04", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Local e horário de largada a divulgar pela organização", "address": {"@type": "PostalAddress", "addressLocality": "Blumenau, SC", "addressRegion": "SC", "addressCountry": "BR"}}, "image": ["https://pacefly.com.br/imagens/eventos/_padrao/imagem.jpg"], "url": "https://pacefly.com.br/prova/maratona-internacional-de-blumenau-2027"}</script>
+<script type="application/ld+json" id="pf-jsonld-static">{"@context": "https://schema.org", "@type": "SportsEvent", "name": "29ª Maratona Internacional de Blumenau", "description": "Uma das maratonas mais antigas do estado, com largada única para todas as distâncias no centro histórico de Blumenau. A entrega de kits acontece junto com a feira do evento, na Vila Germânica.", "startDate": "2027-07-04", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Rua XV de Novembro, 160, Centro, às 7h", "address": {"@type": "PostalAddress", "addressLocality": "Blumenau, SC", "addressRegion": "SC", "addressCountry": "BR"}}, "image": ["https://pacefly.com.br/imagens/eventos/_padrao/imagem.jpg"], "url": "https://pacefly.com.br/prova/maratona-internacional-de-blumenau-2027", "organizer": {"@type": "Organization", "name": "CORBLU (Associação de Corredores de Rua de Blumenau)"}, "offers": {"@type": "Offer", "url": "https://www.ticketsports.com.br/e/+29%C2%AA+MARATONA+INTERNACIONAL+DE+BLUMENAU++-+2027-88478", "availability": "https://schema.org/InStock"}}</script>
 </head>
 <body>
 
@@ -175,6 +175,9 @@
     medir('Evento | '+ev.nome, evUrl);
     const distPills=ev.distancias.map(d=>`<span class="dist-pill">${d}</span>`).join('');
     const temLink=!!ev.oficialUrl;
+    // Lotes "até|nome|valores": o vencido some sozinho.
+    const hojeIso=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+    const pfLotes=encerrada?[]:(ev.lotes||[]).map(l=>l.split('|')).filter(l=>!l[0]||l[0]>=hojeIso);
 
     /* Histórico de edições anteriores: só aparece quando a prova tem um
        historicoId cadastrado em PACEFLY_EVENTOS (identidade estável da
@@ -271,7 +274,9 @@
                 ${ev.organizador?`<div class="info-row"><span class="k">Organização</span><span class="v">${ev.organizador}</span></div>`:''}
                 <div class="info-row"><span class="k">Edição</span><span class="v">${ev.edicao}</span></div>
                 <div class="info-row"><span class="k">Distâncias</span><span class="v">${ev.distancias.join(', ')}</span></div>
+                ${pfLotes.length?`<div class="info-row"><span class="k">Valores</span><span class="v">${pfLotes.map(l=>`${l[1]}${l[0]?' (até '+l[0].slice(8)+'/'+l[0].slice(5,7)+')':''}<br><span style="font-weight:500">${l[2]}</span>`).join('<br>')}<br><small style="font-weight:500">Valores da organização, sem a taxa do site de inscrição.</small></span></div>`:''}
                 ${ev.retiradaKit?`<div class="info-row"><span class="k">Retirada de kit</span><span class="v">${ev.retiradaKit}</span></div>`:''}
+                ${ev.regulamento?`<div class="info-row"><span class="k">Regulamento</span><span class="v"><a href="${ev.regulamento}" target="_blank" rel="noopener">Abrir regulamento</a></span></div>`:''}
               </div>
             </div>
 

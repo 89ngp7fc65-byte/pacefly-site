@@ -1,5 +1,5 @@
 # >>> BLOCO GERADO por scripts/gerar_paginas_historico.py (nao editar a mao: rode o .bat) >>>
-# Atualizado em 2026-12-19. Ordem importa: o Netlify usa a primeira regra que casar.
+# Atualizado em 2026-12-31. Ordem importa: o Netlify usa a primeira regra que casar.
 # Todas com 301! (forcado), senao um arquivo existente no caminho impede o redirect.
 
 # Provas que sairam do calendario -> pagina permanente de historico (scripts/mapa_eventos_historico.json)
@@ -26,6 +26,8 @@
 
 # Provas que sairam do calendario sem historico cadastrado -> lista geral de historico
 /prova/2a-corrida-de-natal-de-brusque    /historico.html    301!
+/prova/4a-corrida-de-natal-de-apiuna    /historico.html    301!
+/prova/corrida-da-virada-acorde-blumenau    /historico.html    301!
 /prova/corrida-de-natal-coas-park-porto-uniao-2026    /historico.html    301!
 
 # Enderecos antigos com ?id= -> URL definitiva (o Netlify so casa parametro por placeholder)

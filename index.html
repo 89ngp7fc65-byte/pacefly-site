@@ -469,18 +469,8 @@
   // -- mas se um dia se repetir (calendario olhando mais de 12 meses pra
   // frente), o ano no rotulo e no value evita ambiguidade. Atualize aqui
   // quando o calendario avancar de temporada.
-  const MESES_CAL=[
-    {ano:'2026',mes:'12',label:'Dezembro'},
-    {ano:'2027',mes:'01',label:'Janeiro'},
-    {ano:'2027',mes:'02',label:'Fevereiro'},
-    {ano:'2027',mes:'03',label:'Março'},
-    {ano:'2027',mes:'04',label:'Abril'},
-    {ano:'2027',mes:'05',label:'Maio'},
-    {ano:'2027',mes:'06',label:'Junho'},
-    {ano:'2027',mes:'07',label:'Julho'},
-    {ano:'2027',mes:'08',label:'Agosto'},
-    {ano:'2027',mes:'10',label:'Outubro'},
-  ];
+  // Desde 26/12/2026 os meses saem das próprias provas.
+  const MESES_CAL=[...new Set(eventos.map(e=>e.ano+'-'+e.mes))].sort().map(k=>({ano:k.slice(0,4),mes:k.slice(5)}));
   const MESES_ABREV={'01':'Jan','02':'Fev','03':'Mar','04':'Abr','05':'Mai','06':'Jun','07':'Jul','08':'Ago','09':'Set','10':'Out','11':'Nov','12':'Dez'};
   if(selPeriodo) selPeriodo.innerHTML='<option value="todos">Mês (todos)</option>'+MESES_CAL.map(m=>`<option value="${m.ano}-${m.mes}">${MESES_ABREV[m.mes]}/${m.ano}</option>`).join('');
 

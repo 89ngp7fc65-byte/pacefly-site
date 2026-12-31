@@ -6,6 +6,9 @@ desktop.ini
 # Backups locais (nao precisam ir para o GitHub)
 *backup*
 *.bak
+*.bak_*
+*.bak.*
+zz_*
 *.tmp
 
 # Logs
